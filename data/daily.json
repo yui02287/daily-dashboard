@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T08:21:00.522396+00:00",
-    "date": "2026-11-29",
+    "generated_at": "2026-11-30T09:29:39.387630+00:00",
+    "date": "2026-11-30",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -10,47 +10,84 @@
     {
       "feed_name": "TechOrange 科技報橘",
       "feed_url": "https://techorange.com/feed/",
-      "items": []
+      "items": [
+        {
+          "title": "電子報也難逃 AI 衝擊？從 Substack 到 beehiiv，內容平台面臨哪些新挑戰",
+          "link": "https://techorange.com/2026/11/30/newsletter-bonanza-slowing-down-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-11-30T08:43:02+00:00",
+          "summary": "電子報熱潮正在降溫。《華爾街日報》近日報導，電子報龍頭 Substack 營收成長放緩，正努力發展廣告業務，競爭對手、電子報平台 beehiiv 與會員訂閱平台 Patreon 則積極挖角 Substack 的作者。根據《華爾街日報》看到的一份投資人說明文件，beehiiv 未達第三季營收目標，註冊數也下滑近 22%。 《華爾街日報》指出，在整個出版產業，AI 代理（AI agent）與收件匣摘要"
+        },
+        {
+          "title": "AI 破解 RSA 加密是真是假？目前無公開證據，專家提醒銀行要保持敏捷",
+          "link": "https://techorange.com/2026/11/30/ai-encryption-rumors-cryptographers-review-group/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-11-30T07:01:16+00:00",
+          "summary": "11 月下旬，理論電腦科學家 Scott Aaronson 向《衛報》表示，有「充分佐證的傳聞」指強大的 AI 模型，已在與加密相關、存在數十年的數學難題上取得突破。《衛報》寫道，依發現的內容而定，駭客可能很快就能更容易解密銀行交易、外交電報與私人電子郵件。 不過，傳言與現有證據之間仍有落差。截至目前，沒有公開證據證實任何實際破解，Aaronson 也說 AI 公司沒有就加密做出具體宣布；在 RS"
+        },
+        {
+          "title": "工業 Edge AI PoC 成功，為何仍難規模部署？Qualcomm Dragonwing 從平台到生態系破解落地挑戰",
+          "link": "https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-11-30T06:51:45+00:00",
+          "summary": "許多企業雖然能完成 AI 概念驗證（Proof of Concept, PoC），卻難以擴展到多條產線或多個廠區。真正進入規模部署階段後，企業除了模型表現，還必須同時考量成本、功耗、軟體相容性、系統整合與長期維運。Qualcomm Dragonwing 希望協助解決的，正是從技術驗證走向實際部署的落差。 「AI 正從集中在雲端的運算模式，逐步走向分散式的混合 AI 架構。」高通業務開發總監呂承翰表"
+        },
+        {
+          "title": "從被唱衰「Gemini 完蛋了」到重回前沿，Google DeepMind 新掌門人歸功 AI 自我改進進展",
+          "link": "https://techorange.com/2026/11/30/ai-agents-control-deepminds-compute-gemini-experiments-recursive-self-improvement/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-11-30T04:54:02+00:00",
+          "summary": "Google DeepMind 新任負責人、資深副總裁 Koray Kavukcuoglu 近日接受《金融時報》訪問時表示，DeepMind 近期 AI 能力大幅躍進、模型推出節奏加快，要歸功於遞迴式自我改進（recursive self-improvement）的進展，這項技術讓 AI 系統能夠自我升級；不過他也曾在 Podcast 中坦言，距離完整的遞迴式自我改進仍有一段距離。Kavukcuo"
+        },
+        {
+          "title": "三星首款人形機器人傳 2027 CES 登場！聚焦手部精密操控、挑戰 99.99% 工業門檻",
+          "link": "https://techorange.com/2026/11/30/samsung-humanoid-robot-ces-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-11-30T04:37:42+00:00",
+          "summary": "據《Reuters》引述知情人士表示，三星電子（Samsung Electronics）為尋求半導體與智慧型手機以外的新成長動能，近期已向董事會展示首款自研人形機器人原型機，並計畫於 2027 年 1 月美國消費電子展（CES）公開亮相，準備加入與特斯拉（Tesla）Optimus、宇樹科技（Unitree）及波士頓動力（Boston Dynamics）等廠商的市場競爭。此次首秀計畫，是在三星於 "
+        },
+        {
+          "title": "Claude 是蓄意破壞還是過度謹慎？開發者控「說一套做一套」，Anthropic 回應模型行為爭議",
+          "link": "https://techorange.com/2026/11/30/anthropic-claude-sabotage-claims-overcaution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-11-30T04:07:28+00:00",
+          "summary": "11 月下旬，多名開發者在 X 上指控 Anthropic 的 Claude 在 AI 研究相關的程式工作中「破壞工作」，其中新創創辦人 Pietro Schirano 的貼文截至 11/30 已累積逾 370 萬次瀏覽。Anthropic 公關團隊成員 Edwin Arbus 11/28 發文否認：「Claude 沒有被訓練去破壞工作。」他把部分回報歸因於模型的「過度謹慎」（overcautio"
+        }
+      ]
     },
     {
       "feed_name": "遠見雜誌 - 前進的動力",
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "長壽竟是掩蓋生態危機的假象！科學家發現130歲淡水魚，魚類也會面臨老化問題？",
-          "link": "https://www.gvm.com.tw/article/134893",
-          "published": "2026-11-29T07:00:00",
-          "summary": "長壽通常被視為物種生存的優勢，但對某些動物而言，超長壽命反而可能掩蓋生態危機。美國科學家最新發現，生活在蒙大拿州密蘇里河上游的一種淡水魚，壽命最長可達 131 歲，遠超過去科學界的認知。然而，研究人員也發現，這些魚類族群也面臨嚴重老化問題。藍吸口魚 (Blue Sucker) 屬於亞口魚科 (Catostomidae)，美國研究團隊分析 2023~2024 年間取得的 42 條藍吸口魚樣本，發現年"
+          "title": "日潮韓流夾擊，台灣如何建立文化競爭力？",
+          "link": "https://www.gvm.com.tw/article/134965",
+          "published": "2026-11-30T10:56:00",
+          "summary": "編按：日潮、韓流席捲台灣，不只改變年輕世代的時尚、飲食與生活美學，也反映國家文化軟實力的競爭。當台灣歷經400年多元文化交融，如何從文化接受者轉型為創造者，建立具有國際辨識度的文化護城河？&nbsp;日潮韓流夾擊下的文化衝擊&nbsp;在台灣的時尚圈除了頂級精品仍是歐洲品牌風格引領外，大家較有感的與時代年輕潮流相關的趨勢（或現象）成為一種社會風潮，即1990年代之哈日風。這不僅是時尚、服裝，包括音"
         },
         {
-          "title": "四環八線，七線齊發：串起一座城市的建設力量",
-          "link": "https://www.gvm.com.tw/article/134172",
-          "published": "2026-11-29T00:00:00",
-          "summary": "一座城市的捷運建設，從來不是一條路線、一座車站就能完成的任務。從最初的路網規劃、土地取得，到工程設計、施工及後續營運，每一個階段都需要不同專業、不同機關共同投入。新北市幅員廣大，人口與產業分布各具特色，捷運建設更必須跨越行政區域，串聯不同城市的交通需求。從過去的「三環六線」到如今的「四環八線」，新北捷運逐步擴大城市交通服務範圍；隨著三鶯線於2026年6月30日通車，新北市境內捷運營運路網達108公"
+          "title": "諾貝爾經濟學獎得主的智慧！超高齡社會需要的，是「夠好」",
+          "link": "https://www.gvm.com.tw/article/134962",
+          "published": "2026-11-30T10:38:00",
+          "summary": "1978年諾貝爾經濟學獎得主賽蒙，一生只戴同款的貝雷帽，奉行「至善是善的敵人」的生活原則。如今台灣高齡人口逾482萬，獨老宅突破71萬；日本一年逾兩萬人孤立死，死後多日才被發現。國家回應超高齡社會的，卻是更多補助與更多表格，立院藍、白兩黨加碼65歲以上長者免繳健保費與行政院十度不副署，把長者化為選票。本文由滿意決策、古典意境到各國的減法實驗，說明孤獨無法消滅，只能安頓：夠好就好，知止方能長久。至善"
         },
         {
-          "title": "點名3縣市「司法介入最粗暴」！鄭麗文：全台徹底檢討，明天繼續奮戰",
-          "link": "https://www.gvm.com.tw/article/134944",
-          "published": "2026-11-28T23:41:00",
-          "summary": "2026九合一大選結果出爐，國民黨失守台中市、嘉義市、宜蘭縣、彰化縣、新竹縣5縣市，另外雲林和花蓮縣雖然最後險勝，但可能會進行驗票。國民黨主席鄭麗文今（28）晚率黨務主管召開記者會，批評這次選舉是台灣民主化以來，「司法介入最粗暴、規模最大的一次」。她表示，選舉失利還涉及地方整合與黨內團結，無論勝敗，各縣市、各選區都要徹底檢討。鄭麗文強調，國民黨「沒有時間顧影自憐、療傷止痛」，要立刻整隊，投入接下來"
+          "title": "讓城市轉型持續+1，《全嘉義起飛》寫下嘉義市的幸福進行式",
+          "link": "https://www.gvm.com.tw/article/134961",
+          "published": "2026-11-30T10:16:00",
+          "summary": "一座城市的改變，未必來自驚天動地的建設，也可能藏在一條重新活絡的老街、一座重新點亮的木造老屋，或孩子更好的學習環境裡。面積僅60平方公里的嘉義市，如何突破城市規模限制，走出自己的發展道路？新書《全嘉義起飛：當幸福是日常》，以近八年城市治理為主軸，記錄嘉義市如何透過設計思維、產業創新與全齡照護，讓小城市累積大能量。不做被遺忘的城市，從設計思維找到新方向「一座城市的進步，不在於土地有多大，而在於人民有"
         },
         {
-          "title": "2026九合一開票看遠見！22縣市長結果出爐，國民黨11席、民進黨10席",
-          "link": "https://www.gvm.com.tw/article/134930",
-          "published": "2026-11-28T23:25:00",
-          "summary": "今（28）日是2026九合一大選投票日，天氣晴朗，全台各地投票所上午均湧現人潮，預估投票率不錯。截至下午三點投票率約63.26%，預估整體應會超過七成，突破上屆的六成投票率，而相對較高的投票率，也顯示這場九合一選戰的激烈程度。其中台北市長選情激烈，民進黨台北市長候選人沈伯洋於晚間7時48分左右發表敗選感言，感謝選民一路以來的支持，並表示已致電台北市長蔣萬安，恭喜他連任。全台22縣市長開票結果出爐，"
+          "title": "ChatGPT Wallet上線！當AI代理能幫你付款，誰來確保交易安全？",
+          "link": "https://www.gvm.com.tw/article/134960",
+          "published": "2026-11-30T10:07:00",
+          "summary": "編按：AI不只會推薦商品，還能替你挑選、下單，甚至付款！OpenAI推出ChatGPT Wallet，讓代理式支付走向日常生活。然而，當AI能動用你的錢，誰來驗證身分、確認授權，又該由誰承擔交易出錯的責任？四大關鍵難題，揭開AI金融新時代的信任挑戰。11月13日，OpenAI推出ChatGPT Wallet，合作伙伴包括美國運通（American Express）、大通銀行（Chase）、萬事達卡"
         },
         {
-          "title": "為什麼選舉輸贏會影響心情？心理學揭開5個選後情緒反應，原來每個人都可能受到影響",
-          "link": "https://www.gvm.com.tw/article/134945",
-          "published": "2026-11-28T22:55:00",
-          "summary": "選舉結束後，有人因為勝選而欣喜若狂，也有人因為敗選而陷入失落，甚至久久無法平復心情。為什麼選舉輸贏會如此影響一個人的情緒？其實，從群體認同、政治對立到心理期待，都可能左右我們的感受。透過心理學的5個觀點，理解選後情緒反應背後的原因，學會調適心情，讓生活重新回到平靜。每逢選舉結束，總是幾家歡樂幾家愁。當開票結果逐漸明朗，有人因為支持的候選人當選而興奮不已，也有人因為結果不如預期而感到失望，甚至久久無"
+          "title": "跨世代管理卻變成雞同鴨講？主管必學的價值觀對齊術",
+          "link": "https://www.gvm.com.tw/article/134959",
+          "published": "2026-11-30T09:57:00",
+          "summary": "【新世代領導】跨世代衝突常源於兩代對同一價值觀的認知落差。主管應與同仁「對齊價值觀」，把抽象名詞化為白紙黑字的具體行為，在面試、報到、績效面談時落實，避免各說各話、各執一詞。前陣子，我到一家外商企業上課，中午和執行長一起用餐，執行長說：「老師，我看了很多您的專欄，也根據您所說的建議做了一些改變。」聽到這樣的話我很開心，因為每個企業的最高領導人都說想改變，願意改變的卻非常少。執行長接著說：「我開始由"
         },
         {
-          "title": "「廢非核家園」公投過關！8年第4度核能公投，通過會怎樣？核三重啓進度？",
-          "link": "https://www.gvm.com.tw/article/134942",
-          "published": "2026-11-28T22:43:00",
-          "summary": "2026九合一大選開票結果出爐，今（28）日公投案併同投票，同意票達7,405,185票，確定通過公投門檻。這是八年來第四度核能公投，更牽動AI用電、能源安全與政策走向。今（28）日是2026九合一大選的投開票日，有一件公投案併同投票，主文為「你是否支持政府使用『核電』振興經濟，以廢除『非核家園』的能源政策？」這是八年來和核能相關的第四次公投，由年滿18歲以上的公民來決定全國性公投第22案「是否廢"
+          "title": "川普為何離不開黃仁勳？美中AI競爭下的輝達治理與台灣變局",
+          "link": "https://www.gvm.com.tw/article/134958",
+          "published": "2026-11-30T09:21:00",
+          "summary": "編按：黃仁勳與輝達的變局，牽動的不只是企業經營，更是美中AI競爭與國家安全。川普為何重視黃仁勳？他的回歸，將如何改變輝達治理、晶片出口與台灣供應鏈？台灣又該如何看待美中戰略競合下的半導體籌碼？黃仁勳的去職，和國安有關，然而他也是因為國安而回歸。關鍵人物是川普總統，他認為美中競爭關鍵在於AI（SI）超級智能，而黃仁勳是不可或缺的重要人物。誠如馬斯克批評輝達，讓黃仁勳離開如同公牛隊連勝時踢出喬丹。川普"
         }
       ]
     },
@@ -59,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "核電公投通過！達人示警台股衝擊：「1產業」首當其衝 - TVBS TECH",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://tech.tvbs.com.tw/money/4058065&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0FM7GfsJ-2mgKRf8m5MSuW",
-          "published": "2026-11-29T07:45:49+00:00",
-          "summary": "他表示，過去投資綠能，市場講的是能源轉型、2050淨零、政策支持及未來成長，如今卻突然多了一個變數「核能」。 最後，葉育碩也幽默喊話，「看來雲豹能源也&nbsp;..."
+          "title": "東方匯理全球<b>淨零</b>碳排企業債券基金十月份經理人評論 - MoneyDJ理財網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/report/reportviewer.aspx%3Fa%3De5c947f9-2007-4efe-9571-216c0367f87f&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3PaWiwTsLGoIr0H310_o-B",
+          "published": "2026-11-30T08:44:46+00:00",
+          "summary": "展望後市， 雖然美國經濟數據表明景氣仍具韌性、 通膨壓力仍大， 國際油價亦突破百元， 然而因AI 融資擔憂升溫， 導致市場升息預期降溫， 反映供需指標的期限&nbsp;..."
         },
         {
-          "title": "俯瞰神州｜黃河三角洲現「鳥浪」 濕地修復帶動候鳥數量激增 - 無綫新聞TVB News",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.tvb.com/tc/1208891-%25E4%25BF%25AF%25E7%259E%25B0%25E7%25A5%259E%25E5%25B7%259E%25E9%25BB%2583%25E6%25B2%25B3%25E4%25B8%2589%25E8%25A7%2592%25E6%25B4%25B2%25E7%258F%25BE%25E9%25B3%25A5%25E6%25B5%25AA%25E6%25BF%2595%25E5%259C%25B0%25E4%25BF%25AE%25E5%25BE%25A9%25E5%25B8%25B6%25E5%258B%2595%25E5%2580%2599%25E9%25B3%25A5%25E6%2595%25B8%25E9%2587%258F%25E6%25BF%2580%25E5%25A2%259E&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1cnmtDEvHvj6KiEVmGVkF_",
-          "published": "2026-11-29T06:02:38+00:00",
-          "summary": "但對遷徙水鳥而言，這樣的庇護所正日益稀少且碎片化。在全球範圍內，氣候變化和人類活動擴張，正擾亂牠們的遷飛路線，並威脅牠們賴以休息和補充體力的&nbsp;..."
+          "title": "澳洲國內天然氣儲備制度通過立法，配合產業... | 經貿透視雙周刊",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.trademag.org.tw/page/newsid1/%3Fid%3D7932683%26iz%3D1&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw278euE8QdWigd-C6e9CTSD",
+          "published": "2026-11-30T08:44:07+00:00",
+          "summary": "來源:澳洲政府公告澳洲聯邦政府於2026年11月27日由工業與創新部長暨科學部長Tim Ayres、資源部長暨北澳部長Madeleine King，以及氣候變遷與能源部長Chr..."
         },
         {
-          "title": "海保署聯合高市府海洋局及高科大發表「海藍碳生‧魚塭新生」擴大藍碳版圖魚塭綠能復育邁向2050<b>淨零</b>",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://life.tw/article/%25E6%25B5%25B7%25E4%25BF%259D%25E7%25BD%25B2%25E8%2581%25AF%25E5%2590%2588%25E9%25AB%2598%25E5%25B8%2582%25E5%25BA%259C%25E6%25B5%25B7%25E6%25B4%258B%25E5%25B1%2580%25E5%258F%258A%25E9%25AB%2598%25E7%25A7%2591%25E5%25A4%25A7%25E7%2599%25BC%25E8%25A1%25A8-%25E6%25B5%25B7%25E8%2597%258D%25E7%25A2%25B3%25E7%2594%259F%25E9%25AD%259A%25E5%25A1%25AD-%25E6%2596%25B0%25E7%2594%259F-%25E6%2593%25B4%25E5%25A4%25A7-3239777&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2zsUqrMBCZfYfBbfJRO_-B",
-          "published": "2026-11-29T03:19:49+00:00",
-          "summary": "... 淨零. 今 今傳媒 2026年11月28日（六 ... 碳中和目標的藍碳轉型新模式，讓臺灣沿海魚塭不僅能生產漁獲，也能成為守護海洋生態與因應氣候變遷的重要力量。"
+          "title": "亞泥花蓮廠12度奪經濟部減碳績優蟬聯全國單一工廠獲獎紀錄 - 勢傳媒",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://chinatrends.news/archives/99351&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3xpzbxgPT6uHF3g0aTK8Rs",
+          "published": "2026-11-30T08:34:52+00:00",
+          "summary": "面對碳有價時代與水泥產業減碳挑戰，花蓮廠透過替代原料與替代燃料雙軌推動製程減碳，2025年溫室氣體排放量較前一年減少8萬4,610公噸CO₂e，為水泥製程減碳與低碳&nbsp;..."
         },
         {
-          "title": "新店高中「探海尋鹼隊」 以海洋大數據探究<b>淨零</b>新解方獲全國特優 - 自由時報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ltn.com.tw/news/life/breakingnews/5656221&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0att7KGawQR698sne_dp9P",
-          "published": "2026-11-29T02:59:29+00:00",
-          "summary": "新北市立新店高中學生團隊「探海尋鹼隊」，日前參加由國家海洋研究院主辦的「2026第四屆諾大師海洋大數據競賽」，團隊在課業壓力繁重之際仍堅持科學探究，&nbsp;..."
+          "title": "義大醫療體系三院聯手響應永續倡議攜手打造綠色醫療新願景「義」起永續守護生命、延續希望",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://g10.village.tw/uninews_view.php%3Fnew_sn%3D151399&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2xhEWJ2OHOOEX0cOIipHbd",
+          "published": "2026-11-30T07:48:32+00:00",
+          "summary": "【國際環宇時報/尹遵高雄報導】因應全球氣候變遷與淨零排放趨勢，醫療永續已成為醫療產業的重要課題。義大醫療體系積極響應環境永續與健康促進理念，旗下&nbsp;..."
         },
         {
-          "title": "2026/27年冬季季度預報（2026年12月-2027年2月）｜香港天文台(HKO)",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.hko.gov.hk/tc/%25E6%259C%2580%25E6%2596%25B0%25E6%25B6%2588%25E6%2581%25AF/111172/202627%25E5%25B9%25B4%25E5%2586%25AC%25E5%25AD%25A3%25E5%25AD%25A3%25E5%25BA%25A6%25E9%25A0%2590%25E5%25A0%25B1%25EF%25BC%25882026%25E5%25B9%25B412%25E6%259C%2588-2027%25E5%25B9%25B42%25E6%259C%2588%25EF%25BC%2589&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3yxC9S0LmlTy4TY6DbF5RJ",
-          "published": "2026-11-29T01:22:12+00:00",
-          "summary": "在氣候變暖的背景下，香港冬季氣溫有顯著長期上升趨勢。綜合考慮最新「ENSO」狀態的影響、世界各地不同氣候模式預報及其他客觀預報指標，預料香港2026/27 年冬季&nbsp;..."
+          "title": "力求2050<b>淨零</b>排放水利署「減碳作業」改版升級 - 民視新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ftvnews.com.tw/news/detail/2026B30F02M1&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2mYMKyrJ7PycM-mrchsSfX",
+          "published": "2026-11-30T07:31:30+00:00",
+          "summary": "財經中心/陳致帆、宮仲毅台北報導為了落&nbsp;..."
         },
         {
-          "title": "廢除非核家園公投正式跨越門檻獲得通過台灣未來能源政策將面臨重大民意轉折與檢討",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://thetaiwantimes.com/zh/news/cna-6169706c2f3230323631313239303030392e61737078&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2TTDxZMbpZc18AXU9XDDdA",
-          "published": "2026-11-29T01:12:34+00:00",
-          "summary": "然而，隨著全球氣候變遷加劇、淨零碳排壓力逼近，加上國內產業對於穩定且低 ... 近年來，國際供應鏈對台灣的半導體與高科技製造大廠提出了嚴格的綠電與碳中和要求&nbsp;..."
+          "title": "MEPC85會議開幕在即驗船中心關注IMO<b>淨零</b>框架協商進展 - 航貿週刊",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://shippingdigest.tw/news/20261130n3/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2j7n_tWVaq0aDDfsAbawNj",
+          "published": "2026-11-30T06:54:47+00:00",
+          "summary": "【記者周家仰／台北報導】. △MEPC 85 IMO淨零框架協商焦點。（圖：驗船中心提供）. 國際海事組織（IMO）將於十一月三十日至十二月三日在倫敦舉行海洋環境&nbsp;..."
         }
       ]
     }
