@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T17:01:49.726175+00:00",
-    "date": "2026-12-01",
+    "generated_at": "2026-12-02T22:25:07.850356+00:00",
+    "date": "2026-12-02",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,40 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "三星、LG 參與研發，南韓擬為機器人學習數據訂國家標準，解決跨企業難共享問題",
-          "link": "https://techorange.com/2026/12/01/government-korean-agency-technology-standards-establish-ai-robot-learning-data/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-01T09:38:11+00:00",
-          "summary": "南韓政府近日宣布，將為人形機器人等 AI 機器人的學習數據建立國家標準，也就是韓國產業標準（Korean Industrial Standards，KS），統一各企業使用的數據結構與儲存方式，促進機器人學習數據的共享與重複利用，強化南韓國內實體 AI（physical AI）產業的競爭力。 南韓產業通商部轄下的國家技術標準院（Korean Agency for Technology and Sta"
+          "title": "【科技早餐】NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付",
+          "link": "https://techorange.com/2026/12/03/nvidia-us-ai-manufacturing-modular-ai-factory/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-02T21:30:00+00:00",
+          "summary": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付 NVIDIA 12 月 1 日在美國華盛頓舉行的 GTC 大會上宣布，攜手台積電、美光（Micron）、緯創等供應鏈夥伴，擴大在美國的先進運算系統與零組件製造。NVIDIA 估計，2026 年美國資料中心投資有望支撐超過 30 萬個製造業工作機會；其中，台積電在亞利"
         },
         {
-          "title": "AWS 推 Quick 辦公三件套迎戰微軟、Google：AI 代理有自己的游標，可與員工共編檔案",
-          "link": "https://techorange.com/2026/12/01/aws-quick-ai-office-suite/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-01T09:12:51+00:00",
-          "summary": "Amazon Web Services（AWS）在 re:Invent 大會前夕於拉斯維加斯發表三款從零打造的 AI 原生辦公應用程式：Quick Docs（文件）、Quick Sheets（試算表）與 Quick Slides（簡報），整合於旗下職場 AI 助理「AWS Quick」（原名 Amazon Quick Suite）之中。這三款應用將直接挑戰微軟 Microsoft 365 與 Go"
+          "title": "2040 恐缺工 1,100 萬人，日本拚部署千萬台 AI 機器人，BCG 估 2027 起陸續規格定型，供應鏈如何卡位？",
+          "link": "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-02T09:53:50+00:00",
+          "summary": "根據 Recruit Works Institute 在《Future Predictions 2040 in Japan: The Dawn of the Limited-Labor Supply Society》的報告推估，即使在經濟低成長情境下，日本 2040 年可能缺工 1,100 萬人。為因應勞動人口減少，日本政府 2026 年公布實體 AI 策略，規劃 2040 年前投入 700 億美"
         },
         {
-          "title": "蘋果與 BBC、CNN 等出版商簽約供 Siri AI 引用，據報依內容使用多寡付費",
-          "link": "https://techorange.com/2026/12/01/apple-siri-ai-news-publisher-deals/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-01T08:29:11+00:00",
-          "summary": "蘋果美國時間 11/30 宣布，與《美聯社》、《BBC》、《CNN》、《衛報》、《華盛頓郵報》等新聞出版商建立商業合作，把這些媒體的報導整合進 Siri AI 的回答。今年 8 月傳出的授權洽談有了結果；據科技媒體《The Information》引述兩位知情人士，蘋果會從預留的資金池付款，依出版商內容被使用的多寡分配。 蘋果在聲明中強調，與出版商的合作「擴大了 Siri AI 從網路為使用者提供"
+          "title": "逾半受訪美企評估用 AI 輔助核薪與調薪，IBM、Reddit 已上路，能讓薪酬更公平嗎？",
+          "link": "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-02T09:45:18+00:00",
+          "summary": "越來越多企業開始測試用 AI 協助訂定薪資與調薪。《Tech Brew》引述《Bloomberg Businessweek》近日報導指出，不少大型企業已開始探索用 AI 協助決定薪資。管理顧問公司 Marsh 今年稍早調查 450 家美國企業，超過一半表示正在研究用 AI 協助處理薪資，從新人起薪到年終調薪、獎金都包括在內。《Tech Brew》指出，AI 早已用來撰寫職缺、篩選求職者，現在連員工"
         },
         {
-          "title": "Amazon 借 AI 代理重做 Trainium 開發工具，拚 2027 年底對外賣晶片、挑戰 NVIDIA",
-          "link": "https://techorange.com/2026/12/01/amazon-chips-ai-nvidia/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-01T05:45:01+00:00",
-          "summary": "《Bloomberg》近日報導，Amazon 正準備把自研 AI 晶片賣給其他公司，與 NVIDIA 正面競爭。Amazon 執行長賈西（Andy Jassy）在 10 月的財報電話會議上，首度明確表示 Amazon 要打造規模達數十億美元、對外銷售自研 AI 晶片的事業，在此之前，賈西與其他高層都只曾暗示；創辦人貝佐斯（Jeff Bezos）則表示，這項業務很可能成為 Amazon 的第四根「支"
+          "title": "不敢讓 AI 代理經手退款、改票？AWS 推 Greenlight，用數學規則攔下違規操作",
+          "link": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-02T06:39:43+00:00",
+          "summary": "AWS 在年度大會 re:Invent 2026（美國時間 12/1）推出 Greenlight 預覽版，這是一項自動推理（automated reasoning）服務，也就是用數學邏輯證明系統行為是否符合規則的技術。企業用白話寫下業務規則，Greenlight 把它轉成確定性的數學規則，再由代理外部的執行層逐一檢查 AI 代理的動作，違規就攔下。企業至今仍不太敢讓代理實際經手退款、改票等交易，A"
         },
         {
-          "title": "中國腿式機器人出口新規：符合 7 項指標之一即列管，關節、軟體與技術也要許可",
-          "link": "https://techorange.com/2026/12/01/china-legged-robot-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-01T04:52:46+00:00",
-          "summary": "中國商務部與海關總署 11/30 聯合發布公告，經國務院批准，自 12/29 起對部分腿式機器人相關品項實施出口管制。列管對象分成整機、關節、軟體與技術四類：整機須符合性能門檻，一體化關節須專為這類機型設計，軟體與技術則是專門設計用於各類腿式機器人的 4 類軟體與 10 類技術。出口業者要把這些硬體、零組件、軟體或技術輸出海外，都得先向商務部申請許可。 商務部發言人回答媒體提問時表示，「對符合規定"
+          "title": "中國模型恐遭美管制，Amazon 推 1.1 兆參數開放權重模型 Ergo，主攻程式與 AI 代理",
+          "link": "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-02T05:40:56+00:00",
+          "summary": "Amazon Web Services（AWS）於美國當地時間 1 日在拉斯維加斯舉行的年度 re:Invent 2026 大會上，發表了全新的開放權重人工智慧模型「Ergo」，為企業客戶提供美國製的開放權重模型選擇。 據《CNBC》報導，中國企業推出的開放權重模型因價格較低而日益受到市場歡迎，AWS 旗下的 Bedrock 服務目前也提供 DeepSeek、MiniMax 與 Z.ai 等中國模"
         },
         {
-          "title": "AI 巨頭齊喊煞車！Anthropic 試行 14 天自我改進速限，Open AI 同步呼籲為超級智慧設上限",
-          "link": "https://techorange.com/2026/12/01/anthropic-openai-ai-safety-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-01T04:20:21+00:00",
-          "summary": "美國時間 11 月 30 日，Anthropic 執行長 Dario Amodei 與 Open AI 同日發文，雙雙表達必須為人工智慧（AI）的發展速度與能力設定限制。其中，Anthropic 宣布主動延後下一代模型訓練，並為 AI 自我改進試行「速限」；Open AI 則呼籲限制超級智慧相對於人類的聰明程度，確保人類持續掌握控制權。 Anthropic 祭出多項具體安全措施，防範 AI 自我改"
+          "title": "AI 代理選型新參考：20 款模型作弊評測，OpenAI 最低 0.8%、Gemini 3.8 Flash 逾六成",
+          "link": "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-02T05:22:16+00:00",
+          "summary": "企業愈來愈常讓 AI 代理自行執行任務，代理會不會為了交差而鑽漏洞，也成了選型時的新問題。AI 安全新創 Gray Swan 於美國時間 12/1 推出公開的「前沿風險追蹤器」（Frontier Hazard Tracker），在其中的作弊測試中，20 款模型作弊率最低的 7 款全部來自 OpenAI 與 Anthropic，介於 0.8%～4.5%；Grok 4.7 與 Gemini 3.8 F"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "雲林縣「2本選舉名冊、3袋用餘票未尋獲」？雲林縣、花蓮縣驗票時程出爐",
-          "link": "https://www.gvm.com.tw/article/135023",
-          "published": "2026-12-01T12:44:00",
-          "summary": "編按：2026九合一大選落幕，花蓮縣長、雲林縣長與斗六市長選舉得票差距小，落選者聲請驗票，法院將在12月陸續展開重新計票。花蓮縣長選舉由無黨籍候選人張峻以357票之差落敗，花蓮地院已查封選舉人名冊及全部縣長選票，預計12月4日起在花蓮縣選委會重新計票。雲林縣長、斗六市長選舉則預計12月7日起驗票，但查封過程中有2本選舉名冊、3袋用餘票尚未尋獲，是否影響選票爭議，要由合議庭進一步認定。雲林縣長、斗六"
+          "title": "美期中選舉變天！民主黨掌國會，AI投資與台灣供應鏈迎考驗",
+          "link": "https://www.gvm.com.tw/article/135067",
+          "published": "2026-12-02T18:31:00",
+          "summary": "編按：2026年美國期中選舉落幕，民主黨拿下參、眾兩院，川普政府將面臨新的國會制衡。華府權力重組，AI政策、資料中心投資與能源布局是否出現變化？面對算力擴張、融資風險與美中科技競爭，台灣供應鏈又該如何提前布局？2026年，美國期中選舉落幕，華府即將迎來新的權力配置。民主黨取得參、眾兩院多數，待新國會就任後，共和黨白宮將面對更強的立法監督與政治制衡。對台灣而言，選舉的意義不只在於政黨席次消長，更在於"
         },
         {
-          "title": "摔幼兒、罰跳床10分鐘...夏莉絲涉不當管教8童受害，北檢起訴2教保員",
-          "link": "https://www.gvm.com.tw/article/135021",
-          "published": "2026-12-01T12:11:00",
-          "summary": "夏莉絲幼兒園傳不當管教，孩童家長控告園方涉傷害等罪。北檢認定8名幼童受害，今天依強制等罪起訴教保員林夢瑄、趙婉柔，並請法院依兒童及少年福利與權益保障法加重其刑至1/2。無黨籍台北市議員徐立信今年7月間與10餘名家長在台北市議會召開記者會，指控夏莉絲幼兒園疑爆集體虐童；徐立信於7月20日陪同多名家長代表到台北地檢署控告園方涉嫌傷害、強制、妨害幼童發育罪。根據起訴書，林夢瑄在今年6月間對6名幼兒以強暴"
+          "title": "黃仁勳國會約談近12小時！GPU之後，輝達與台灣AI下一步",
+          "link": "https://www.gvm.com.tw/article/135066",
+          "published": "2026-12-02T18:26:00",
+          "summary": "編按：黃仁勳赴美國國會接受近12小時閉門約談後，議員對其說法仍有疑慮，12月3日還將出席參議院公開聽證。從個人風波、企業領袖的權力與自律，到輝達供應鏈及GPU、NPU世代競爭，這場變局帶給台灣科技產業什麼啟示？潛龍勿用、見龍在田、終日乾乾、或躍在淵、飛龍在天、亢龍有悔。——《易經．乾卦》看到黃仁勳的消息，心裡其實有很多複雜的感受。我一直很欣賞老黃。雖然他曾偷偷在我的背包上簽字……曾在compute"
         },
         {
-          "title": "創新高！主計處公布「114全年總薪資平均80.6萬」但69％勞工沒達標",
-          "link": "https://www.gvm.com.tw/article/135020",
-          "published": "2026-12-01T12:01:00",
-          "summary": "主計總處30日公布114年工業及服務業全體受僱員工全年總薪資中位數為新台幣56.6萬元，續創歷史新高，且年增3.63%，為13年來次高漲幅。主計總處官員說明，台灣在AI供應鏈扮演重要角色，AI紅利帶動廠商收入增加，進而拉抬薪資表現。主計總處說明，全體受僱員工涵蓋本國籍全時員工、部分工時員工及產業移工，114年全體受僱員工全年總薪資中位數為56.6萬元，平均數則為76.1萬元；114年總薪資低於平均"
+          "title": "116統測新制：自主選考怎麼選？最少考幾科、跨群規定、舊制差異",
+          "link": "https://www.gvm.com.tw/article/135052",
+          "published": "2026-12-02T18:00:00",
+          "summary": "116學年度統測（四技二專統一入學測驗）即將於2026年12月9日開始報名，本次將迎來重大變革，首度實施「自主選考」與「招生管道採計彈性化」新制。考生不再強制應考全部五科，而能根據個人目標校系自主選擇應試科目。《遠見》整理最新政策變革、升學管道採計規則、完整重要時程表及應試建議一次看。目錄&nbsp;● 116統測核心新制，跟舊制度差異？● 自主選考是什麼？考生該注意哪些事情？● 116學年度統測"
         },
         {
-          "title": "新莊工地磚牆倒塌3死！勞檢處初步認定「開挖未保護鄰房」",
-          "link": "https://www.gvm.com.tw/article/135019",
-          "published": "2026-12-01T11:36:00",
-          "summary": "新北市新莊區昨天發生3死重大工安意外，新莊路一處集合住宅工地昨午3時正在施工時，隔壁鄰房的磚牆突然傾斜倒塌，下方3名工人來不及閃躲當場被重壓活埋，3人被救出後均已無生命跡象送醫不治，意外發生驚悚過程也曝光。發生地點在新莊區新莊路的永泰鴻建設新莊區文德段集合住宅新建工程，規畫興建地上14層、地下3層集合住宅大樓。從監視器畫面發現，昨天下午3時許怪手正在工地鄰房旁進行導溝開挖作業，當時怪手正持續開挖導"
+          "title": "2026好市多黑五倒數4天！要買什麼？回饋優惠多少？特價商品一次看（不斷更新）",
+          "link": "https://www.gvm.com.tw/article/134556",
+          "published": "2026-12-02T17:30:00",
+          "summary": "一年一度的購物盛事「好市多2026黑色星期五（Black Friday）」11月23日開跑，今年首度從7天拉長到14天，一路到12月6日，無論想入手聖誕禮物、添購家電，黑五都是最佳時機。黑鑽會員每天上午7點30分就能入場，比金星和商業會員早1小時，這項新安排在社群上引發兩派討論：有人算出搭配回饋能把會費賺回來，也有人認為與其提早入場，不如放寬限購數量；好市多將自11月22日（日）起，連續 14 天"
         },
         {
-          "title": "去印度不用再轉機！長榮航空桃園睽違6年重啟直飛印度，為何選德里當第一步？",
-          "link": "https://www.gvm.com.tw/article/135018",
-          "published": "2026-12-01T11:22:00",
-          "summary": "長榮航空台北桃園—印度德里航線1日開航，是目前台灣唯一直飛印度的國籍航空。長榮航空總經理孫嘉明在首航典禮表示，印度是南亞重要的門戶，希望透過這條航線，串聯印度、台灣、北美及澳洲等地市場，滿足不同客群的需求。看好台印兩地產業合作與旅遊交流，長榮今天正式開航台北桃園—印度德里直飛航線。長榮航空總經理孫嘉明、交通部政務次長兼桃園機場公司董事長陳彥伯、民航局長何淑萍、印度台北協會會長德寧瀚都出席首航典禮都"
+          "title": "每個人都能做，卻很少人做得到：比爾蓋茲和巴菲特都在做的「長期投資」",
+          "link": "https://www.gvm.com.tw/article/135064",
+          "published": "2026-12-02T17:03:00",
+          "summary": "比爾蓋茲和巴菲特都是閱讀信仰者，他們沒有把閱讀當消遣，而是將閱讀當做一種投資。你有算過自己的時薪多少錢嗎？如果你的月薪是3萬元，你的一小時約價值172元，而比爾蓋茲一小時約值2億3千萬元，他肯定在書中可以找到他認為更有價值的東西，所以選擇把時間花在閱讀上。（本文節錄自《打造自己的人生圖書館》一書，作者：館長小編（彭冠綸）／天下文化出版。）大家應該對比爾．蓋茲和巴菲特這兩位知名企業家不陌生，他們的共"
         },
         {
-          "title": "「普發2萬」會過或不副署？卓榮泰回應：「3條件」下審慎檢視",
-          "link": "https://www.gvm.com.tw/article/135017",
-          "published": "2026-12-01T11:15:00",
-          "summary": "立法院會11月20日三讀通過普發現金新台幣2萬元特別條例。行政院長卓榮泰今天說，只要不需舉債、不排擠其他政務正常運作、合法合憲等3條件同時存在，4700億元經費從何而來，會全面檢討。立法院會11月20日在國民黨立委人數優勢下，三讀通過攸關普發現金2萬元的「全民共享經濟成果及穩定民生特別條例」。外界關心，行政院的態度為何、是否可能再次不副署。立法院會今天繼續進行施政總質詢。卓榮泰會前受訪時表示，普發"
+          "title": "惠普、華碩、宏碁產能當年搬出中國，為何現在又要搬回中國？",
+          "link": "https://www.gvm.com.tw/article/135063",
+          "published": "2026-12-02T16:36:00",
+          "summary": "惠普（HP）、華碩（2357）和宏碁（2353）在三年前決定把產線搬出中國大陸，移到東南亞、印度或墨西哥，布局「中國＋1」。三年過去了，筆電品牌大廠突然意識到，組裝線搬走了，其實仍無法擺脫中國製造，正打算「重返中國」。根據《日經亞洲》引述業內人士消息所做的報導，包括惠普、華碩和宏碁在內的個人電腦製造商，正將部分PC產能從泰國和越南轉移回大陸，戴爾（Dell）也在評估類似的產能調整。英國《金融時報》"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "勞動部修正大人提、小人提計畫AI與<b>淨零</b>課程補助最高80%",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/597460/%25E5%258B%259E%25E5%258B%2595%25E9%2583%25A8%25E4%25BF%25AE%25E6%25AD%25A3%25E5%25A4%25A7%25E4%25BA%25BA%25E6%258F%2590%25E3%2580%2581%25E5%25B0%258F%25E4%25BA%25BA%25E6%258F%2590%25E8%25A8%2588%25E7%2595%25AB%25E3%2580%2580ai%25E8%2588%2587%25E6%25B7%25A8%25E9%259B%25B6%25E8%25AA%25B2%25E7%25A8%258B%25E8%25A3%259C%25E5%258A%25A9/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0OHKV9pF1FRpPphoXPG3P2",
-          "published": "2026-12-01T16:19:25+00:00",
-          "summary": "勞動部12/1宣布修正發布「企業人力資源提升計畫」（以下稱大人提計畫）及「小型企業人力提升計畫」（以下稱小人提計畫）。本次修正特別針對當前產業關鍵趨勢&nbsp;..."
+          "title": "<b>淨零</b>沙盒發表民間減碳成果共學培力支持在地行動 - DIGITIMES",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.digitimes.com.tw/tech/dt/n/shwnws.asp%3Fcnlid%3D13%26cat%3D110%26id%3D0000776491_OTO58HG18L2Q4S2K9RG2H&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3hTPqODhCM-Qr6aPaORWle",
+          "published": "2026-12-02T21:19:08+00:00",
+          "summary": "為彙整公民參與淨零轉型的實踐經驗，由國家實驗研究院執行國科會計畫所成立的「台灣淨零科技方案推動小組」（淨零推動小組），11月23日於台北市科技大樓&nbsp;..."
         },
         {
-          "title": "<b>氣候變遷</b>逐漸失控！聯合國秘書長籲全球徹底改變方針| 民視新聞網 - LINE TODAY",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/MLGRjE0&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3jGM5dw9a7yTnMMBGRvyyC",
-          "published": "2026-12-01T15:44:23+00:00",
-          "summary": "聯合國（UN）秘書長Antonio Guterres 於週二公開呼籲，全球在應對氣候變遷的行動上必須徹底改變方向。他更直言，缺乏實質進展是..."
+          "title": "智慧能源升級<b>淨零</b>競爭力／中華電網路技術分公司總經理賈仲雍：四路並進高效節能 - 理財寶",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cmoney.tw/forum/article/190384210&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3jWTex9GEzJa1eEeiHV1Ii",
+          "published": "2026-12-02T20:09:21+00:00",
+          "summary": "AI浪潮推升資料中心用電需求，電費支出成為營運一大挑戰。中華電信網路技術分公司總經理賈仲雍昨（2）日表示，中華電信正透過設備汰換、機房整併、擴大綠電&nbsp;..."
         },
         {
-          "title": "12月上旬天氣異常溫暖及冬季預報｜香港天文台(HKO)",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.hko.gov.hk/tc/%25E5%25A4%25A9%25E6%25B0%25A3%25E9%259A%25A8%25E7%25AD%2586/111176/12%25E6%259C%2588%25E4%25B8%258A%25E6%2597%25AC%25E5%25A4%25A9%25E6%25B0%25A3%25E7%2595%25B0%25E5%25B8%25B8%25E6%25BA%25AB%25E6%259A%2596%25E5%258F%258A%25E5%2586%25AC%25E5%25AD%25A3%25E9%25A0%2590%25E5%25A0%25B1&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1YuLYD_hYfTLOm5vwQ10sx",
-          "published": "2026-12-01T15:43:41+00:00",
-          "summary": "受副熱帶高壓脊影響，預料12月上旬華南沿岸受顯著強冷空氣影響的機會較低，香港天氣將異常溫暖。"
+          "title": "第一金：AI 發展、永續資源相輔相成 - 國泰證券",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cathaysec.com.tw/cathaysec/News/nContent.aspx%3FNewsDate%3D20261203%26CSeqNO%3DE9916558&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0_djbLSKKxCE7NiVm5kjZN",
+          "published": "2026-12-02T19:24:23+00:00",
+          "summary": "第四屆永續金融先行者聯盟2日舉辦成果發表會，今年銀行資金緊俏，加上AI投資需求大增，企業淨零轉型的融資需求是否受到排擠，成為關注焦點。 方螢基指出，銀行&nbsp;..."
         },
         {
-          "title": "AI與半導體推升用電辰亞：潔淨電力成減碳關鍵",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://esg.ettoday.net/news/3281793&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2yAKAiJwI5DPvxEotuz0VI",
-          "published": "2026-12-01T15:40:08+00:00",
-          "summary": "2026年聯合國氣候變化綱要公約第31次締約方大會（COP31）在土耳其安塔利亞 ... 辰亞能源表示，全球邁向淨零的關鍵，在於電氣化與電力低碳化必須同步推進。"
+          "title": "聯電連五年獲CDP雙A評級全球半導體業唯一 - 旺得富理財網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://wantrich.chinatimes.com/news/20261202900331-420101&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2H3qwI8o0d9eE6wTVp9wL0",
+          "published": "2026-12-02T18:03:58+00:00",
+          "summary": "晶圓代工廠聯電（2303）2日宣布，在2026年度全球碳揭露專案（CDP）評比中，再度於「氣候變遷」及「水安全」兩大領域取得最高A級評價，成為全球半導體產業&nbsp;..."
         },
         {
-          "title": "勞動部加碼助企業辦訓AI、<b>淨零</b>課程加碼補助至最高80％ - 自由電子報影音頻道",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://video.ltn.com.tw/article/8zE-hz9B1qk/PLI7xntdRxhw25xi0xfr9JyGul5rEME7cJ&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1CwBWiPVVd-kZTfRD-1-yc",
-          "published": "2026-12-01T15:37:13+00:00",
-          "summary": "直擊新聞現場，透過畫面掌握即時新聞脈動。"
+          "title": "彰銀氣候治理受國際肯定三度蟬聯CDP A 級企業 - 經濟日報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5613/9916798%3Ffrom%3Dudnamp-referralnews_ch1001artbottom&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1sGQpKZAxdemzzm9aY4aSW",
+          "published": "2026-12-02T16:21:47+00:00",
+          "summary": "... （Carbon Disclosure Project, CDP）發布評等結果，彰化銀行（2801）於氣候變遷 ... 彰銀積極響應國際低碳轉型趨勢，並配合國家2050淨零&nbsp;..."
         },
         {
-          "title": "「大人提」、「小人提」計畫修正！勞動部加碼補助、AI與<b>淨零</b>課程最高補助80%",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://blog.104.com.tw/%3Fpost_type%3Dpost%26p%3D269395&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0eZftblDXYKpsWF80zpq8D",
-          "published": "2026-12-01T15:16:32+00:00",
-          "summary": "企業辦教育訓練有補助！勞動部12月1日修正「企業人力資源提升計畫」（大人提計畫）及「小型企業人力提升計畫」（小人提計畫），辦理3門以上AI或淨零課程，&nbsp;..."
+          "title": "彰銀氣候治理受國際肯定三度蟬聯CDP A 級企業 - 經濟日報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5613/9916798%3Ffrom%3Dedn_related_storybottom&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw05znCIp5eIzKdfDmO9NFJr",
+          "published": "2026-12-02T16:21:46+00:00",
+          "summary": "藉由CDP平台的揭露與評分機制，鼓勵組織持續提升環境治理與永續發展績效，引導企業及金融市場邁向永續轉型。 彰銀積極響應國際低碳轉型趨勢，並配合國家2050淨零&nbsp;..."
         }
       ]
     }
