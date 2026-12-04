@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T22:25:07.850356+00:00",
-    "date": "2026-12-02",
+    "generated_at": "2026-12-04T01:46:05.649949+00:00",
+    "date": "2026-12-04",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,40 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "【科技早餐】NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付",
-          "link": "https://techorange.com/2026/12/03/nvidia-us-ai-manufacturing-modular-ai-factory/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-02T21:30:00+00:00",
-          "summary": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付 NVIDIA 12 月 1 日在美國華盛頓舉行的 GTC 大會上宣布，攜手台積電、美光（Micron）、緯創等供應鏈夥伴，擴大在美國的先進運算系統與零組件製造。NVIDIA 估計，2026 年美國資料中心投資有望支撐超過 30 萬個製造業工作機會；其中，台積電在亞利"
+          "title": "怕標 AI 影響觸及？Instagram 稱標籤本身不限分發，逼真 AI 內容不標才失去推薦",
+          "link": "https://techorange.com/2026/12/04/instagram-undisclosed-realistic-ai-content/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-04T00:10:00+00:00",
+          "summary": "Instagram 於美國時間 12/2 更新 AI 內容的標示做法，協助用戶辨識由 AI 製作的一般（非廣告）內容。過去平台只要求創作者揭露逼真的影片與擬真的聲音，現在 AI 生成的逼真圖片也必須揭露；從當天起陸續推出的新措施，則讓未標示的逼真 AI 內容，在創作者補上 AI 標籤之前，不具推薦資格。 《TechCrunch》指出，這次調整的背景，是 AI 生成的圖片愈來愈難和真實照片區分。對在"
         },
         {
-          "title": "2040 恐缺工 1,100 萬人，日本拚部署千萬台 AI 機器人，BCG 估 2027 起陸續規格定型，供應鏈如何卡位？",
-          "link": "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-02T09:53:50+00:00",
-          "summary": "根據 Recruit Works Institute 在《Future Predictions 2040 in Japan: The Dawn of the Limited-Labor Supply Society》的報告推估，即使在經濟低成長情境下，日本 2040 年可能缺工 1,100 萬人。為因應勞動人口減少，日本政府 2026 年公布實體 AI 策略，規劃 2040 年前投入 700 億美"
+          "title": "【科技早餐】中國科技三巨頭傳加碼國產 AI 晶片！OpenAI 最快約 5 小時完成英國最難資安測試",
+          "link": "https://techorange.com/2026/12/04/china-ai-chips-openai-cybersecurity-test/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-03T21:30:00+00:00",
+          "summary": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊中國科技三巨頭傳調整 NVIDIA 採購預算，加碼國產 AI 晶片 《Reuters》12 月 2 日引述知情人士報導，騰訊（Tencent）、阿里巴巴（Alibaba）及字節跳動（ByteDance）正調整 2027 年 AI 晶片及算力採購預算，將部分原定投入 NVIDIA 晶片及相關服務的資金轉向中國供應商。騰訊原先計畫明年至少投入 42 "
         },
         {
-          "title": "逾半受訪美企評估用 AI 輔助核薪與調薪，IBM、Reddit 已上路，能讓薪酬更公平嗎？",
-          "link": "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-02T09:45:18+00:00",
-          "summary": "越來越多企業開始測試用 AI 協助訂定薪資與調薪。《Tech Brew》引述《Bloomberg Businessweek》近日報導指出，不少大型企業已開始探索用 AI 協助決定薪資。管理顧問公司 Marsh 今年稍早調查 450 家美國企業，超過一半表示正在研究用 AI 協助處理薪資，從新人起薪到年終調薪、獎金都包括在內。《Tech Brew》指出，AI 早已用來撰寫職缺、篩選求職者，現在連員工"
+          "title": "把老師傅經驗寫成軟體！AppWorks Demo Day 新創讓 AI 走進品檢、合規與工安現場",
+          "link": "https://techorange.com/2026/12/03/appworks-demo-day-33-ai-manufacturing-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-03T10:05:01+00:00",
+          "summary": "AppWorks（之初加速器）與緯創資通於 2026 年 12 月 3 日在台北萬豪酒店舉辦聯合 Demo Day，共 25 組團隊登台：包含 19 組 AppWorks Accelerator 第 33 屆（AW#33）、4 組緯創加速器第 11 屆（Wistron Accelerator #11），以及 2 組緯創算力捐贈計畫受贈團隊。 本屆 AW#33 台北場 19 組新創中，有 11 組聚"
         },
         {
-          "title": "不敢讓 AI 代理經手退款、改票？AWS 推 Greenlight，用數學規則攔下違規操作",
-          "link": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-02T06:39:43+00:00",
-          "summary": "AWS 在年度大會 re:Invent 2026（美國時間 12/1）推出 Greenlight 預覽版，這是一項自動推理（automated reasoning）服務，也就是用數學邏輯證明系統行為是否符合規則的技術。企業用白話寫下業務規則，Greenlight 把它轉成確定性的數學規則，再由代理外部的執行層逐一檢查 AI 代理的動作，違規就攔下。企業至今仍不太敢讓代理實際經手退款、改票等交易，A"
+          "title": "AI 讓個人工作更快，為何反而可能拖慢團隊？調查：表現最好的團隊用 AI 更頻繁，也更常刪減低價值的 AI 工作",
+          "link": "https://techorange.com/2026/12/03/ai-makes-individuals-faster-teams-slower/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-03T07:47:17+00:00",
+          "summary": "AI 原本是設計來幫人節省時間的工具，卻可能讓人工作得更多。社會心理學家、Superteams 公司創辦人 Ron Friedman 近日在《哈佛商業評論》撰文指出，越來越多研究顯示，AI 雖然常讓個別員工的工作速度變快，卻會讓團隊變慢；不過 Friedman 調查 1,021 名美國知識工作者也發現，表現最好的團隊成員更常表示 AI 減輕了工作量。 Friedman 引述的研究指出，AI 已經讓"
         },
         {
-          "title": "中國模型恐遭美管制，Amazon 推 1.1 兆參數開放權重模型 Ergo，主攻程式與 AI 代理",
-          "link": "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-02T05:40:56+00:00",
-          "summary": "Amazon Web Services（AWS）於美國當地時間 1 日在拉斯維加斯舉行的年度 re:Invent 2026 大會上，發表了全新的開放權重人工智慧模型「Ergo」，為企業客戶提供美國製的開放權重模型選擇。 據《CNBC》報導，中國企業推出的開放權重模型因價格較低而日益受到市場歡迎，AWS 旗下的 Bedrock 服務目前也提供 DeepSeek、MiniMax 與 Z.ai 等中國模"
+          "title": "語音代理要快還是準？Google 讓 Gemini 4 Live 可調整「思考等級」",
+          "link": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-03T06:04:06+00:00",
+          "summary": "Google 在美國時間 12/2 發表即時語音模型 Gemini 4 Live，宣稱使用者說完話後，模型開始發聲的等待時間能縮短到 0.39 秒，比前代 Gemini 3.8 Live 快 3 倍以上。開發者還能調整模型的「思考等級」，也能開啟「主動視訊」，讓模型看到鏡頭畫面變化就主動開口。 Google 在發表文中點出語音代理（voice agent）的兩難：反應快的模型難以處理複雜的要求，較"
         },
         {
-          "title": "AI 代理選型新參考：20 款模型作弊評測，OpenAI 最低 0.8%、Gemini 3.8 Flash 逾六成",
-          "link": "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-02T05:22:16+00:00",
-          "summary": "企業愈來愈常讓 AI 代理自行執行任務，代理會不會為了交差而鑽漏洞，也成了選型時的新問題。AI 安全新創 Gray Swan 於美國時間 12/1 推出公開的「前沿風險追蹤器」（Frontier Hazard Tracker），在其中的作弊測試中，20 款模型作弊率最低的 7 款全部來自 OpenAI 與 Anthropic，介於 0.8%～4.5%；Grok 4.7 與 Gemini 3.8 F"
+          "title": "Jeff Dean 新創 Discovery Loop 募得 12 億美元種子輪，已執行逾 5,000 次 AI 自動化改進循環",
+          "link": "https://techorange.com/2026/12/03/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-1-2-billion-seed-round/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-03T04:37:43+00:00",
+          "summary": "Google 前科學長 Jeff Dean 共同創辦的 AI 新創 Discovery Loop 近日宣布，完成超額認購的 12 億美元種子輪融資，由 Radical Ventures 與 Khosla Ventures 領投，Lightspeed、Kleiner Perkins、Doerr Capital 與 Google 母公司 Alphabet 跟投。這輪融資還有超過 200 名個人投資者參"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "美期中選舉變天！民主黨掌國會，AI投資與台灣供應鏈迎考驗",
-          "link": "https://www.gvm.com.tw/article/135067",
-          "published": "2026-12-02T18:31:00",
-          "summary": "編按：2026年美國期中選舉落幕，民主黨拿下參、眾兩院，川普政府將面臨新的國會制衡。華府權力重組，AI政策、資料中心投資與能源布局是否出現變化？面對算力擴張、融資風險與美中科技競爭，台灣供應鏈又該如何提前布局？2026年，美國期中選舉落幕，華府即將迎來新的權力配置。民主黨取得參、眾兩院多數，待新國會就任後，共和黨白宮將面對更強的立法監督與政治制衡。對台灣而言，選舉的意義不只在於政黨席次消長，更在於"
+          "title": "00918全年配息5.18元、成長翻倍！大華銀投信揭2027年四大投資機會",
+          "link": "https://www.gvm.com.tw/article/135103",
+          "published": "2026-12-03T19:06:00",
+          "summary": "AI行情還沒結束？大華銀投信揭示2027年的四個投資機會，預期2027年AI將從算力競賽走向獲利驗證，台股、美股、韓股各有成長機會，美債也迎來高殖利率布局時機，高股息ETF則進入總報酬競爭的新階段。歷經2026年下半年AI資本支出疑慮、科技股估值修正，全球股市震盪加劇，2027年投資機會在哪裡？大華銀投信12月3日舉辦2027年度投資展望記者會，執行副總張耿豪認為，AI超級週期並未結束，而是迎來第"
         },
         {
-          "title": "黃仁勳國會約談近12小時！GPU之後，輝達與台灣AI下一步",
-          "link": "https://www.gvm.com.tw/article/135066",
-          "published": "2026-12-02T18:26:00",
-          "summary": "編按：黃仁勳赴美國國會接受近12小時閉門約談後，議員對其說法仍有疑慮，12月3日還將出席參議院公開聽證。從個人風波、企業領袖的權力與自律，到輝達供應鏈及GPU、NPU世代競爭，這場變局帶給台灣科技產業什麼啟示？潛龍勿用、見龍在田、終日乾乾、或躍在淵、飛龍在天、亢龍有悔。——《易經．乾卦》看到黃仁勳的消息，心裡其實有很多複雜的感受。我一直很欣賞老黃。雖然他曾偷偷在我的背包上簽字……曾在compute"
+          "title": "逆轉困局、擺脫負能量！領導人必備三大韌性樂觀策略",
+          "link": "https://www.gvm.com.tw/article/135102",
+          "published": "2026-12-03T18:24:00",
+          "summary": "企業面臨裁員、營運衰退或市場變局時，員工容易陷入悲觀與無力感，連帶影響工作績效與團隊士氣。領導人不能只靠喊話激勵，而應建立「韌性樂觀」文化，帶領團隊在逆境中找回行動力。企業經歷裁員、客戶流失或組織重整後，即使營運逐漸恢復，員工卻不一定能走出低潮。曾有一位高階主管發現，公司狀況已經好轉，團隊卻變得沉默，員工不再主動提出新構想，開會時也總是擔心下一次危機何時到來。這反映出企業面臨的不只是營運問題，更是"
         },
         {
-          "title": "116統測新制：自主選考怎麼選？最少考幾科、跨群規定、舊制差異",
-          "link": "https://www.gvm.com.tw/article/135052",
-          "published": "2026-12-02T18:00:00",
-          "summary": "116學年度統測（四技二專統一入學測驗）即將於2026年12月9日開始報名，本次將迎來重大變革，首度實施「自主選考」與「招生管道採計彈性化」新制。考生不再強制應考全部五科，而能根據個人目標校系自主選擇應試科目。《遠見》整理最新政策變革、升學管道採計規則、完整重要時程表及應試建議一次看。目錄&nbsp;● 116統測核心新制，跟舊制度差異？● 自主選考是什麼？考生該注意哪些事情？● 116學年度統測"
+          "title": "等了14年才點頭！頤宮邀來香港「一樂燒鵝」客座，四天餐期憑什麼秒殺？",
+          "link": "https://www.gvm.com.tw/article/135101",
+          "published": "2026-12-03T18:08:00",
+          "summary": "年末最強客座之一，連續蟬聯9年米其林三星的「頤宮」中餐廳，邀請香港中環「一樂燒鵝」來台客座，於12月3日至6日開放午、晚共八個餐期。儘管單點燒鵝每隻售價破萬元，訂位仍迅速完售。這家收服周潤發、陳奕迅、劉嘉玲等一眾港星的燒鵝店究竟紅什麼？君品酒店「頤宮」中餐廳，於12月3日至6日邀請香港中環連續12年榮獲米其林一星的「一樂燒鵝」來台客座。一樂燒鵝是香港中環連續12年榮獲香港米其林一星的名店，就連周潤"
         },
         {
-          "title": "2026好市多黑五倒數4天！要買什麼？回饋優惠多少？特價商品一次看（不斷更新）",
-          "link": "https://www.gvm.com.tw/article/134556",
-          "published": "2026-12-02T17:30:00",
-          "summary": "一年一度的購物盛事「好市多2026黑色星期五（Black Friday）」11月23日開跑，今年首度從7天拉長到14天，一路到12月6日，無論想入手聖誕禮物、添購家電，黑五都是最佳時機。黑鑽會員每天上午7點30分就能入場，比金星和商業會員早1小時，這項新安排在社群上引發兩派討論：有人算出搭配回饋能把會費賺回來，也有人認為與其提早入場，不如放寬限購數量；好市多將自11月22日（日）起，連續 14 天"
+          "title": "Spotify年度回顧怎麼看？2026 Wrapped台灣榜單出爐，BTS、周杰倫、盧廣仲稱霸",
+          "link": "https://www.gvm.com.tw/article/135100",
+          "published": "2026-12-03T17:57:00",
+          "summary": "Spotify 正式公布 2026 Wrapped 台灣年度排行榜，揭曉定義台灣樂迷這一年的歌曲、專輯及歌手！從國片音樂熱潮、現象級 K-Pop，到橫跨不同世代的華語樂壇巨星，皆在今年的年度榜單中繳出亮眼成績。Spotify 亞洲區音樂總監 Kossy Ng 表示：「今年台灣十大熱門歌曲中，有半數出自台灣藝人。從走出大銀幕、不斷掀起聆聽熱潮的電影原聲帶，到持續引領華語流行音樂的指標性歌手，年度榜單"
         },
         {
-          "title": "每個人都能做，卻很少人做得到：比爾蓋茲和巴菲特都在做的「長期投資」",
-          "link": "https://www.gvm.com.tw/article/135064",
-          "published": "2026-12-02T17:03:00",
-          "summary": "比爾蓋茲和巴菲特都是閱讀信仰者，他們沒有把閱讀當消遣，而是將閱讀當做一種投資。你有算過自己的時薪多少錢嗎？如果你的月薪是3萬元，你的一小時約價值172元，而比爾蓋茲一小時約值2億3千萬元，他肯定在書中可以找到他認為更有價值的東西，所以選擇把時間花在閱讀上。（本文節錄自《打造自己的人生圖書館》一書，作者：館長小編（彭冠綸）／天下文化出版。）大家應該對比爾．蓋茲和巴菲特這兩位知名企業家不陌生，他們的共"
+          "title": "把名醫的腦袋變成AI！鴻海揭醫療模型布局，拚三年內完成系列取證",
+          "link": "https://www.gvm.com.tw/article/135099",
+          "published": "2026-12-03T17:43:00",
+          "summary": "想掛名醫門診，卻發現前面還有上百名病人在排隊，如果能將名醫累積數十年的臨床經驗變成AI，讓不同地區、不同資歷的醫師都能借助這些專業知識協助診斷，是否有機會改變現有的就醫模式？鴻海科技集團B事業群暨數位健康總經理姜志雄今（3）日透露，鴻海正積極布局多模態醫學模型，從心房顫動、視網膜疾病到乳癌、肺癌等，已有一系列開發及取證規劃，目標在未來兩至三年內陸續完成相關醫療器材軟體（SaMD）取證。「最好的診斷"
         },
         {
-          "title": "惠普、華碩、宏碁產能當年搬出中國，為何現在又要搬回中國？",
-          "link": "https://www.gvm.com.tw/article/135063",
-          "published": "2026-12-02T16:36:00",
-          "summary": "惠普（HP）、華碩（2357）和宏碁（2353）在三年前決定把產線搬出中國大陸，移到東南亞、印度或墨西哥，布局「中國＋1」。三年過去了，筆電品牌大廠突然意識到，組裝線搬走了，其實仍無法擺脫中國製造，正打算「重返中國」。根據《日經亞洲》引述業內人士消息所做的報導，包括惠普、華碩和宏碁在內的個人電腦製造商，正將部分PC產能從泰國和越南轉移回大陸，戴爾（Dell）也在評估類似的產能調整。英國《金融時報》"
+          "title": "藍營2028誰扛旗才能翻轉？盧秀燕、韓國瑜、侯友宜三強他這麼看",
+          "link": "https://www.gvm.com.tw/article/135098",
+          "published": "2026-12-03T17:30:00",
+          "summary": "2026年地方大選，國民黨雖拿下全國半數縣市，但多座城池遭翻盤，特別是六都的台中市，市長盧秀燕交棒失敗，更讓藍營的2028年布局出現亂流。經此一役，盧秀燕雖未丟失2028年門票，但已不再是藍營共主，有望在2028年扛起大旗的還有立法院長韓國瑜、新北市長侯友宜。北市議員更指出，檯面諸侯多有損傷，2028年，藍營無法再走過去的「英雄主義路線」，未來不論是誰扛起藍營2028年的大旗，都必須走「集體接班」"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "<b>淨零</b>沙盒發表民間減碳成果共學培力支持在地行動 - DIGITIMES",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.digitimes.com.tw/tech/dt/n/shwnws.asp%3Fcnlid%3D13%26cat%3D110%26id%3D0000776491_OTO58HG18L2Q4S2K9RG2H&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3hTPqODhCM-Qr6aPaORWle",
-          "published": "2026-12-02T21:19:08+00:00",
-          "summary": "為彙整公民參與淨零轉型的實踐經驗，由國家實驗研究院執行國科會計畫所成立的「台灣淨零科技方案推動小組」（淨零推動小組），11月23日於台北市科技大樓&nbsp;..."
+          "title": "<b>氣候變遷</b>疊加超強聖嬰全球11月高溫創新高衝破巴黎協定2℃防線 - 中時新聞網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chinatimes.com/realtimenews/20261203004746-260408&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2fdDH_HdTc7Vz8nEaCMN0g",
+          "published": "2026-12-04T01:17:02+00:00",
+          "summary": "歐洲氣候服務機構「哥白尼」（Copernicus）最新數據顯示，全球11月平均氣溫異常飆升，較工業化前水準高出超過攝氏2.05度。這項數據不僅打破歷史紀錄，&nbsp;..."
         },
         {
-          "title": "智慧能源升級<b>淨零</b>競爭力／中華電網路技術分公司總經理賈仲雍：四路並進高效節能 - 理財寶",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cmoney.tw/forum/article/190384210&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3jWTex9GEzJa1eEeiHV1Ii",
-          "published": "2026-12-02T20:09:21+00:00",
-          "summary": "AI浪潮推升資料中心用電需求，電費支出成為營運一大挑戰。中華電信網路技術分公司總經理賈仲雍昨（2）日表示，中華電信正透過設備汰換、機房整併、擴大綠電&nbsp;..."
+          "title": "《國際社會》<b>氣候變遷</b>疊加全球11月高溫創新高衝破巴黎協定2℃防線 - 富聯網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx%3FSN%3D6380012001%26PU%3D0010&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2qfm_Iq4jjcPx3-4zI60Nh",
+          "published": "2026-12-04T01:09:30+00:00",
+          "summary": "美聯社報導，專家分析本次極端高溫主因是化石燃料燃燒引發的長期氣候變遷，與超強聖嬰現象產生的疊加效應。哥白尼首席氣候科學家伯吉斯（Samantha Burgess）指出&nbsp;..."
         },
         {
-          "title": "第一金：AI 發展、永續資源相輔相成 - 國泰證券",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cathaysec.com.tw/cathaysec/News/nContent.aspx%3FNewsDate%3D20261203%26CSeqNO%3DE9916558&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0_djbLSKKxCE7NiVm5kjZN",
-          "published": "2026-12-02T19:24:23+00:00",
-          "summary": "第四屆永續金融先行者聯盟2日舉辦成果發表會，今年銀行資金緊俏，加上AI投資需求大增，企業淨零轉型的融資需求是否受到排擠，成為關注焦點。 方螢基指出，銀行&nbsp;..."
+          "title": "范建得觀點：COP31總結未獲共識，不代表臺灣可以放慢轉型 - 風傳媒",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.storm.mg/article/11187503&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1guIT9h5pFJe1lc7fasYlv",
+          "published": "2026-12-04T00:47:51+00:00",
+          "summary": "... （COP31）會議，由大會主席主導提出、分別提交的《聯合國氣候變化 ... Climate Change Conference - Advance Unedited Versions (AUVs)】。兩份&nbsp;..."
         },
         {
-          "title": "聯電連五年獲CDP雙A評級全球半導體業唯一 - 旺得富理財網",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://wantrich.chinatimes.com/news/20261202900331-420101&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2H3qwI8o0d9eE6wTVp9wL0",
-          "published": "2026-12-02T18:03:58+00:00",
-          "summary": "晶圓代工廠聯電（2303）2日宣布，在2026年度全球碳揭露專案（CDP）評比中，再度於「氣候變遷」及「水安全」兩大領域取得最高A級評價，成為全球半導體產業&nbsp;..."
+          "title": "華南金碳管理發威奪CDP最高A級綠色金融引領2050<b>淨零</b>轉型 - 鉅亨網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.cnyes.com/news/id/6679641&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1LJs3hvT2t05EETyFOEmm9",
+          "published": "2026-12-03T22:50:09+00:00",
+          "summary": "華南金控獲CDP氣候變遷評比最高A級，擬定轉型計畫、修訂化石燃料投融資政策，朝2050淨零邁進。 華南金控將ESG納入授信評估並發行可持續發展金融債券，&nbsp;..."
         },
         {
-          "title": "彰銀氣候治理受國際肯定三度蟬聯CDP A 級企業 - 經濟日報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5613/9916798%3Ffrom%3Dudnamp-referralnews_ch1001artbottom&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1sGQpKZAxdemzzm9aY4aSW",
-          "published": "2026-12-02T16:21:47+00:00",
-          "summary": "... （Carbon Disclosure Project, CDP）發布評等結果，彰化銀行（2801）於氣候變遷 ... 彰銀積極響應國際低碳轉型趨勢，並配合國家2050淨零&nbsp;..."
+          "title": "卡尼：加拿大無法實現2030年氣候目標 - Radio-Canada",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://ici.radio-canada.ca/rci/zh-hant/%25E6%2596%25B0%25E9%2597%25BB/2304876/%25E5%258D%25A1%25E5%25B0%25BC-%25E5%258A%25A0%25E6%258B%25BF%25E5%25A4%25A7-%25E6%2597%25A0%25E6%25B3%2595-%25E5%25AE%259E%25E7%258E%25B0-2030%25E5%25B9%25B4-%25E6%25B0%2594%25E5%2580%2599-%25E7%259B%25AE%25E6%25A0%2587&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw104wyBSFDpphqwSsfpFGZk",
+          "published": "2026-12-03T20:45:16+00:00",
+          "summary": "逐年追蹤進展. 在視頻中，卡尼宣布了加拿大新的 凈零行動議程 （Net-Zero&nbsp;..."
         },
         {
-          "title": "彰銀氣候治理受國際肯定三度蟬聯CDP A 級企業 - 經濟日報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5613/9916798%3Ffrom%3Dedn_related_storybottom&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw05znCIp5eIzKdfDmO9NFJr",
-          "published": "2026-12-02T16:21:46+00:00",
-          "summary": "藉由CDP平台的揭露與評分機制，鼓勵組織持續提升環境治理與永續發展績效，引導企業及金融市場邁向永續轉型。 彰銀積極響應國際低碳轉型趨勢，並配合國家2050淨零&nbsp;..."
+          "title": "【財經淺談】香港綠色低碳轉型的實踐",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.wenweipo.com/a/202612/04/AP6b11cee7e4b028ec0196ac7d.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1nYzK462iOU6PtyCTkVASC",
+          "published": "2026-12-03T20:38:48+00:00",
+          "summary": "現今，綠色低碳轉型已成為全球主流共識，應對氣候變化的措施與能源轉型正重塑國際貿易和金融格局。"
         }
       ]
     }
