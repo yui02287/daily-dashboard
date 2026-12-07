@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T08:34:21.174335+00:00",
-    "date": "2026-12-06",
+    "generated_at": "2026-12-07T09:28:59.059279+00:00",
+    "date": "2026-12-07",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -10,47 +10,84 @@
     {
       "feed_name": "TechOrange 科技報橘",
       "feed_url": "https://techorange.com/feed/",
-      "items": []
+      "items": [
+        {
+          "title": "串流平台 AI 歌曲路線分歧：YouTube 停發訂閱分潤不封殺，Tidal 全面禁止上架",
+          "link": "https://techorange.com/2026/12/07/youtube-tidal-ai-music-crackdown/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-07T08:23:57+00:00",
+          "summary": "隨著生成式 AI 音樂技術快速普及，串流平台如何平衡技術創新與人類音樂人權益，成為產業核心議題。YouTube 於 12 月 4 日正式宣布，將「完全由 AI 生成」的歌曲（以下簡稱純 AI 歌曲）排除在 YouTube Music 與 YouTube Premium 的訂閱分潤之外，但這類歌曲仍可賺取廣告收入，平台也不禁止上架。此外，YouTube 同步推出「業界首創」的 AI 歌聲偵測工具，並"
+        },
+        {
+          "title": "打樣前就看見成本：美零售集團 Urban Outfitters 導入 AI，把毛利評估提前到設計階段",
+          "link": "https://techorange.com/2026/12/07/urban-outfitters-ai-cost/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-07T06:56:21+00:00",
+          "summary": "美國零售集團 Urban Outfitters Inc.（URBN）正透過 AI 技術深化產品開發與供應鏈管理，試圖改善服飾產業長期面臨的成本資訊落差。 URBN 旗下擁有 Urban Outfitters、Anthropologie、Free People、FP Movement、Nuuly 與 Terrain 等品牌，近期擴大與供應鏈技術商 Bamboo Rose 的合作，導入 Create "
+        },
+        {
+          "title": "微軟執行長納德拉：選 AI 別只追最強模型，先問每項任務「值得多少智慧」",
+          "link": "https://techorange.com/2026/12/07/nadella-two-frontiers-cost-to-outcome/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-07T06:00:08+00:00",
+          "summary": "微軟執行長納德拉（Satya Nadella）美國時間 12/6 在個人部落格發表〈The Two Frontiers of Intelligence〉，把 AI 分成兩個前沿（frontier）：一個是「建構智慧」，也就是把模型做得更強；另一個是「運用智慧來建構」，他稱為「成本對成果前沿」（cost-to-outcome frontier），談的是用智慧能達成什麼、要付出多少成本。外界正熱烈辯論"
+        },
+        {
+          "title": "HeyPCB 要讓電路板像 GitHub 程式碼一樣 Fork，逾 4 萬個設計可用 AI 改版",
+          "link": "https://techorange.com/2026/12/07/heypcb-circuit-world-open-source-pcbs/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-07T04:57:05+00:00",
+          "summary": "美國新創 HeyPCB 的電路板設計庫 Circuit World 在 9 月上線。於美國時間 11/29，HeyPCB 在官方部落格宣布收錄突破 4 萬個開源電路板設計，並稱 Circuit World 正逐漸成為全球開源硬體的集散地；截至 12/7，頁面顯示已收錄 42,192 片印刷電路板（PCB）。使用者能在瀏覽器裡用 AI 解讀電路，把板子 Fork（複製一份到自己帳號再修改）後改版。 "
+        },
+        {
+          "title": "AI 找出部分密碼學弱點，Anthropic、OpenAI 加速自家後量子遷移，拚 2027 上半年完成",
+          "link": "https://techorange.com/2026/12/07/ai-cryptography-weakness-anthropic-openai-pqc-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-07T04:17:01+00:00",
+          "summary": "美國國家安全局（NSA）於 12 月 2 日呼籲立即轉換至後量子密碼學後，事件背後的政府與 AI 實驗室互動內幕及企業應對時程陸續曝光。據《Axios》12 月 6 日獨家報導，包括 Anthropic、OpenAI 在內至少三家前沿 AI 實驗室，自今年夏天起便私下向 NSA 等機構表示，其在可能有助於破解加密的複雜數學上進展遠超預期；該報導亦指出，NSA 對尚未發布模型的審查比外界所知更深入，"
+        },
+        {
+          "title": "【AI 代理人接手補班與招募】Fountain 推出 Orchestra，會一直打電話直到有人接下班次",
+          "link": "https://techorange.com/2026/12/07/fountain-launches-orchestra/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-07T02:44:37+00:00",
+          "summary": "班表出現空缺、應徵者遲遲沒回覆時，主管需要的不是另一個顯示工作卡關的儀表板，而是有人把後續聯繫完成。協助企業招募與管理第一線時薪員工、客戶涵蓋物流、零售、餐飲、醫療與人力派遣等 500 多家雇主的美國軟體公司 Fountain，以此為出發點推出 AI 代理人建置工具 Orchestra。 Orchestra 讓代理人接手例行招募與排班 使用 Orchestra 時，團隊只要描述任務或業務目標，核准"
+        }
+      ]
     },
     {
       "feed_name": "遠見雜誌 - 前進的動力",
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "女性更能兼顧家務與育兒？研究揭「男女多工關鍵差異」刻板印象從哪來",
-          "link": "https://www.gvm.com.tw/article/135114",
-          "published": "2026-12-06T07:00:00",
-          "summary": "女性比男性更擅長一心多用，是社會上普遍存在的刻板印象。無論是處理家務、照顧孩子，還是一邊工作一邊與他人交談，女性似乎更能同時應付多項任務。然而，英國一項心理學研究發現，男性與女性的多工處理能力並沒有明顯差異，真正造成外界觀感不同的，可能是男性在忙碌時更容易忽略他人的談話。英國研究人員進行有趣的研究，他們想知道性別與多工處理能力之間的關係，以及女性擅長一心多用的刻板印象究竟從何而來。過去已有不少研究"
+          "title": "藥局難做又逢赴日買藥潮，佳世達旗下丁丁為何仍想擴張？",
+          "link": "https://www.gvm.com.tw/article/135149",
+          "published": "2026-12-07T11:03:00",
+          "summary": "疫情後，藥局生意愈來愈難賺，除了競爭激烈，國人愛赴日買藥也在分食市場。當醫療已成為佳世達集團僅次於AIoT的第二大成長動能，佳世達董事長陳其宏於台灣醫療科技展透露，2027年醫療事業目標是達成500億元營收。在國內，旗下丁丁藥局已備妥併購銀彈，看準明年下半年可能迎來產業谷底。為何要趁同業倒閉潮伺機擴大規模，背後有何盤算？「錢不是問題，我們資金很足。」談到旗下丁丁藥局的併購計畫，佳世達醫療事業群共同"
         },
         {
-          "title": "養成健康飲食習慣後，連炸雞都不想吃？身體會自動幫你選擇更好的食物",
-          "link": "https://www.gvm.com.tw/article/135142",
-          "published": "2026-12-05T22:43:00",
-          "summary": "自從開始注意飲食後，再吃一些如披薩、炸雞、奶油等不太健康的食物，會感到噁心，甚至想吐。而一些之前難以下嚥的健康食物，現在卻覺得非常好吃。養成健康的飲食習慣後，你會不知不覺愛上更健康、更利於減脂的食物，不用拚命克制自己的食慾，身體會幫你選擇更好的吃法！（本文節錄自《早午餐聖經》一書，作者：吳充／大是文化出版。）「七分吃，三分練」，這個看似不太靠得住的說法，在我身上得到了印證。養成健康的飲食習慣，配合"
+          "title": "職場上真正聰明的人，不只會做事：「高IQ者」都有3種思考能力",
+          "link": "https://www.gvm.com.tw/article/135092",
+          "published": "2026-12-07T10:58:00",
+          "summary": "所謂的「智商」（IQ，IntelligenceQuotient），是用來表示智力水準的指數，也可以理解為一個人的聰明程度。當你聽到「這個人的IQ很高」時，腦中會浮現什麼樣的人？是博學多聞的學者，還是考試總能拿滿分的人？當然，他們都能算是頭腦聰明的人。然而，這和IQ所表達的「聰明」其實不太一樣。（本文節錄自《IQ飆漲30的門薩遊戲》一書，作者：秋谷光輝／大是文化出版。）一般來說，IQ較高的人通常具備"
         },
         {
-          "title": "「得到好處」並不是佔便宜：看到你歡喜接受，對方也會很開心",
-          "link": "https://www.gvm.com.tw/article/40863",
-          "published": "2026-12-05T22:12:00",
-          "summary": "明明應該說「謝謝」卻一直說「不好意思」，你也有過這樣的經驗嗎？其實，每個人都有一顆敏感的「玻璃心」，用全新方法接受你的情緒，今後想度過更輕鬆幸福的人生，並且已經下定決心的話，請重新回想你是否曾因為不習慣他人的親切或好意而封閉了自己的心。步驟1.透過「不拒絕的練習」接受別人的好意當別人想對你好時，你總是馬上說「啊，不用了」「沒關係」，假如有這樣的習慣，請試著改掉。害怕給人添麻煩，擔心別人的好意白費，"
+          "title": "友情通膨時代不再勉強！韓國Z世代為何迷上「鬆散型聚會」？",
+          "link": "https://www.gvm.com.tw/article/135148",
+          "published": "2026-12-07T10:57:00",
+          "summary": "上午8點，首爾咖啡館裡5名參與者上班前聊天，90分鐘沒人問職業、年齡或學歷，時間一到就各自散去。這是韓國MZ世代（千禧世代加Z世代）近來愛上的「鬆散型聚會」，不必維繫交情，也沒有人情負擔，傳訊息就能報名，散場也不用續攤。從吃薯條到玩警察抓小偷，韓國年輕人為什麼開始熱衷這類「無負擔社交」？專家研究跟「友情通膨」其實有關係。實際上怎麼揪團、有哪些玩法？一次看。厭倦了傳統強調深交友情與人情往來的社交模式"
         },
         {
-          "title": "用「極限儲蓄」存70%年收入提早財務自由，值得嗎？這樣換算",
-          "link": "https://www.gvm.com.tw/article/117814",
-          "published": "2026-12-05T21:57:00",
-          "summary": "「極限儲蓄」可以解釋成把70% 以上的年收入存起來。很多人喜歡這樣的存錢挑戰，你也是嗎？每個人的狀況不一樣，與其一味追求一種型態，不如按照自己的價值觀、能力和狀況進行調整，如此你才能達到真正的「財務自由」，提早過自己想要的生活。（本文節錄自《可不可以不上班》一書，作者：麥可・關，方言文化出版，以下為摘文。）布蘭登23歲時進入Google 舊金山灣區的總部工作，他沒有像同事一樣租昂貴的公寓，而是租了"
+          "title": "台股新制上路！盤中零股提前上午8:30委託、9:00開盤",
+          "link": "https://www.gvm.com.tw/article/135147",
+          "published": "2026-12-07T10:19:00",
+          "summary": "台灣證券交易所持續優化盤中零股交易制度，首波調整將於7日開始實施。新制上路後，盤中零股交易委託開始時間將由現行上午9時提前至上午8時30分；開盤時間也由現行上午9時10分，提前至上午9時，與整股交易時間同步。證交所表示，台股自2020年10月開放盤中零股交易，日均量規模持續擴大。尤其近年台股大漲，千金股數量爆增，1張股票動輒新台幣上百萬元、甚至千萬元，零股交易有助降低介入門檻，已成為小資族參與台股"
         },
         {
-          "title": "台積電產能太搶手！魏哲家笑稱沒晶圓可分，超微蘇姿丰追單、博通爆「好朋友」金句",
-          "link": "https://www.gvm.com.tw/article/135140",
-          "published": "2026-12-05T17:26:00",
-          "summary": "美國時間12月4日，台積電（2330）舉行亞利桑那州廠擴廠典禮，美國總統川普與蘋果庫克、超微蘇姿丰、博通陳福陽、高通艾蒙等矽谷巨頭齊聚一堂。面對大客戶搶產能，台積電董事長暨總裁魏哲家一開場便幽默表示「我沒有更多晶圓可以分給你們了」，更點名艾司摩爾、應材等設備商，要客戶直接去跟他們說。魏式幽默隨即引發超微執行長蘇姿丰上台追單、執行長陳福陽爆料「好朋友」婉拒金句的機智對話。在總規模2,650億美元的投"
+          "title": "美股23小時交易新制開跑！台美市場全天候掛鉤",
+          "link": "https://www.gvm.com.tw/article/135146",
+          "published": "2026-12-07T10:12:00",
+          "summary": "美國股市今天開始施行每週5天，每天23小時，近乎全天候的23/5交易模式。市場預期新制初期投資人仍以一般交易時段為主，不過夜間新聞資訊將直接反映在股價上。全球關注美股延長交易如何影響主要股市的資金動向。美國股市自美東時間6日晚間9時（台灣時間7日上午10時）起，開啟歷史性的近乎全天候交易模式。除了週末休市外，市場將即時反應國際政經消息，上市公司、產業與金融資訊。美股近乎全日無休交易新制起跑，除了美"
         },
         {
-          "title": "I人如何在職場開口找人幫忙、還結緣貴人？我的三個技巧",
-          "link": "https://www.gvm.com.tw/article/135088",
-          "published": "2026-12-05T16:01:00",
-          "summary": "最近聽到週邊的I人朋友在抱怨，說工作好多卡關的地方，但是講那麼久，就是不敢跟公司裡的主管或者同事求助，希望他們幫忙。也是I人的我，其實以前也曾以為，要求幫忙是一件丟臉的事情。但如今我只能說，你這樣想就大錯特錯！許多潛在的事業貴人，只要被你點到助人的虛榮感，就樂於幫忙。請使用這三個技巧，I人也可自在開口。最近聽身邊一位朋友大吐苦水，說他手邊的專案卡在陌生的環節，明明隔壁桌同事剛好專精這塊，跨部門也有"
+          "title": "40歲後忙碌半生卻更迷惘？讀《金剛經》學「放下執著」找回自由",
+          "link": "https://www.gvm.com.tw/article/135051",
+          "published": "2026-12-06T23:01:00",
+          "summary": "生命中總有一個時刻，我們會開始真心希望自己變得更好，真心希望自己的生命變得更有意義，並且願意在這件事情上付出努力，這時我們就已開始踏上了人生修行的旅途。在我們提升自我的道路上，對於沒有沒有佛學基礎的人來說，《金剛經》是親近佛法般若智慧最好的第一本書。（本文節錄自《金剛經白話講座》一書，作者：王思迅／如果出版。）我常跟學員說，我們每一個人都有「宗教性」，也都願意修行，但是，不一定每一個人都想信奉某一"
         }
       ]
     },
@@ -59,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "韓國HD現代建設機械CDP<b>氣候變遷</b>應對連兩年獲「A」評級，巴西廠區達成RE100 - BigGo 財經",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/ac116c58-d4f7-4006-9dc6-ec352fa56447&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0sXj476py-07lX9XmR5TK9",
-          "published": "2026-12-06T05:29:00+00:00",
-          "summary": "全球約1萬7,000家受評企業中，僅前5%能獲得A級。該公司以2040年達成RE100、2050年實現碳中和為目標，各廠區並行推動PPA、太陽光電設備與再生能源憑證&nbsp;..."
+          "title": "第11屆Panasonic綠色生活創意設計決賽青年以創新設計回應<b>淨零</b>課題 - 墨新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://more-news.tw/787163/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0F5mRbQTWo1VHVS6wW_S2y",
+          "published": "2026-12-07T08:53:20+00:00",
+          "summary": "△台灣松下電器黃政成總經理宇本屆全體評審合影。 &middot; △「2030年居住空間設計組」由中原大學「軟居，微氣候」奪下金獎。 &middot; △「氫能與多元綠能創新應用組」國立成功&nbsp;..."
         },
         {
-          "title": "韓國Korea Zinc在CDP<b>氣候變遷</b>評鑑獲「領導力A-」，水資源管理也升兩級 - BigGo 財經",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/ba09f367-3312-47db-8231-e8d488144d63&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2_8PQbhSZKuhhnH9RIAOnD",
-          "published": "2026-12-06T05:29:00+00:00",
-          "summary": "能源轉型工作也在同步推進。該公司去年9月與韓華新韓Terawatt Hour簽約，未來20年每年將獲得11GWh規模的再生能源供應，期待藉此每年減少約4,200噸碳排放。澳洲子&nbsp;..."
+          "title": "第11屆Panasonic綠色生活創意設計決賽青年以創新設計回應<b>淨零</b>課題 - 樂上新聞網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news111.com.tw/news/54/13989&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0C0POkQ1Bnggvl0F5t_5fj",
+          "published": "2026-12-07T08:06:18+00:00",
+          "summary": "記者張振興/ 台南報導. 分享. 青年學子以創新設計實力回應全球淨零碳排浪潮！由台灣Panasonic集團主辦、崑山&nbsp;..."
         },
         {
-          "title": "桃園石門水庫楓半馬開跑推運動平權與<b>淨零</b>減碳",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://tyenews.com/2026/12/1438164/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3oIWgWdeQedxc4iPoBo9uq",
-          "published": "2026-12-06T04:18:51+00:00",
-          "summary": "每年度眾所矚目的「2026桃園半程馬拉松石門水庫楓半馬」，於今(6)日上午6時在石門水庫南苑停車場及周邊道路熱鬧開跑，今年賽事為第十一屆，吸引共約6000名跑&nbsp;..."
+          "title": "IMO航運<b>淨零</b>框架再延後，擬2029年生效！業界籲早日敲定、避免重複收費| 新聞| Reccessary",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reccessary.com/zh-tw/news/imo-mepc-85-shipping-net-zero-framework-delay&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw17aGUjPWPrWBzpRePknwwa",
+          "published": "2026-12-07T07:50:38+00:00",
+          "summary": "IMO航運淨零框架（NZF）再度延後。MEPC 85僅提出修正大綱，目標2030年實施。船舶減排未達標如何處理、低碳燃料如何獎勵，將於明年4月續談。"
         },
         {
-          "title": "掌握SBTi 2.0新制！南市助企業布局科學減碳",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://life.tw/article/%25E6%258E%258C%25E6%258F%25A1sbti-20%25E6%2596%25B0%25E5%2588%25B6-%25E5%258D%2597%25E5%25B8%2582%25E5%258A%25A9%25E4%25BC%2581%25E6%25A5%25AD%25E5%25B8%2583%25E5%25B1%2580%25E7%25A7%2591%25E5%25AD%25B8%25E6%25B8%259B%25E7%25A2%25B3-3250964&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1v6qx1UX9Cj694TkU80qJK",
-          "published": "2026-12-06T04:02:05+00:00",
-          "summary": "【勁報記者于郁金/臺南報導】因應全球氣候變遷及淨零排放趨勢，科學基礎減量目標倡議(SBTi)推動企業淨零標準改版，SBTi 2.0已於今(115)年6月發布，為協助在&nbsp;..."
+          "title": "驗船中心：MEPC 85對<b>淨零</b>框架已有修正大綱力拚2030年實施",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.ettoday.net/news/3284712&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0tkzLCmZZxMGaf-YTwsJGx",
+          "published": "2026-12-07T07:32:25+00:00",
+          "summary": "國際海事組織(IMO)海洋環境保護委員會第85次會議(MEPC 85)已於英國倫敦閉幕。本次IMO淨零框架(NZF)已協商出後續修正方向的大綱，惟減排路徑、替代合規及獎勵&nbsp;..."
         },
         {
-          "title": "中華汽車榮獲CDP <b>氣候變遷</b>評分「領導A 級」評級",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://autos.yahoo.com.tw/%25E4%25B8%25AD%25E8%258F%25AF%25E6%25B1%25BD%25E8%25BB%258A%25E6%25A6%25AE%25E7%258D%25B2-cdp-%25E6%25B0%25A3%25E5%2580%2599%25E8%25AE%258A%25E9%2581%25B7%25E8%25A9%2595%25E5%2588%2586-%25E9%25A0%2598%25E5%25B0%258E-%25E7%25B4%259A-023148179.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3xbz3czZA_lRE3zZcc9-S_",
-          "published": "2026-12-06T03:16:04+00:00",
-          "summary": "國際環保非營利組織CDP（Carbon Disclosure Project，碳揭露專案）公布2026年氣候變遷（Climate Change）評比結果，中華汽車從全球逾2萬家揭露企業中&nbsp;..."
+          "title": "興富發首戰台灣企業永續獎奪白金！聚焦4大轉型方向| 太報 - LINE TODAY",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/YarkZEW&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2pL3n7ki7gMDKYEZub2ipK",
+          "published": "2026-12-07T05:50:37+00:00",
+          "summary": "... 氣候變遷、工程安全及供應鏈等轉型風險，將永續數據作為營運改善與策略決策 ... 鎖定AI運算需求打造七級耐震、淨零永續機房 &middot; 從水泥製程到AI無人礦卡&nbsp;..."
         },
         {
-          "title": "掌握SBTi 2.0新制！南市助企業布局科學減碳",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.pchome.com.tw/living/twpowernews/20261206/index-17965244400877947009.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2gkIcdWXMppJUbEGdYx3ji",
-          "published": "2026-12-06T02:45:36+00:00",
-          "summary": "勁報記者于郁金/臺南報導】因應全球氣候變遷及淨零排放趨勢，科學基礎減量目標倡議(SBTi)推動企業淨零標準改版，SBTi 2.0已於今(115)年6月發布，&nbsp;..."
+          "title": "退休金也要做防災！極端天氣如何影響你的養老錢？ - TVBS GOOD",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://esg.tvbs.com.tw/exhibition/extreme-weather/2026-dec/article_5.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3Nsm4pwmMaNaUnFRB0g1xY",
+          "published": "2026-12-07T04:45:41+00:00",
+          "summary": "退休金存得夠不夠，與極端天氣也有關！氣候災害衝擊企業營運，也牽動投資收益。環境正義基金會（EJF）檢視政府基金的氣候風險，勞退、勞保與退撫基金是否也&nbsp;..."
         }
       ]
     }
