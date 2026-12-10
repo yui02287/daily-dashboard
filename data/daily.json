@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T12:22:35.278509+00:00",
-    "date": "2026-12-09",
+    "generated_at": "2026-12-10T15:04:06.710137+00:00",
+    "date": "2026-12-10",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,40 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "「今年是機器人爆發的一年。」數發部次長楊佳玲：台灣要從零組件供應轉型整體解決方案提供者",
-          "link": "https://techorange.com/2026/12/09/taiwan-robotics-conference-total-solution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-09T05:49:50+00:00",
-          "summary": "「2026 台灣機器人年會」今日（12/9）於中央研究院國際會議廳登場，由 TechOrange 科技報橘、台灣人工智慧學校共同主辦，中央研究院資訊科學研究所協辦，以主論壇、機器人挑戰賽與技術工作坊三大活動為主軸，匯聚產官研專家與開發者，共同探討 AI 機器人的技術突破，並促進產業交流與合作。NVIDIA 擔任機器人挑戰賽 AI 技術協辦，Qualcomm 與研華擔任技術工作坊協辦；工研院、鴻海科"
+          "title": "Meta 個人 AI 代理 Muse 登台！傳訊息就能購物、訂位、排行程，寄信下單前怎麼把關？",
+          "link": "https://techorange.com/2026/12/10/meta-launches-muse-personal-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-10T05:47:43+00:00",
+          "summary": "Meta 於 2026 年 12 月 10 日正式宣布，個人 AI 代理（AI Agent）「Muse」繼美國、日本、歐盟等地上線後，即日起在台推出！使用者只要透過 iOS、Android 應用程式或官方網站 Muse.ai 即可啟用。不同於傳統需要學習特定指令的 AI 工具，Muse 就像一位隨時待命的助理，只要像傳訊息給朋友一樣說出目標，它就會自動規劃步驟、串接服務並完成任務，甚至在關閉 Ap"
         },
         {
-          "title": "不靠 GPS、不靠遙控：國防新創 Overland AI 募 3.6 億美元建廠，拚量產全自主地面載具",
-          "link": "https://techorange.com/2026/12/09/overland-ai-raises-autonomous-ground-vehicles/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-09T05:39:17+00:00",
-          "summary": "總部位於美國華盛頓州西雅圖的國防新創公司 Overland AI 宣布完成 3.6 億美元（約新台幣 119 億元）B 輪募資，公司估值隨之達到 15 億美元，成立四年來累計募資金額已超過 5 億美元。本輪資金將主要用於興建一座專為大量生產設計的機器人工廠，目標讓產量增加一倍以上並大幅降低成本，同時用於開發新產品與拓展國際市場。 募資陣容與新廠擴產計畫 Overland AI 官方新聞稿公布，本輪"
+          "title": "《中小學 AI 素養框架》中文版首度發表，全國 Hour of AI 正式啟動",
+          "link": "https://techorange.com/2026/12/10/oecd-ai-literacy-framework-for-primary-and-secondary-education-tw/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-10T05:45:00+00:00",
+          "summary": "均一平台教育基金會 9 日在臺北教育創新合作社舉辦「2026 全國中文 AI 素養框架首發布會暨 Hour of AI 記者會」，發表 OECD 與歐盟執委會《中小學 AI 素養框架》繁體中文版，並啟動 2027 年的全國 Hour of AI（一小時玩 AI）。均一平台教育基金會董事長暨執行長呂冠緯與宏碁獨立董事暨均一董事何麗梅共同邀集產官學代表，包括立法委員柯志恩與蘇巧慧、數位發展部政務次長侯"
         },
         {
-          "title": "美國大型銀行數位貨幣先求整合：千億美元級銀行 71% 優先設計互通系統，為何要先接得上同業？",
-          "link": "https://techorange.com/2026/12/09/big-banks-interoperable-digital-money/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-09T05:23:21+00:00",
-          "summary": "代幣化存款與穩定幣陸續走進銀行，美國大型銀行在數位貨幣上的優先事項之一，是讓這些貨幣能在機構之間互通。會計師事務所 KPMG 與 Forbes Insights 今年 5 月為年度銀行科技調查訪問 200 位美國銀行主管，發現資產 1,000 億美元以上機構的受訪主管中，71% 優先設計代幣化存款與穩定幣的互通系統。 KPMG 的數據也顯示，銀行對數位資產的投入依規模出現落差。放到全體受訪者，優先"
+          "title": "Rivian 為 Uber 打造無人計程車 D2：拿掉手套箱防遺落、車門會自己關",
+          "link": "https://techorange.com/2026/12/10/rivian-d2-uber-robotaxi/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-10T05:26:17+00:00",
+          "summary": "Rivian 在美國時間 12/9 發表 D2，這是以旗下中型 SUV R2 為基礎、專為 Uber 叫車平台打造的無人計程車（Robotaxi），由 Rivian 創辦人暨執行長 RJ Scaringe 與 Uber 執行長 Dara Khosrowshahi 一同首度展示，預計 2028 年起獨家在 Uber 平台上路。D2 外觀和 R2 相近，但從乘客如何認出車子、物品遺落問題，到忘了關好的"
         },
         {
-          "title": "Anthropic 禁止用 Claude 研發密碼學破解：修漏洞、做加密不在禁令內，數論研究恐遭誤擋",
-          "link": "https://techorange.com/2026/12/09/anthropic-bans-claude-cryptanalysis-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-09T03:50:55+00:00",
-          "summary": "人工智慧公司 Anthropic 於 12 月 8 日宣布更新其《使用政策》（Usage Policy）並擴大資安防護措施，即日起禁止使用者利用旗下模型 Claude 開發新的或改良的方法，來破解已部署在真實世界系統中、廣泛使用的密碼學，亦不得用於解決這類密碼學安全性所仰賴的數學問題。 Anthropic 指出，這項政策與技術調整是為了因應先進模型在數學能力上的快速提升，藉此避免 Claude 被"
+          "title": "AI 同事有公司信箱，但員工資料預設零存取：Gemini 代理進駐 Workspace，授權要像帶新人",
+          "link": "https://techorange.com/2026/12/10/ai-coworkers-get-company-email-accounts/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-10T04:42:35+00:00",
+          "summary": "Google 於 12 月 9 日起在全球分階段推出企業級通用 AI 代理「Gemini 代理」（Gemini agent），直接內建於 Google Workspace 應用程式中，並可在雲端持續運作。此次更新以 Google 自家模型 Gemini 4 Neon 為核心，同時開放管理員在單一企業資安邊界內啟用 Anthropic Claude 模型，並預計於下週起以預覽版納入 OpenAI 模"
         },
         {
-          "title": "微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
-          "link": "https://techorange.com/2026/12/09/microsoft-ai-safety-cant-wait-congress/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-09T03:46:05+00:00",
-          "summary": "微軟總裁兼副董事長布萊德・史密斯（Brad Smith）12/8 在官方部落格發表〈AI safety can&#8217;t wait〉，同步公布 65 頁的白皮書，並在華盛頓特區召集各界領袖，呼籲美國國會在 2027 年上半年，以跨黨派方式通過全面且具企圖心的 AI 安全立法。他提出的五項建議，包括讓政府取得叫停、延後模型發布的法定權力，也要求雲端業者確認是誰在取得前沿規模的算力或高風險能力。"
+          "title": "微軟 IIS 重大漏洞 NemesIIS 修補公布數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？",
+          "link": "https://techorange.com/2026/12/10/microsoft-iis-aspnet-nemesiis-rce/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-10T03:54:28+00:00",
+          "summary": "微軟在美國時間 12/8 發布安全公告，修補 .NET Framework 的重大漏洞 CVE-2026-142748，CVSS 評分 9.8（滿分 10）。發現漏洞的資安公司 Searchlight Cyber 將它命名為 NemesIIS：攻擊者不必登入，只要對執行傳統 ASP.NET 的微軟網頁伺服器 IIS 送出一個特製的 HTTP 請求，就能遠端執行程式碼（remote code exe"
         },
         {
-          "title": "【AI 代理人接手硬體設計】Godela 推 Godel-1，主打補上通用模型缺少的工程推理",
-          "link": "https://techorange.com/2026/12/09/ai-powered-physics-engine/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-09T02:26:15+00:00",
-          "summary": "AI 早已能幫人寫電子郵件、程式與文章，但很少被拿來設計實體產品。美國新創 Godela 近日發布工程 AI「Godel-1」，希望讓使用者只用一句話，就能完成硬體設計。 只要一句話，AI 代理人就能接手設計 Godela 表示，使用者不必懂電腦輔助設計（CAD）軟體或模擬分析，只要描述需求，例如「設計最輕的噴射動力無人機」，AI 代理人就會花上數小時處理。 這些代理人會繪製機身結構，並進行工程師"
+          "title": "【2027 年資訊長工作重點】集中投資少數流程、依任務挑模型，與財務部門共管 AI 支出",
+          "link": "https://techorange.com/2026/12/10/cio-ciso-convergence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-10T02:10:58+00:00",
+          "summary": "經過幾年的 AI 試驗，資訊長的投資重點正在改變。科技媒體 TechTarget 訪談多位科技主管後發現，2027 年資訊長將把資源集中在五件事：重新設計工作流程、改善客戶體驗、依任務選擇合適的 AI 模型、與財務及業務部門共同管理支出，以及透過同儕網絡帶動員工主動使用 AI。 這五項重點環環相扣。工作流程決定 AI 要做什麼，模型選擇與預算影響執行成本，而員工願不願意改變工作方式，則決定這些投資"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "數位原住民不等於數位判斷力！孩子比大人更懂AI，還要教他們什麼？",
-          "link": "https://www.gvm.com.tw/article/134369",
-          "published": "2026-12-09T13:00:00",
-          "summary": "編按：在AI技術日益普及的今天，教育的未來正面臨重大的轉折。英國教育專家Laura Knight強調，孩子們需要的不僅是使用工具的能力，更是辨識風險與負責任使用的智慧。《未來親子》週刊探討AI如何改變學習方式，並提供教育者應對新挑戰的實用建議，助力孩子在數位時代中健康成長。當AI成為孩子學習的一部分，教育的重點已經不再是教孩子「怎麼用」，而是教孩子如何更負責地使用AI。英國AI教育專家Knight"
+          "title": "巴菲特的生活哲學：富而不奢、大道至簡",
+          "link": "https://www.gvm.com.tw/article/135261",
+          "published": "2026-12-10T12:18:00",
+          "summary": "巴菲特一生坐擁鉅富，周遭滿是玉粒珍饈、瓊漿玉液，他卻鍾情於漢堡、可樂，在1958年買下的老宅住到辭世。本文以他的離去為引，從簡約生活談到財富與權力：他呼籲向富人加稅，自己的真實稅率卻只有0.10％；他捐出近五百億美元，名字卻不刻在圖書館的石牆上。在財富急於化為權力的寡頭時代，他留下寶貴一課：有錢而不驕，有名而不居，善意才是最好的複利。躺椅上的先知12月，奧馬哈的冬夜來得比往年早。那棟1958年以3"
         },
         {
-          "title": "首都大戰落幕，台灣政治下一場角力即將展開",
-          "link": "https://www.gvm.com.tw/article/135224",
-          "published": "2026-12-09T12:51:00",
-          "summary": "編按：沈伯洋從大罷免到九合一選舉，為何成為民進黨政治論述與街頭運動的核心人物？賴清德將其推上政治舞台，究竟代表什麼政治意圖？從花襯衫與白襯衫之爭，透視綠營選戰布局、台灣政治路線與下一場政潮。就像去年的大罷免，曹興誠及沈伯洋為何是當時思想論述及運動操作的旗幟人物？剛落幕的九合一選舉，沈伯洋又成為思想論述及運動操作的靈魂人物。滾滾「洋流」正在如法炮製另一場超越「大罷免」等級的滔天政潮。「沈伯洋是賴清德"
+          "title": "張忠謀HBR專訪：不認同「矽盾」說、業務移出台灣未必全是壞事",
+          "link": "https://www.gvm.com.tw/article/135260",
+          "published": "2026-12-10T11:58:00",
+          "summary": "台積電創辦人張忠謀，近期接受《哈佛商業評論》（HBR）採訪，談到許多台灣人最關心的兩個台積電議題：矽盾說與海外擴廠。這場專訪由《哈佛商業評論》英文版總主筆殷阿迪（Adi Ignatius）特地來台，進行兩小時對談。以下是《遠見》整理的第一手精華。除了《哈佛商業評論》紙本摘錄，訪談podcast也已上架在HBR IdeaCast。台積電創辦人張忠謀，近期接受《哈佛商業評論》總主筆殷阿迪（Adi Ig"
         },
         {
-          "title": "周杰倫聲援！梁傑財遇襲案為何引發紐約人眾怒？疫後反亞裔仇恨犯罪沒變少？",
-          "link": "https://www.gvm.com.tw/article/135223",
-          "published": "2026-12-09T12:16:00",
-          "summary": "2026年11月25日晚間，42歲華裔廚師梁傑財（Jacky Jie Cai Liang）結束餐館工作、搭乘紐約地鐵D線返家途中，在布魯克林車站月台遭多名青少年尾隨圍毆並踩踏頭部，送醫搶救9天後於12月4日傷重不治，原本要在感恩節回家的他，再也見不到想念的家人。這起紐約地鐵攻擊案隨即引爆上萬民眾跨越布魯克林大橋遊行抗議，前NBA球星林書豪與歌手周杰倫也相繼發聲；外交部長林佳龍亦證實，死者在台有親屬"
+          "title": "Meta「Muse」台灣開放！還串接momo、長榮航空等商家，可做什麼事？",
+          "link": "https://www.gvm.com.tw/article/135264",
+          "published": "2026-12-10T11:52:00",
+          "summary": "Meta公司今天宣布，旗下個人化人工智慧（AI）代理Muse繼在美國、日本、歐盟等地上線後，即日起在台灣推出；Muse可透過自然對話協助處理日常事務，並串接momo、PChome、長榮航空等多家台灣在地及全球合作夥伴，提供購物、旅遊規劃及餐廳訂位等服務，相關體驗將陸續上線。Meta發布新聞稿說明，Muse的操作方式如同一般通訊軟體，使用者不需學習特殊指令，只要像傳訊息給朋友一樣提出目標，Muse就"
         },
         {
-          "title": "法國大增核反應爐！馬克宏：新批准8座，最終上看20座",
-          "link": "https://www.gvm.com.tw/article/135222",
-          "published": "2026-12-09T12:02:00",
-          "summary": "法國總統馬克宏今天宣布，法國的核能政策委員會（Nuclear Policy Council）開會後同意興建8座新反應爐，之前通過新建6座反應爐的融資計畫近日已獲歐洲聯盟（EU）核准。法新社報導，這是馬克宏（Emmanuel Macron）政府的重大核能新計畫取得進展，這項計畫最終可能讓法國擁有最多20座新一代反應爐。法國採取這項策略，目的是要協助國家減少對石油和天然氣的依賴、完成能源轉型，同時確保"
+          "title": "晶片走私案延燒！輝達重審台灣出貨，技嘉葉培城：堅持合法合規",
+          "link": "https://www.gvm.com.tw/article/135259",
+          "published": "2026-12-10T11:52:00",
+          "summary": "針對輝達（NVIDIA）近期重新審查台灣受管制產品出貨的風波，技嘉（2376）董事長葉培城今天親上火線回應，強調技嘉一向堅持合法合規，出貨合約皆明文載明「不准轉運」，若客戶有違規情事，技嘉絕不會允許並將依法追究。他也感嘆，部分媒體報導存在穿鑿附會，「對一家負責任、正派的公司而言，其實是很不公平的」。技嘉旗下技鋼科技今天舉辦GAIFA算力中心啟用暨技算力正式營運記者會，葉培城在致詞時主動提及近期產業"
         },
         {
-          "title": "衛福部：幼兒專責醫照護3歲延到6歲，「一年3次免費諮商」下修至12歲",
-          "link": "https://www.gvm.com.tw/article/135220",
-          "published": "2026-12-09T11:47:00",
-          "summary": "衛生福利部規劃將幼兒專責醫師照護年齡從3歲延伸至6歲，並將一年3次免費諮商適用年齡下修至12歲。衛福部長石崇良今天說，將建立知情表意相關指引，助有需要青少年得到支持。衛福部昨天在總統府「健康台灣推動委員會第9次委員會議」表示，將幼兒專責醫師照護年齡從3歲延伸至6歲，涵蓋整個學齡前階段。石崇良今天列席立法院社會福利及衛生環境委員會「癌症防治法」部分條文修正草案審查，會前接受媒體聯訪表示，過去推動0到"
+          "title": "執行長最重要的領導力！掌握節奏，比追求速度更關鍵",
+          "link": "https://www.gvm.com.tw/article/135258",
+          "published": "2026-12-10T11:33:00",
+          "summary": "輝達執行長黃仁勳以穩健節奏帶領企業稱霸AI市場，說明企業成功不只取決於策略，更取決於執行時機與速度。從快速創新到耐心累積，執行長如何掌握組織節奏，將決定企業的長期競爭力。輝達（NVIDIA）在AI浪潮迅速崛起，市值躍居全球前列，外界往往認為，黃仁勳必然以高速運轉的方式管理企業。然而，輝達的成功，恰恰展現另一種管理哲學：重大決策必須深入評估，產品開發必須嚴謹扎實，企業更應重視長期技術架構，而非一味追"
         },
         {
-          "title": "矽谷求職者的祕密！先分析職缺、再撰寫履歷，竟讓你成功率翻倍？",
-          "link": "https://www.gvm.com.tw/article/134373",
-          "published": "2026-12-09T11:27:00",
-          "summary": "編按：在當前求職市場中，傳統的履歷投遞方式已無法滿足高薪職缺的需求，許多求職者仍習慣填寫固定格式，卻忽略先有職缺，再有履歷的策略思惟。透過深入分析職缺說明書，求職者能夠量身定做履歷，提升面試機會，並在薪資談判中取得先機。天下文化出版《高薪賽道》一書，作者抹布（Moboo）揭示如何透過客製化履歷，打破低薪循環，進而進入高薪賽道。許多求職者找工作時，習慣按傳統模式在求職網站填寫學經歷，看到相似的職稱便"
+          "title": "微軟IIS伺服器爆重大安全漏洞！數發部籲機關、企業儘速更新",
+          "link": "https://www.gvm.com.tw/article/135257",
+          "published": "2026-12-10T11:24:00",
+          "summary": "數發部資安署表示，美商微軟（Microsoft）公布一項影響Microsoft IIS搭配傳統ASP.NET（.NET Framework）環境的重大遠端程式碼執行（RCE）安全弱點，未經身分驗證的遠端攻擊者僅透過發送特製HTTP請求，即可於伺服器端執行任意程式碼。資安署發布新聞稿表示，微軟8日公布一項影響Microsoft IIS搭配傳統ASP.NET（.NET Framework）環境的重大遠"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "基北北桃四市環保首長基隆大會師攜手打造智慧治理、<b>淨零</b>永續藍圖 - 墨新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://more-news.tw/789104/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0bzIK7BmuVbZzAv4D6W1dV",
-          "published": "2026-12-09T12:05:03+00:00",
-          "summary": "為持續深化北臺灣千萬市民生活圈的環境品質，由基隆市、臺北市、新北市及桃園市共同推動的「基北北桃環保交流合作平台」，8日移師基隆市召開第11次會議。"
+          "title": "台中節能<b>淨零</b>永續論壇登場打造永續共創競爭力 - 民視新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ftvnews.com.tw/news/detail/2026C10C08M1&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2d2SsPHqfTBbrg_i_ZkMuq",
+          "published": "2026-12-10T11:57:40+00:00",
+          "summary": "中部中心／吳璽璸台中報導「台中節能淨零&nbsp;..."
         },
         {
-          "title": "基北北桃四市環保首長基隆大會師攜手打造智慧治理、<b>淨零</b>永續藍圖 - LIFE 生活網",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://life.tw/article/%25E5%259F%25BA%25E5%258C%2597%25E5%258C%2597%25E6%25A1%2583%25E5%259B%259B%25E5%25B8%2582%25E7%2592%25B0%25E4%25BF%259D%25E9%25A6%2596%25E9%2595%25B7%25E5%259F%25BA%25E9%259A%2586%25E5%25A4%25A7%25E6%259C%2583%25E5%25B8%25AB-%25E6%2594%259C%25E6%2589%258B%25E6%2589%2593%25E9%2580%25A0%25E6%2599%25BA%25E6%2585%25A7%25E6%25B2%25BB%25E7%2590%2586-%25E6%25B7%25A8%25E9%259B%25B6%25E6%25B0%25B8%25E7%25BA%258C%25E8%2597%258D-3256769&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1NRhhnoGNkcKCcKRekTEBL",
-          "published": "2026-12-09T12:01:37+00:00",
-          "summary": "基隆市環保局表示，基北北桃四市在居住、通勤、觀光與產業活動上密不可分，空氣品質、水體環境、交通噪音及廢棄物處理皆具高度跨區連動性。"
+          "title": "政院刪非核家園！經部:正面回應公投支持核電三原則入法 - 自由財經",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://ec.ltn.com.tw/amp/article/breakingnews/5669351&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2Oi7VElLCw1qngwZMVV-L5",
+          "published": "2026-12-10T11:16:25+00:00",
+          "summary": "... 氣候變遷因應法」修法，刪除「非核家園」等文字，改以溫室氣體淨零排放為目標，同時也將「核安無虞、核."
         },
         {
-          "title": "勤益科大氫能與燃料電池永續發展中心揭牌 - 中央社",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cna.com.tw/postwrite/chi/452528&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0jMS3-ANdM23hDx76wFxXA",
-          "published": "2026-12-09T11:40:11+00:00",
-          "summary": "(中央社訊息服務20261209 18:02:00)勤益科大氫能與燃料電池永續發展中心揭牌攜手台達電布局AI時代低碳能源. 因應全球2050淨零碳排趨勢及能源轉型需求，國立&nbsp;..."
+          "title": "政院提修法回應公投，卓榮泰：續推低碳轉型核安管制 - TechNews 科技新報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://technews.tw/2026/12/10/executive-yuan-amendments-referendum-cho-jung-tai-low-carbon-transition-nuclear-safety/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3YskW01DcHCe1tsrQNP1na",
+          "published": "2026-12-10T10:54:56+00:00",
+          "summary": "廢除非核家園公投通過。行政院長卓榮泰今天表示，為回應公投結果及產業帶動的電力需求，已提出相關修法，盼逐步達成溫室氣體淨零排放，政府也將持續穩健推動&nbsp;..."
         },
         {
-          "title": "以金融力量實踐永續價值臺銀二度榮獲國家永續發展獎 - 中華日報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cdns.com.tw/articles/1502984&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0Bs_vch4Wsr8ejujb-H7mv",
-          "published": "2026-12-09T10:22:26+00:00",
-          "summary": "為實踐我國2050淨零排放政策，臺灣銀行於企業淨零轉型診斷服務中導入數位平台及數據分析技術，協助企業客戶梳理並量化轉型過程可能面臨的氣候風險與潛在財務&nbsp;..."
+          "title": "修法回應公投結果！政院拍板刪「非核家園」、納核電重啟3原則 - 台視新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ttv.com.tw/news/11512100002400W&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1nLmR2HFA9b1nJhmywIhd3",
+          "published": "2026-12-10T10:42:54+00:00",
+          "summary": "行政院會今（10）日通過環境部擬具之「環境基本法」第23條修正草案及「氣候變遷 ... 淨零轉型目標。 卓榮泰指出，本次「環境基本法」第23條修正為逐步達成&nbsp;..."
         },
         {
-          "title": "碳費開徵迎挑戰! 高雄力推AI<b>淨零</b>雙軸轉型 - 非凡新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ustv.com.tw/newsdetail/20261209A085&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1Nc9boynS_BKzjRKcq7KMv",
-          "published": "2026-12-09T10:15:04+00:00",
-          "summary": "... 碳中和的一個路徑圖。」 而AI技術的發展，也為智慧製造、能源管理帶來更多減碳契機。電源大廠康舒同樣也訂下長期減碳目標。 康舒科技永續長陳國隆：「我們&nbsp;..."
+          "title": "<b>淨零</b>建築從研究場域走向工程交付，中企署新創採購呈現公私協力成果睿田能源立面光電串聯 ...",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.marketersgo.com/%25E5%25AA%2592%25E9%25AB%2594%25E6%2596%25B0%25E8%2581%259E/202612/%25E6%25B7%25A8%25E9%259B%25B6%25E5%25BB%25BA%25E7%25AF%2589%25E5%25BE%259E%25E7%25A0%2594%25E7%25A9%25B6%25E5%25A0%25B4%25E5%259F%259F%25E8%25B5%25B0%25E5%2590%2591%25E5%25B7%25A5%25E7%25A8%258B%25E4%25BA%25A4%25E4%25BB%2598%25EF%25BC%258C%25E4%25B8%25AD%25E4%25BC%2581%25E7%25BD%25B2%25E6%2596%25B0%25E5%2589%25B5%25E6%258E%25A1/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1DzSwmv7iVY1x5rXP_h0b0",
+          "published": "2026-12-10T10:30:41+00:00",
+          "summary": "經濟部9日發布的典禮新聞，直接將建研所與睿田能源合作列為建築淨零示範應用，顯示場域驗證及公共採購可以提供創新技術進入市場的機會。 在另一項公共採購中，睿&nbsp;..."
         },
         {
-          "title": "重大趨勢！買得起的「另類住宅」 科技人也搶入手！兼具環保、健康、生態優勢 - 好房網News",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.housefun.com.tw/news/article/922064491888.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3dvw60myQV3lEqDC26ttMV",
-          "published": "2026-12-09T10:09:00+00:00",
-          "summary": "節能減碳與顧及地球環境，已是世界各國的重要趨勢與國家政策之一，包括台灣在內；台灣政府擬定2050年須有100％新建建築物為「淨零碳建築」，既有建築物必須&nbsp;..."
+          "title": "政府永續長聯盟獲獎！跨域合作，讓<b>淨零</b>行動走進生活 - 環境部新聞專區",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14681&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2aOF0VdbLwnIlvg6hIpaEZ",
+          "published": "2026-12-10T10:03:51+00:00",
+          "summary": "環境部推動的「政府永續長聯盟」榮獲115年國家永續發展獎，由行政院長卓榮泰頒獎肯定！ ​ 聯盟串聯32個中央機關、22個地方政府及16家國營事業，共70個單位，&nbsp;..."
         }
       ]
     }
