@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T16:05:43.672791+00:00",
-    "date": "2026-12-11",
+    "generated_at": "2026-12-12T15:22:33.953291+00:00",
+    "date": "2026-12-12",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,10 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "盼降低Visa、Mastercard依賴，數位歐元協議出爐：10歐元以下免商家手續費，銀行與支付業者受何影響？",
-          "link": "https://techorange.com/2026/12/11/digital-euro-deal-challenges-visa-mastercard/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-11T06:56:52+00:00",
-          "summary": "歐盟理事會與歐洲議會於2026年12月10日就「單一貨幣配套法案」達成政治協議，涵蓋數位歐元法律框架與歐元現金保障規範。歐盟輪值主席國愛爾蘭的副總理兼財政部長哈里斯（Simon Harris）稱整體協議是邁向更具韌性、競爭力與自主性的歐洲支付體系的「根本性一步」。數位歐元旨在建立自主的歐洲公共支付基礎設施，降低對Visa、Mastercard等非歐盟支付業者的依賴；歐洲央行（ECB）預計於2027"
-        },
-        {
-          "title": "別的團隊做過同款 AI 工具？Claude Explore 頁面讓同事打造的工具在公司內找得到、能複製改用",
-          "link": "https://techorange.com/2026/12/11/claude-explore-artifacts-beta/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-11T05:46:52+00:00",
-          "summary": "Anthropic 在美國時間 12/9 推出 Explore 頁面的 beta 版，讓企業員工在 Claude 網頁版與桌面版上，能找到同事分享的 Artifacts（使用者以文字向 Claude 描述需求後，生成的文件、儀表板、小型應用程式等成果），或直接使用，或複製一份改成適合自己工作的版本。 Anthropic 在官方文章表示，員工用 Claude 做出的成品，往往只留在製作者本人與直接分"
-        },
-        {
-          "title": "中國關聯駭客可能 1 人指揮 AI 代理，鎖定約 290 個組織，台灣半導體、航運業也在也在目標名單",
-          "link": "https://techorange.com/2026/12/11/vapor-panda-artex-290-organizations/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-11T03:58:38+00:00",
-          "summary": "資安業者 CrowdStrike 在美國時間 12/10 發布追蹤報告指出，中國關聯（China-nexus）駭客組織 VAPOR PANDA 自 10 月起使用開源 AI 代理攻擊框架 ARTEX，至今已鎖定將近 60 個國家與地區、約 290 個組織，CrowdStrike 稱這是目前規模最大的代理式攻擊框架行動之一。在 VAPOR PANDA 交給 ARTEX 的目標名單上，台灣的半導體與航"
-        },
-        {
-          "title": "360 度相機繞一圈、幾分鐘重建廠區 3D 地圖：寶可夢 GO 開發商分拆公司推 Vega",
-          "link": "https://techorange.com/2026/12/11/niantic-spatial-launches-vega-3d-mapping/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-11T03:54:01+00:00",
-          "summary": "由爆紅手機遊戲「寶可夢 GO」（Pokémon GO）開發商 Niantic 分拆成立的 Niantic Spatial，近日發表實體 AI（physical AI）基礎模型 Vega。該模型能將照片、空拍影像與各類感測器資料，轉化為精確的 3D 重建與供 AI 讀取的「神經地圖」（neural map）。 相較於傳統仰賴光達（LiDAR）掃描耗時數月的建圖流程，只要用市售 360 度相機拍攝巡場"
-        },
-        {
-          "title": "國泰人壽「FitBack 健康吧」不只陪你走路，飲食拍拍、健康任務打造您的健康日常",
-          "link": "https://techorange.com/2026/12/11/cathaylife-fitback-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-11T03:00:00+00:00",
-          "summary": "每天外食，想吃得更均衡，卻不知道該怎麼搭配？下班後想放鬆，也希望多一點時間照顧自己？健康管理其實可以從日常做起，國泰人壽數位健康促進平台「FitBack 健康吧」，結合 AI 飲食建議、多元健康任務與回饋機制，讓健康管理不只停留在計步，更延伸至飲食、睡眠與心情等日常需求。目前用戶數已突破 200 萬人，即使不是國泰人壽保戶也能加入使用，鼓勵民眾從生活中的小行動開始關心健康。 「FitBack 健康"
-        },
-        {
-          "title": "AI 會讓 SaaS 過時嗎？專家提 6 步驟，幫中小企業判斷該買軟體還是自己開發",
-          "link": "https://techorange.com/2026/12/11/ai-vs-saas-for-company-in-6-steps/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-11T02:12:58+00:00",
-          "summary": "隨著 AI 可以將定義明確的工作流程快速轉化成直接運作的軟體，開發成本也大幅下降，企業是否仍要按照傳統採購 SaaS 服務或轉而投入自主開發程式，開始出現了不一樣的思考。"
+          "title": "【麥肯錫 2026 全球銀行業報告】純網銀與 AI 代理雙重夾擊，傳統銀行須建構機構智慧、升級即時風控防線",
+          "link": "https://techorange.com/2026/12/12/global-banking-annual-review/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-11T22:29:00+00:00",
+          "summary": "獲利創新高，銀行卻已沒有轉型緩衝期 麥肯錫（McKinsey &amp; Company）全球銀行業務團隊發布《2026 年全球銀行業年度報告：精準與速度》（Global Banking Annual Review 2026: Precision with speed）。報告剖析全球銀行業在創紀錄獲利背後面臨的結構性轉型壓力，並提出結合精準策略、組織調速與主動資本管理的因應架構。 2025 年全球"
         }
       ]
     },
@@ -54,40 +24,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "「我不借錢！」4句台詞為金錢設下健康界線，不當親友提款機",
-          "link": "https://www.gvm.com.tw/article/117742",
-          "published": "2026-12-11T13:00:00",
-          "summary": "當財務狀況變好之後，你在家庭的地位就有了微妙變化—如果你的家人和朋友圈中，多數人都沒有好的財務習慣，你的感受會特別明顯，這時候，你周遭的人們好像忽然每個都想當你的朋友。在這裡，我分享幾個能幫助你為家庭和金錢設下健康界線的台詞，讓你能支持所愛的家人，又不會被他們的財務問題給拖垮。（本文節錄自《我的有錢富朋友教我的事》一書，作者：屠惟安，悅知文化出版，以下為摘文。）中文裡的「應該」一詞，表達的是義務或"
+          "title": "真正的浪費，是活在別人的期待裡！前人資看台大高材生不去矽谷待溪谷",
+          "link": "https://www.gvm.com.tw/article/135290",
+          "published": "2026-12-12T11:00:00",
+          "summary": "36歲、台大電機書卷獎畢業的楊理博與妻子小魚在台東溪谷住了8年，每月刷卡僅3000到5000元，登上公視「誰來晚餐」節目後點閱破126萬，有人羨慕，但也掀起浪費教育資源的爭論。身為前人資，我換過三份正職也走過接案路，看完倒是沒衝動辭職上山，只想談談不同起跑點下，怎麼找到適合自己的活法。&nbsp;36歲、台大電機書卷獎畢業，卻打著赤腳在台東山林捕魚、種芋頭？楊理博與妻子小魚在延平鄉溪谷住了8年，住"
         },
         {
-          "title": "工作量剛剛好就好：用專業換取更多人生自由的「慢速工作力」",
-          "link": "https://www.gvm.com.tw/article/117603",
-          "published": "2026-12-11T12:56:00",
-          "summary": "當前對「生產力」的定義，迫使我們將忙碌視為有效努力的代名詞，結果卻導致連綿不斷的待辦清單和會議。我們被繁重工作壓得喘不過氣，一再陷入疲憊漩渦，沉淪於耗損靈魂的瞎忙文化。我們已經習慣接受「變得更好的唯一回報就是加薪升職」的想法，以致忘記追求品質的成果，也可以用一種更能永續發展的生活方式來收割。（本文節錄自《慢速工作力》一書，作者：卡爾．紐波特，時報出版，以下為摘文。）我第一次接觸到賈維斯，是因為他的"
+          "title": "暖化正改寫冬季觀光！日本滑雪場暖冬缺雪，人造雪耗水耗電成新難題",
+          "link": "https://www.gvm.com.tw/article/135300",
+          "published": "2026-12-12T09:00:00",
+          "summary": "12月7日是農曆節氣「大雪」，台灣卻熱得像夏天，台灣人喜愛的日本滑雪勝地也因缺雪延後營業。全球暖化正改寫冬季觀光產業的遊戲規則，即使滑雪需求持續成長，業者仍得面對雪季縮短、營運成本攀升的挑戰。人工造雪能挽救商機，卻也帶來龐大的水電負擔，促使業者重新思考四季觀光的轉型。12月7日是24節氣中的「大雪」，但根據中央氣象署12月2日卻預測，未來一週台灣氣溫偏高，台北甚至可能連續3天高溫達30°C，不再只"
         },
         {
-          "title": "朵拉從零開始挑戰歌仔戲！《女俠俱樂部》幕後的勵志故事：即便不斷懷疑自己，也從未想過要放棄",
-          "link": "https://www.gvm.com.tw/article/135293",
-          "published": "2026-12-11T12:44:00",
-          "summary": "由陳亞蘭領軍的全台首部歌仔戲實境節目《女俠俱樂部》，讓朵拉（謝雨芝）有機會從零開始學習歌仔戲。從連走路都覺得困難，到害怕拖累其他演員，即便過程中不斷懷疑自己，她也從未想過要放棄。這段勇敢挑戰自我的歷程，除了讓她體會舞台表演的魅力，也讓她重新認識台灣傳統藝術的美。2022年，陳亞蘭以《嘉慶君遊台灣》的「女扮男裝」之姿奪下金鐘視帝，2024年，她又推出以歌仔戲班為故事核心的戲劇《勇氣家族》，透過不同的"
+          "title": "睡眠不足記憶力衰退？別急著補眠，最新研究：「運動20分鐘」媲美午睡",
+          "link": "https://www.gvm.com.tw/article/135295",
+          "published": "2026-12-12T07:00:00",
+          "summary": "現代人生活忙碌，睡眠不足已成為普遍的健康問題，不僅容易造成疲勞，也會影響大腦認知功能及記憶力。加拿大最新研究發現，在連續 30 小時未睡眠的情況下，只要進行 20 分鐘中高強度運動，就能減輕睡眠不足對記憶力造成的負面影響，效果與補眠 90 分鐘相當。睡眠不足會削弱大腦建立新記憶的能力，尤其是「情節記憶」(episodic memory)，也就是人們對特定事件、時間、地點及個人經歷的記憶，這類記憶對"
         },
         {
-          "title": "職場的「人際」大人學：放過別人一馬，就是放過自己一馬",
-          "link": "https://www.gvm.com.tw/article/117508",
-          "published": "2026-12-11T12:43:00",
-          "summary": "要求周圍的人事事都要滿分，很容易使自己陷入一種人際關係的陷阱：你會發現身邊99%的人都不及格，不只自己的情緒總處於低落、不滿足的狀態，更讓對方承受很大的壓力。有了這樣的認知後，我對他人的要求也開始降低。所謂「得之我幸，失之我命」，對我來說，只要別人有做到基本的要求，就已經達到滿分。（本文節錄自《大人學做事做人》一書，作者：張國洋，姚詩豪，三采文化出版，以下為摘文。）記得有位學生跟我抱怨，說他的老闆"
+          "title": "台股大跌原因找到了？專家分析5關鍵：張忠謀喊台灣缺電是一大主因",
+          "link": "https://www.gvm.com.tw/article/135315",
+          "published": "2026-12-11T18:40:00",
+          "summary": "台股11日開低走低，一度下探至37,743.82點，大跌逾2,000點，到底台股要跌到那裡？造成再探底的因素是什麼？證券分析師認為有五大原因，強調台積電（2330）創辦人張忠謀直言台灣缺電是一大主因，另外，美共和黨議員反對AI基建及德州 18 案延後、Nscale 考慮賣旗艦園區、美國核心CPI較預期高、台積電11月營收月減等，都影響投資人信心殺出持股。美股周四重挫，三大指數收盤都下跌約3%。費城"
         },
         {
-          "title": "人生財富時鐘有4個重要階段：做對「這2件事」比賺錢更重要",
-          "link": "https://www.gvm.com.tw/article/118191",
-          "published": "2026-12-11T12:38:00",
-          "summary": "財富管理是學校不會教的內容，只能自己在人生中歷練。有人一生毫無節制地揮霍財富；有人因為不懂而逃避理財；也有人到處鑽營，聲稱「你不理財，財不理你」，卻在錯誤的投資決策中血本無歸。你的時間、精力、資源都是有限的，而人生的選擇和際遇卻有無限可能。（本文節錄自《上癮式存錢》一書，作者：阿汝娜，周劍銓，金尉出版，以下為摘文。）儒家經典《論語》書中有一段話：「吾十有五而志於學，三十而立，四十而不惑，五十而知天"
+          "title": "資安人員疲於奔命怎辦？AWS資安長：請幫AI Agent設「地盤」",
+          "link": "https://www.gvm.com.tw/article/135314",
+          "published": "2026-12-11T18:27:00",
+          "summary": "當漏洞公開不到一天就遭駭客利用，企業還來得及修補嗎？AI讓攻擊速度大幅加快，但專家強調，企業該做的不是追逐新工具，而是回到資安基本功：排定修補順序，並為AI Agent劃好安全邊界。對許多公司的資安人員來說，能夠安穩睡上一覺，已經成為奢求。近來，重大資安漏洞接連曝光，原先用來補破網、由原廠公布的修補程式，卻成為駭客眼中尋找攻擊路徑的線索。甚至，有些攻擊早在修補程式釋出前就已展開。今年10月，廣泛用"
         },
         {
-          "title": "履歷超完美卻在最後一關被淘汰？面試官：「這件小事」比能力更重要",
-          "link": "https://www.gvm.com.tw/article/135302",
-          "published": "2026-12-11T12:27:00",
-          "summary": "每天做幾件有意義的小事，一年累積下來就超過一千件有意義的事。這種意圖會產生漣漪效應，具有感染力，會蔓延流行起來。試想，如果你影響了一個人跟著這麼做，而他又去影響另一個人呢？你真誠的實踐，有可能改變身邊人的振動頻率。比起再崇高的成就，這更能為你的每一天帶來意義，而且容易做到得多。（本文節錄自《也許，你就是答案》一書，作者：瑞秋．霍利斯／大好書屋出版。）我曾經在公司面試高階職位的應徵者。由於這是個重要"
+          "title": "別拿過去的美好比較當下！凌宗湧走進苗栗山林，以花園實踐土地與生命美學",
+          "link": "https://www.gvm.com.tw/article/135313",
+          "published": "2026-12-11T18:24:00",
+          "summary": "在苗栗卓蘭的山林間，有一座不以名貴花卉為傲，也不刻意複製異國風景的花園。知名花藝品牌「西恩花藝」（CNFlower）創辦人凌宗湧受邀為舉目山莊設計「起初花園」，從地中海植物到台灣原生花草，讓不同生命在土地上找到自己的位置。一場從採集開始的花藝課，更道出他對美與生命的體悟：別用過去的美好，一直對比當下。沿著碎石子鋪成的小徑走進苗栗卓蘭的山林，陽光穿過樹梢，落在一株株植物與石頭之間。一棵有著400年歲"
         }
       ]
     },
@@ -96,40 +66,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "環團批政院修法美化核電卓揆：持續與社會強化溝通",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.pts.org.tw/article/839716&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1F0J5m8Uvk3HIwVcDPzO8P",
-          "published": "2026-12-11T15:03:15+00:00",
-          "summary": "環團更點出，以「淨零排放目標」取代「非核家園」，是在混淆不同政策概念。 媽媽氣候行動聯盟秘書長黃品涵表示，「今日故意把這兩個概念混淆在一起，我們其實&nbsp;..."
+          "title": "青島5項綠色實踐成果登上聯合國氣候變化大會 - 國際日報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.chinesetoday.com/%3Fc%3D58%26m%3D59973&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1H9EqYAskL4FVuMpXAV37d",
+          "published": "2026-12-12T14:00:13+00:00",
+          "summary": "日前，《2026“美麗中國·綠色空間使用者行動”實踐成果集》在《聯合國氣候變化框架公約》第三十一次締約方大會上發佈，包括海爾智家智慧園區零碳實踐、中天恒&nbsp;..."
         },
         {
-          "title": "邁向<b>淨零</b>！玉山國家公園33年水里辦公室及宿舍老舊廳舍華麗轉身獲內政部「第1⁺ 級近零碳 ...",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://life.tw/article/%25E9%2582%2581%25E5%2590%2591%25E6%25B7%25A8%25E9%259B%25B6-%25E7%258E%2589%25E5%25B1%25B1%25E5%259C%258B%25E5%25AE%25B6%25E5%2585%25AC%25E5%259C%259233%25E5%25B9%25B4%25E6%25B0%25B4%25E9%2587%258C%25E8%25BE%25A6%25E5%2585%25AC%25E5%25AE%25A4%25E5%258F%258A%25E5%25AE%25BF%25E8%2588%258D%25E8%2580%2581%25E8%2588%258A%25E5%25BB%25B3%25E8%2588%258D-%25E8%258F%25AF%25E9%25BA%2597%25E8%25BD%2589-3260094&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0T3p1FuZnbzjiHO5p2R4fD",
-          "published": "2026-12-11T15:01:41+00:00",
-          "summary": "... 淨零排放」政策，主動推動既有公有建築節能 ... 嘉新企業團總經理暨永續長王立心表示，嘉新於最新揭曉的全球環境資訊揭露平台CDP 中小企業（SME）氣候變遷&nbsp;..."
+          "title": "算力建設供電藍促說明來源 - 中華日報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cdns.com.tw/articles/1504745&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0T7o9iAsAhLVjhnACX-7gQ",
+          "published": "2026-12-12T13:21:19+00:00",
+          "summary": "行政院雖然已經提出修法草案，擬以淨零排放取代非核家園，但是政府是否同步調整能源政策？仍有待說明。 他表示，賴清德及經濟部長龔明鑫提出未來十年的算力&nbsp;..."
         },
         {
-          "title": "行政院擬將核電重啟3原則入法，環境基本法草案與進度怎麼查？",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://maygoddejia.com.tw/nuclear-safety-principles-environmental-basic-act/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw33809oGxxp5qoOKXYNMei7",
-          "published": "2026-12-11T13:13:46+00:00",
-          "summary": "2050年淨零排放早已寫在《氣候變遷因應法》第4條，這次調整的是能源政策如何朝這個目標規劃。 AI生成資訊圖。到立法院查提案版本及審議進度，到核 查修法版本與&nbsp;..."
+          "title": "綠色國門發光桃機獲ESG交通運輸永續獎金獎 - LIFE 生活網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://life.tw/article/%25E7%25B6%25A0%25E8%2589%25B2%25E5%259C%258B%25E9%2596%2580%25E7%2599%25BC%25E5%2585%2589-%25E6%25A1%2583%25E6%25A9%259F%25E7%258D%25B2esg%25E4%25BA%25A4%25E9%2580%259A%25E9%2581%258B%25E8%25BC%25B8%25E6%25B0%25B8%25E7%25BA%258C%25E7%258D%258E%25E9%2587%2591%25E7%258D%258E-3261955&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0UT16fhUeOVmjsC17FRj1W",
+          "published": "2026-12-12T13:14:05+00:00",
+          "summary": "面對龐大客貨運量，機場公司建立空中與地面雙軌淨零路徑，包括優化航務管理 ... 桃機也是全臺首座取得ISO 14090氣候變遷調適聲明的機場，並獲ACI機場碳&nbsp;..."
         },
         {
-          "title": "邁向<b>淨零</b>！玉山國家公園33 年水里辦公及宿舍老舊廳舍華麗轉身獲內政部「第1 級近零碳建築 ...",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.taiwanhot.net/news/1156845/%25E9%2582%2581%25E5%2590%2591%25E6%25B7%25A8%25E9%259B%25B6%25EF%25BC%2581%25E7%258E%2589%25E5%25B1%25B1%25E5%259C%258B%25E5%25AE%25B6%25E5%2585%25AC%25E5%259C%2592%2B33%2B%25E5%25B9%25B4%25E6%25B0%25B4%25E9%2587%258C%25E8%25BE%25A6%25E5%2585%25AC%25E5%258F%258A%25E5%25AE%25BF%25E8%2588%258D%25E8%2580%2581%25E8%2588%258A%25E5%25BB%25B3%25E8%2588%258D%2B%25E8%258F%25AF%25E9%25BA%2597%25E8%25BD%2589%25E8%25BA%25AB%25E7%258D%25B2%25E5%2585%25A7%25E6%2594%25BF%25E9%2583%25A8%25E3%2580%258C%25E7%25AC%25AC%2B1%2B%25E7%25B4%259A%25E8%25BF%2591%25E9%259B%25B6%25E7%25A2%25B3%25E5%25BB%25BA%25E7%25AF%2589%25E3%2580%258D%25E6%259C%2580%25E9%25AB%2598%25E8%25AA%258D%25E8%25AD%2589&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3QYbKmSdOqaBTMnzfNOOjH",
-          "published": "2026-12-11T13:07:20+00:00",
-          "summary": "玉管處展望未來將減碳戰線延伸至海拔約2,610 公尺的「塔塔加地區」，委託南投縣建築學會針對塔塔加遊客中心、排雲登山解說服務中心等重要建築物進行節能盤點與&nbsp;..."
+          "title": "綠色國門發光桃機獲ESG交通運輸永續獎金獎 - 蕃新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://n.yam.com/Article/20261212917612&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1Ontzk-3el3Ftjzkzgevl1",
+          "published": "2026-12-12T12:45:23+00:00",
+          "summary": "（觀傳媒桃竹苗新聞)【記者曾平/桃園報導】桃園機場公司以「2050淨零之路 ... 桃機也是全臺首座取得ISO 14090氣候變遷調適聲明的機場，並獲ACI機場碳&nbsp;..."
         },
         {
-          "title": "彭啓明：減碳從成本變機會提升<b>淨零</b>競爭力- 生活 - 華視新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.cts.com.tw/cna/life/202612/202612113111153.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3RLAGMKug7y60_WjhI4vJk",
-          "published": "2026-12-11T12:57:39+00:00",
-          "summary": "彭啓明說，碳費制度建立後，台灣第一次讓碳排放有了明確的價格，企業在做每一個決策時都必須把碳成本算進去。這是一個很重要的里程碑，為整個制度打下了基礎。"
+          "title": "彭啓明：推專法將都市樹木視為與水電同等重要建設- 生活",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.cts.com.tw/cna/life/202612/202612123111384.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw11dpfPdoxjOs8hwLwoRkRV",
+          "published": "2026-12-12T12:35:45+00:00",
+          "summary": "荒野氣候變遷教育委員會召集人林君蘭表達支持政府推動都市林政策，認為氣候變遷沒有局外人，盼以科學基準落實治理指標並公開資訊。 荒野台北分會副分會長陳鳴誼&nbsp;..."
         },
         {
-          "title": "欣銓榮獲CDP「<b>氣候變遷</b>」與「水安全」雙A最高評級 - 產業人物Wa-People",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://wa-people.com/ardentec20261211/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2NEL7w8dWfsd5Hhek_NuPY",
-          "published": "2026-12-11T12:43:16+00:00",
-          "summary": "... Climate Change）」與「水安全（Water Security）」最高等級A 級評價，躋身 ... 明確朝向控制全球升溫1.5°C路徑邁進，以實際行動支持全球淨零排放願景，攜手利害&nbsp;..."
+          "title": "廢除非核家園公投過關給綠台階下作家：民進黨裡外皆贏 - 中天新聞網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://ctinews.com/news/items/dynyMYZJnZ&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0zIZ-wYbLFkYNtDz-__Q9M",
+          "published": "2026-12-12T12:14:49+00:00",
+          "summary": "「廢除非核家園」公投案通過，行政院院會通過《環境基本法》、《氣候變遷因應法》修法，刪除「非核家園」等文字，改以溫室氣體淨零排放為目標。"
         }
       ]
     }
