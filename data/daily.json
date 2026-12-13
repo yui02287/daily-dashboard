@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T15:22:33.953291+00:00",
-    "date": "2026-12-12",
+    "generated_at": "2026-12-13T14:10:08.935888+00:00",
+    "date": "2026-12-13",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -10,54 +10,47 @@
     {
       "feed_name": "TechOrange 科技報橘",
       "feed_url": "https://techorange.com/feed/",
-      "items": [
-        {
-          "title": "【麥肯錫 2026 全球銀行業報告】純網銀與 AI 代理雙重夾擊，傳統銀行須建構機構智慧、升級即時風控防線",
-          "link": "https://techorange.com/2026/12/12/global-banking-annual-review/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-11T22:29:00+00:00",
-          "summary": "獲利創新高，銀行卻已沒有轉型緩衝期 麥肯錫（McKinsey &amp; Company）全球銀行業務團隊發布《2026 年全球銀行業年度報告：精準與速度》（Global Banking Annual Review 2026: Precision with speed）。報告剖析全球銀行業在創紀錄獲利背後面臨的結構性轉型壓力，並提出結合精準策略、組織調速與主動資本管理的因應架構。 2025 年全球"
-        }
-      ]
+      "items": []
     },
     {
       "feed_name": "遠見雜誌 - 前進的動力",
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
+          "title": "雲林縣長驗票完成，張嘉郡表接受、劉建國提上任後布局",
+          "link": "https://www.gvm.com.tw/article/135319",
+          "published": "2026-12-13T10:28:00",
+          "summary": "雲林縣長選舉驗票12日自行統計完成，本次民進黨劉建國以173票險勝國民黨張嘉郡，張嘉郡要求驗票，但週六計票完成後，張嘉郡12日公開表示接受結果，不提選舉無效訴訟，雲林地方法院表示，驗票完成後，法官將再次核對每天的驗票紀錄，預計最快下週一由合議庭將把結果函送中選會，再由中選會對外公告重新計票結果。劉建國接受媒體訪問時除感謝驗票人員辛勞，並提出未來上任將啟動敬老卡福利加碼、產業轉型等政策。未來布局一次"
+        },
+        {
+          "title": "搶救腦中風最怕拖時間！休息觀望、自駕送醫都不行，醫提醒3大NG行為",
+          "link": "https://www.gvm.com.tw/article/135304",
+          "published": "2026-12-13T07:00:00",
+          "summary": "年底聚餐、熬夜，加上氣溫劇烈變化，當心腦中風悄上門。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清，千萬別想著躺一下就好，應立即撥打119，把握4.5小時黃金搶救時間。台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」包括劇烈溫差、低溫、少喝水、大喜大悲、激烈爭執、熬夜趕工、聚餐溫差與飲酒、掃除搬重物、輕忽心房顫動及連假斷藥，全都是地雷。「很多人在倒下前，根本不知道自己早就排在"
+        },
+        {
+          "title": "台日棒球國際交流賽2027年3月登場！日本武士隊睽違14年來台，蔡其昌：提前備戰12強",
+          "link": "https://www.gvm.com.tw/article/135243",
+          "published": "2026-12-13T00:01:00",
+          "summary": "睽違14年，日本武士隊將再度以交流賽名義來台!「2027 中國信託台日棒球國際交流賽」今（13）日於臺北賓館正式啟動,2027年3月6日、7日將於臺北大巨蛋迎戰TEAM TAIWAN。賽事以「好勝一緒に」為口號,門票580元起，12月18日全面開賣。台日總教練同台亮相,應援陣容、轉播資訊、入場贈品及聯名商品也同步揭曉。百年國家招待廳舍見證，台日情誼開啟交流新篇章由中華職業棒球大聯盟、日本野球機構及"
+        },
+        {
+          "title": "智慧手錶測睡眠準嗎？研究：睡多久大致可信，深睡、淺睡別太當真",
+          "link": "https://www.gvm.com.tw/article/135303",
+          "published": "2026-12-12T18:00:00",
+          "summary": "許多使用者每天早上打開智慧手錶或智慧手環，最在意的往往是昨晚到底睡了多久、睡得好不好。根據最新整理的研究結果，像 Fitbit、Apple Watch 這類商用睡眠追蹤器，對於判斷使用者是睡著還是清醒，整體表現其實比外界想像中更可靠；但若要精準分辨深睡、淺睡與快速動眼期，準確度就沒有那麼穩定。臨床上評估睡眠的標準是整夜睡眠多項生理功能檢查（polysomnography，PSG），會透過多項生理訊"
+        },
+        {
+          "title": "2026全球城市競爭力排名出爐！台北3年內躍升26名，產業高度集中成隱憂？",
+          "link": "https://www.gvm.com.tw/article/135301",
+          "published": "2026-12-12T16:00:00",
+          "summary": "台北的城市競爭力大躍進。根據全球管理顧問公司科爾尼（Kearney）最新公布的《2026年全球城市報告》，台北在過去3年憑藉半導體產業成長上升了26名，是全球排名介於前20％至60％的城市中，進步幅度最大的城市。然而，產業高度集中卻也成為未來隱憂。科爾尼每年發布「全球城市報告」，根據商業活動、人力資本、資訊交流、文化體驗和政治參與5大面向，對全球158座城市進行評選，發布「全球城市指數排名」呈現各"
+        },
+        {
           "title": "真正的浪費，是活在別人的期待裡！前人資看台大高材生不去矽谷待溪谷",
           "link": "https://www.gvm.com.tw/article/135290",
           "published": "2026-12-12T11:00:00",
           "summary": "36歲、台大電機書卷獎畢業的楊理博與妻子小魚在台東溪谷住了8年，每月刷卡僅3000到5000元，登上公視「誰來晚餐」節目後點閱破126萬，有人羨慕，但也掀起浪費教育資源的爭論。身為前人資，我換過三份正職也走過接案路，看完倒是沒衝動辭職上山，只想談談不同起跑點下，怎麼找到適合自己的活法。&nbsp;36歲、台大電機書卷獎畢業，卻打著赤腳在台東山林捕魚、種芋頭？楊理博與妻子小魚在延平鄉溪谷住了8年，住"
-        },
-        {
-          "title": "暖化正改寫冬季觀光！日本滑雪場暖冬缺雪，人造雪耗水耗電成新難題",
-          "link": "https://www.gvm.com.tw/article/135300",
-          "published": "2026-12-12T09:00:00",
-          "summary": "12月7日是農曆節氣「大雪」，台灣卻熱得像夏天，台灣人喜愛的日本滑雪勝地也因缺雪延後營業。全球暖化正改寫冬季觀光產業的遊戲規則，即使滑雪需求持續成長，業者仍得面對雪季縮短、營運成本攀升的挑戰。人工造雪能挽救商機，卻也帶來龐大的水電負擔，促使業者重新思考四季觀光的轉型。12月7日是24節氣中的「大雪」，但根據中央氣象署12月2日卻預測，未來一週台灣氣溫偏高，台北甚至可能連續3天高溫達30°C，不再只"
-        },
-        {
-          "title": "睡眠不足記憶力衰退？別急著補眠，最新研究：「運動20分鐘」媲美午睡",
-          "link": "https://www.gvm.com.tw/article/135295",
-          "published": "2026-12-12T07:00:00",
-          "summary": "現代人生活忙碌，睡眠不足已成為普遍的健康問題，不僅容易造成疲勞，也會影響大腦認知功能及記憶力。加拿大最新研究發現，在連續 30 小時未睡眠的情況下，只要進行 20 分鐘中高強度運動，就能減輕睡眠不足對記憶力造成的負面影響，效果與補眠 90 分鐘相當。睡眠不足會削弱大腦建立新記憶的能力，尤其是「情節記憶」(episodic memory)，也就是人們對特定事件、時間、地點及個人經歷的記憶，這類記憶對"
-        },
-        {
-          "title": "台股大跌原因找到了？專家分析5關鍵：張忠謀喊台灣缺電是一大主因",
-          "link": "https://www.gvm.com.tw/article/135315",
-          "published": "2026-12-11T18:40:00",
-          "summary": "台股11日開低走低，一度下探至37,743.82點，大跌逾2,000點，到底台股要跌到那裡？造成再探底的因素是什麼？證券分析師認為有五大原因，強調台積電（2330）創辦人張忠謀直言台灣缺電是一大主因，另外，美共和黨議員反對AI基建及德州 18 案延後、Nscale 考慮賣旗艦園區、美國核心CPI較預期高、台積電11月營收月減等，都影響投資人信心殺出持股。美股周四重挫，三大指數收盤都下跌約3%。費城"
-        },
-        {
-          "title": "資安人員疲於奔命怎辦？AWS資安長：請幫AI Agent設「地盤」",
-          "link": "https://www.gvm.com.tw/article/135314",
-          "published": "2026-12-11T18:27:00",
-          "summary": "當漏洞公開不到一天就遭駭客利用，企業還來得及修補嗎？AI讓攻擊速度大幅加快，但專家強調，企業該做的不是追逐新工具，而是回到資安基本功：排定修補順序，並為AI Agent劃好安全邊界。對許多公司的資安人員來說，能夠安穩睡上一覺，已經成為奢求。近來，重大資安漏洞接連曝光，原先用來補破網、由原廠公布的修補程式，卻成為駭客眼中尋找攻擊路徑的線索。甚至，有些攻擊早在修補程式釋出前就已展開。今年10月，廣泛用"
-        },
-        {
-          "title": "別拿過去的美好比較當下！凌宗湧走進苗栗山林，以花園實踐土地與生命美學",
-          "link": "https://www.gvm.com.tw/article/135313",
-          "published": "2026-12-11T18:24:00",
-          "summary": "在苗栗卓蘭的山林間，有一座不以名貴花卉為傲，也不刻意複製異國風景的花園。知名花藝品牌「西恩花藝」（CNFlower）創辦人凌宗湧受邀為舉目山莊設計「起初花園」，從地中海植物到台灣原生花草，讓不同生命在土地上找到自己的位置。一場從採集開始的花藝課，更道出他對美與生命的體悟：別用過去的美好，一直對比當下。沿著碎石子鋪成的小徑走進苗栗卓蘭的山林，陽光穿過樹梢，落在一株株植物與石頭之間。一棵有著400年歲"
         }
       ]
     },
@@ -66,40 +59,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "青島5項綠色實踐成果登上聯合國氣候變化大會 - 國際日報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.chinesetoday.com/%3Fc%3D58%26m%3D59973&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1H9EqYAskL4FVuMpXAV37d",
-          "published": "2026-12-12T14:00:13+00:00",
-          "summary": "日前，《2026“美麗中國·綠色空間使用者行動”實踐成果集》在《聯合國氣候變化框架公約》第三十一次締約方大會上發佈，包括海爾智家智慧園區零碳實踐、中天恒&nbsp;..."
+          "title": "<b>氣候變遷</b>挑戰醫療韌性專家提血液、腹膜透析2大挑戰 - 自由健康網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://health.ltn.com.tw/article/breakingnews/5671570&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3-eU2XyNNd0gK312leC6MB",
+          "published": "2026-12-13T08:00:57+00:00",
+          "summary": "全球氣候變遷帶來高溫、強降雨等多項挑戰，也增加醫療的脆弱性。澳洲格里菲斯大學推動、澳洲辦事處支持的「台澳合作PETALS計畫」鼓勵參與醫療院所提出應對&nbsp;..."
         },
         {
-          "title": "算力建設供電藍促說明來源 - 中華日報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cdns.com.tw/articles/1504745&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0T7o9iAsAhLVjhnACX-7gQ",
-          "published": "2026-12-12T13:21:19+00:00",
-          "summary": "行政院雖然已經提出修法草案，擬以淨零排放取代非核家園，但是政府是否同步調整能源政策？仍有待說明。 他表示，賴清德及經濟部長龔明鑫提出未來十年的算力&nbsp;..."
+          "title": "Z世代怒火蔓延全球生活成本與就業成最大擔憂 - 四季線上",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.4gtv.tv/article/2026121201000012&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2WcjFV605Ha4Vv4iwQXpl0",
+          "published": "2026-12-13T06:55:35+00:00",
+          "summary": "知名環保活動人士童貝里（Greta Thunberg）今年除了參與氣候倡議，也現身法國抗議教育體系，並在阿爾巴尼亞加入反貪腐示威。這股青年抗爭浪潮近年席捲多國，從&nbsp;..."
         },
         {
-          "title": "綠色國門發光桃機獲ESG交通運輸永續獎金獎 - LIFE 生活網",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://life.tw/article/%25E7%25B6%25A0%25E8%2589%25B2%25E5%259C%258B%25E9%2596%2580%25E7%2599%25BC%25E5%2585%2589-%25E6%25A1%2583%25E6%25A9%259F%25E7%258D%25B2esg%25E4%25BA%25A4%25E9%2580%259A%25E9%2581%258B%25E8%25BC%25B8%25E6%25B0%25B8%25E7%25BA%258C%25E7%258D%258E%25E9%2587%2591%25E7%258D%258E-3261955&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0UT16fhUeOVmjsC17FRj1W",
-          "published": "2026-12-12T13:14:05+00:00",
-          "summary": "面對龐大客貨運量，機場公司建立空中與地面雙軌淨零路徑，包括優化航務管理 ... 桃機也是全臺首座取得ISO 14090氣候變遷調適聲明的機場，並獲ACI機場碳&nbsp;..."
+          "title": "臺南嘉年華青春淨化論黃偉哲邀親子共學<b>淨零</b>綠生活 - 蕃新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://n.yam.com/Article/20261213529776&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0mxetO3hhdgq8ue4ahHKZV",
+          "published": "2026-12-13T05:52:20+00:00",
+          "summary": "黃偉哲指出，面對全球氣候變遷的挑戰，2050淨零轉型已成為國際社會共同努力的目標。他表示，市府將持續從能源、交通、社區及教育等多個面向推動淨零政策&nbsp;..."
         },
         {
-          "title": "綠色國門發光桃機獲ESG交通運輸永續獎金獎 - 蕃新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://n.yam.com/Article/20261212917612&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1Ontzk-3el3Ftjzkzgevl1",
-          "published": "2026-12-12T12:45:23+00:00",
-          "summary": "（觀傳媒桃竹苗新聞)【記者曾平/桃園報導】桃園機場公司以「2050淨零之路 ... 桃機也是全臺首座取得ISO 14090氣候變遷調適聲明的機場，並獲ACI機場碳&nbsp;..."
+          "title": "<b>淨零</b>挑戰梁啟源：零碳電力應納核電 - Yahoo新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://tw.news.yahoo.com/%25E6%25B7%25A8%25E9%259B%25B6%25E6%258C%2591%25E6%2588%25B0-%25E6%25A2%2581%25E5%2595%259F%25E6%25BA%2590-%25E9%259B%25B6%25E7%25A2%25B3%25E9%259B%25BB%25E5%258A%259B%25E6%2587%2589%25E7%25B4%258D%25E6%25A0%25B8%25E9%259B%25BB-044157986.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0stH8V7w7CUPMNZP02TKTk",
+          "published": "2026-12-13T04:55:37+00:00",
+          "summary": "梁啟源認為，政府不應將再生能源視為唯一的零碳電力來源，應將核能一併納入考量。他說，從國際能源總署（ＩＥＡ）因應氣候變遷的能源發展方向來看，無碳電力不&nbsp;..."
         },
         {
-          "title": "彭啓明：推專法將都市樹木視為與水電同等重要建設- 生活",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.cts.com.tw/cna/life/202612/202612123111384.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw11dpfPdoxjOs8hwLwoRkRV",
-          "published": "2026-12-12T12:35:45+00:00",
-          "summary": "荒野氣候變遷教育委員會召集人林君蘭表達支持政府推動都市林政策，認為氣候變遷沒有局外人，盼以科學基準落實治理指標並公開資訊。 荒野台北分會副分會長陳鳴誼&nbsp;..."
+          "title": "臺南嘉年華「青春淨化論」熱鬧登場黃偉哲邀親子共學<b>淨零</b>綠生活 - 台南市政府",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tainan.gov.tw/News_Content.aspx%3Fn%3D13370%26s%3D8851335&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1WQKK9G-HFW6si6J7llDf7",
+          "published": "2026-12-13T04:44:02+00:00",
+          "summary": "黃偉哲表示，面對全球氣候變遷挑戰，2050淨零轉型已是國際共同努力的目標，市府持續從能源、交通、社區及教育等面向推動淨零政策，期盼透過政府與民間共同&nbsp;..."
         },
         {
-          "title": "廢除非核家園公投過關給綠台階下作家：民進黨裡外皆贏 - 中天新聞網",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://ctinews.com/news/items/dynyMYZJnZ&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0zIZ-wYbLFkYNtDz-__Q9M",
-          "published": "2026-12-12T12:14:49+00:00",
-          "summary": "「廢除非核家園」公投案通過，行政院院會通過《環境基本法》、《氣候變遷因應法》修法，刪除「非核家園」等文字，改以溫室氣體淨零排放為目標。"
+          "title": "台媒批玩“文字遊戲” - 澳門日報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.macaodaily.com/wap/content/202612/12/c625327.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2xg6R3X7o1DL8N6LMiRjin",
+          "published": "2026-12-13T01:25:28+00:00",
+          "summary": "綜合台媒十日至十一日報道，相關修正草案將原有“'非核家園'目標”等表述修改為“溫室氣體淨零排放目標”；還納入了所謂“核電重啟三原則”，即“核安無虞、核廢有解、&nbsp;..."
         }
       ]
     }
