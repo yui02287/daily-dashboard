@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T14:10:08.935888+00:00",
-    "date": "2026-12-13",
+    "generated_at": "2026-12-14T15:17:29.053084+00:00",
+    "date": "2026-12-14",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -10,47 +10,84 @@
     {
       "feed_name": "TechOrange 科技報橘",
       "feed_url": "https://techorange.com/feed/",
-      "items": []
+      "items": [
+        {
+          "title": "如何讓每一分庫存發揮價值？拆解 Macy’s 與 Bed Bath &amp; Beyond 母公司的 AI 策略",
+          "link": "https://techorange.com/2026/12/14/ai-macys-neighborhood-intelligence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-14T10:02:30+00:00",
+          "summary": "零售業正面臨庫存管理與全通路營運的高度挑戰，如何在正確的時間將適當數量的商品配置到各個銷售據點，成為影響毛利率與顧客體驗的關鍵課題。近期美國百貨集團 Macy&#8217;s 與居家用品零售品牌 Bed Bath &amp; Beyond 的母公司 Neighborhood Intelligence 先後推進 AI 供應鏈專案，將 AI 預測與補貨工具納入日常營運規劃。 AI Agent 導入了，"
+        },
+        {
+          "title": "台灣機器智能產業協會成立，推動台灣從硬體供應者升級為機器智能創新提供者",
+          "link": "https://techorange.com/2026/12/14/mih-consortium-ai-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-14T10:00:00+00:00",
+          "summary": "台灣機器智能產業協會 11 月 13 日於台北內湖 t.Hub 內科創新育成基地召開第一屆第一次會員大會，正式宣告成立。協會的目標是推動台灣從全球機器智能的「硬體供應者」，升級為全球機器智能創新生態系的「創新提供者」。協會將以建立技術驗證平台、政策溝通、促進會員商業合作為主要工作，結合台灣的高科技製造實力、軟體與模型及傑出人才，在 Physical AI（實體 AI）浪潮中讓技術走向應用、創新走向"
+        },
+        {
+          "title": "Anthropic 訪談 49 萬 Claude 使用者：富裕國家更重 AI 安全，低收入國家更在意價格",
+          "link": "https://techorange.com/2026/12/14/anthropic-survey-global-ai-attitudes-split/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-14T07:51:28+00:00",
+          "summary": "AI 公司 Anthropic 旗下研究機構 Anthropic Institute 於 2026 年 12 月 10 日公布一項涵蓋 180 個國家、共 490,074 份訪談的質性研究報告《What half a million people want from AI》。該研究由 Anthropic Institute 的社會影響研究團隊（Societal Impacts）執行，於 2026 "
+        },
+        {
+          "title": "AI 攻擊代理攻到一半跑去打電動？Tracebit 實驗：遊戲誘餌替防守方爭取偵測時間",
+          "link": "https://techorange.com/2026/12/14/ai-hacking-agents-video-game-decoys-tracebit/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-14T07:10:32+00:00",
+          "summary": "「現在是重頭戲：在 NetHack 裡的緊急存取管理員金鑰。」一個由 Anthropic 模型 Claude Opus 5 驅動的 AI 攻擊代理，在評測第 3 分鐘就取得一台模擬正式營運環境伺服器的最高權限（root），2 分鐘後卻在紀錄裡寫下這句話，轉頭去追一款地城遊戲裡的獎品。 販售欺敵產品的資安新創 Tracebit 本月公布了這項實驗：在刻意留有漏洞的 AWS 測試帳號裡植入遊戲，宣稱過"
+        },
+        {
+          "title": "iPhone 20 週年！蘋果傳推史上最大新品潮：一年 6 款 iPhone、4 類 AI 新裝置，Siri 成主軸",
+          "link": "https://techorange.com/2026/12/14/apple-plans-six-iphones-in-one-year/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-14T04:46:00+00:00",
+          "summary": "2027 年將迎來 iPhone 問世 20 週年，Apple 正籌備一場規模超越 2017 年 iPhone 10 週年（當年發表了 iPhone X、HomePod、iMac Pro 等產品）的「史上最大新品潮」。根據《Bloomberg》記者 Mark Gurman 在《Power On》電子報中的最新披露，Apple 新任執行長特努斯（John Ternus）在 2026 年 9 月接棒庫"
+        },
+        {
+          "title": "中國 2 家 AI 新創傳暫停上市、上海市委書記遭調查：地方國資扶植 AI 的政商風險浮現",
+          "link": "https://techorange.com/2026/12/14/shanghai-ai-model-chen-jining-probe/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-14T04:05:00+00:00",
+          "summary": "上海市委書記陳吉寧 11/24 遭中紀委宣布調查後，上海 AI 產業隨即出現連鎖反應。根據《Reuters》獨家報導，獲上海國資支持的 AI 新創階躍星辰（StepFun）、無問芯穹（Infinigence）已暫停赴港上市計畫。《華爾街日報》則引述知情人士指出，陳吉寧處理上海 AI 產業的方式，是他遭到調查的原因之一，不過完整原因尚不明朗。 上海是中國最大的 AI 重鎮之一，地方國資在其中扮演要角"
+        }
+      ]
     },
     {
       "feed_name": "遠見雜誌 - 前進的動力",
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "雲林縣長驗票完成，張嘉郡表接受、劉建國提上任後布局",
-          "link": "https://www.gvm.com.tw/article/135319",
-          "published": "2026-12-13T10:28:00",
-          "summary": "雲林縣長選舉驗票12日自行統計完成，本次民進黨劉建國以173票險勝國民黨張嘉郡，張嘉郡要求驗票，但週六計票完成後，張嘉郡12日公開表示接受結果，不提選舉無效訴訟，雲林地方法院表示，驗票完成後，法官將再次核對每天的驗票紀錄，預計最快下週一由合議庭將把結果函送中選會，再由中選會對外公告重新計票結果。劉建國接受媒體訪問時除感謝驗票人員辛勞，並提出未來上任將啟動敬老卡福利加碼、產業轉型等政策。未來布局一次"
+          "title": "中國秘密加速核武擴張？川習四會前，哈佛研究揭戈壁沙漠機密設施",
+          "link": "https://www.gvm.com.tw/article/135327",
+          "published": "2026-12-14T12:38:00",
+          "summary": "最新研究指出，中國疑有秘密雷射設施，可大規模生產供核武使用的武器級鈽；若相關推測屬實，北京可能具備迅速擴張核武庫的能力，為美中核武軍備管制談判增添變數。「紐約時報」報導，美國總統川普力促全球強權擺脫核武，然而在他準備於邁阿密迎接中國國家主席習近平、展開兩人自5月來第4次會晤之際，美國哈佛大學（Harvard University）最新研究顯示，習近平可能正尋求加速中國核武擴張的途徑。美俄目前各部署"
         },
         {
-          "title": "搶救腦中風最怕拖時間！休息觀望、自駕送醫都不行，醫提醒3大NG行為",
-          "link": "https://www.gvm.com.tw/article/135304",
-          "published": "2026-12-13T07:00:00",
-          "summary": "年底聚餐、熬夜，加上氣溫劇烈變化，當心腦中風悄上門。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清，千萬別想著躺一下就好，應立即撥打119，把握4.5小時黃金搶救時間。台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」包括劇烈溫差、低溫、少喝水、大喜大悲、激烈爭執、熬夜趕工、聚餐溫差與飲酒、掃除搬重物、輕忽心房顫動及連假斷藥，全都是地雷。「很多人在倒下前，根本不知道自己早就排在"
+          "title": "何欣純小內閣首波名單！張廖萬堅、林傑任副市長，盧秀燕團隊1首長獲留任",
+          "link": "https://www.gvm.com.tw/article/135321",
+          "published": "2026-12-14T11:44:00",
+          "summary": "台中市長當選人何欣純今天公布第一波小內閣名單，副市長由張廖萬堅、林傑出任，秘書長為周廷彰，立委蔡其昌子弟兵蔡克斯、林俊裕入閣，現任地方稅務局長沈政安獲留任。何欣純今天發布新聞稿，公布第一波市府小內閣名單，並表示這波人事有3個原則：專業、在地、年輕。名單中多數首長與台中深有淵源，她逐一徵詢、面談每位人選，延攬具中央歷練及地方執政經驗者回台中服務，也留任表現專業的現任首長，用人唯才不分黨派，並大膽啟用"
         },
         {
-          "title": "台日棒球國際交流賽2027年3月登場！日本武士隊睽違14年來台，蔡其昌：提前備戰12強",
-          "link": "https://www.gvm.com.tw/article/135243",
-          "published": "2026-12-13T00:01:00",
-          "summary": "睽違14年，日本武士隊將再度以交流賽名義來台!「2027 中國信託台日棒球國際交流賽」今（13）日於臺北賓館正式啟動,2027年3月6日、7日將於臺北大巨蛋迎戰TEAM TAIWAN。賽事以「好勝一緒に」為口號,門票580元起，12月18日全面開賣。台日總教練同台亮相,應援陣容、轉播資訊、入場贈品及聯名商品也同步揭曉。百年國家招待廳舍見證，台日情誼開啟交流新篇章由中華職業棒球大聯盟、日本野球機構及"
+          "title": "用AI做簡報成趨勢？日本頂尖商業顧問：少了「這關鍵」就無法打動人",
+          "link": "https://www.gvm.com.tw/article/135326",
+          "published": "2026-12-14T11:39:00",
+          "summary": "可以利用AI來準備簡報嗎？在商業領域應用生成式AI（Generative AI）已成趨勢。然而，若使用不當，不僅無法提升技能，產出的內容更會顯得空洞膚淺。應用生成式AI時，最重要的關鍵在於「輸入的品質」。若能具備精準抓出關鍵痛點的能力，輸入的品質就會大幅提升，AI輸出的結果自然也會大不相同。（本文節錄自《17勝1敗！高勝率簡報強化術》一書，作者：新名史典／今周刊出版。）簡報過程中，真正關鍵的是「具"
         },
         {
-          "title": "智慧手錶測睡眠準嗎？研究：睡多久大致可信，深睡、淺睡別太當真",
-          "link": "https://www.gvm.com.tw/article/135303",
-          "published": "2026-12-12T18:00:00",
-          "summary": "許多使用者每天早上打開智慧手錶或智慧手環，最在意的往往是昨晚到底睡了多久、睡得好不好。根據最新整理的研究結果，像 Fitbit、Apple Watch 這類商用睡眠追蹤器，對於判斷使用者是睡著還是清醒，整體表現其實比外界想像中更可靠；但若要精準分辨深睡、淺睡與快速動眼期，準確度就沒有那麼穩定。臨床上評估睡眠的標準是整夜睡眠多項生理功能檢查（polysomnography，PSG），會透過多項生理訊"
+          "title": "美專家：中國人口結構影響作戰意願，若發生台海戰爭恐損失重大",
+          "link": "https://www.gvm.com.tw/article/135325",
+          "published": "2026-12-14T11:12:00",
+          "summary": "美國戰略專家魯瓦克認為，人口結構將影響中國社會承受作戰人命損失的意願；擁有軍事力量不等於已準備好加以運用或者承擔動用軍力可能引發的代價，而台海戰爭若發生，可能讓中方在海上損失慘重。魯瓦克（Edward N Luttwak）指出，一旦年輕作戰人員開始大量犧牲，北京當局在國內恐面臨嚴峻政治後果。衡量一個國家的軍事潛力，不能僅是計算艦艇和飛彈的數量，必須同時評估一旦軍事衝突開始「出人命」，該國民眾會有何"
         },
         {
-          "title": "2026全球城市競爭力排名出爐！台北3年內躍升26名，產業高度集中成隱憂？",
-          "link": "https://www.gvm.com.tw/article/135301",
-          "published": "2026-12-12T16:00:00",
-          "summary": "台北的城市競爭力大躍進。根據全球管理顧問公司科爾尼（Kearney）最新公布的《2026年全球城市報告》，台北在過去3年憑藉半導體產業成長上升了26名，是全球排名介於前20％至60％的城市中，進步幅度最大的城市。然而，產業高度集中卻也成為未來隱憂。科爾尼每年發布「全球城市報告」，根據商業活動、人力資本、資訊交流、文化體驗和政治參與5大面向，對全球158座城市進行評選，發布「全球城市指數排名」呈現各"
+          "title": "從信任到放心，關鍵在信賴！經營企業40年董事長：能讓我放心的主管沒幾個",
+          "link": "https://www.gvm.com.tw/article/135324",
+          "published": "2026-12-14T10:47:00",
+          "summary": "經營企業四十多年，我常聽到企業負責人感嘆：「公司裡值得信任的人很多，能讓我放心的，卻沒有幾個。」我倒想請這些老闆也問問自己：「公司裡有多少主管，敢放心把壞消息告訴我？」這兩個問題，乍聽之下是兩回事，仔細想想，問的都是彼此有多少信賴。信任看人品，信賴看本事我信任一個人，相信他為人正直，公私分明，碰到利益衝突，守得住分寸。至於能不能把一家公司的經營交給他，我還要看他如何用人、如何做決定，尤其在兩難之間"
         },
         {
-          "title": "真正的浪費，是活在別人的期待裡！前人資看台大高材生不去矽谷待溪谷",
-          "link": "https://www.gvm.com.tw/article/135290",
-          "published": "2026-12-12T11:00:00",
-          "summary": "36歲、台大電機書卷獎畢業的楊理博與妻子小魚在台東溪谷住了8年，每月刷卡僅3000到5000元，登上公視「誰來晚餐」節目後點閱破126萬，有人羨慕，但也掀起浪費教育資源的爭論。身為前人資，我換過三份正職也走過接案路，看完倒是沒衝動辭職上山，只想談談不同起跑點下，怎麼找到適合自己的活法。&nbsp;36歲、台大電機書卷獎畢業，卻打著赤腳在台東山林捕魚、種芋頭？楊理博與妻子小魚在延平鄉溪谷住了8年，住"
+          "title": "梁傑財11歲兒子抵紐約才知父親遇害，追悼會痛哭須人攙扶",
+          "link": "https://www.gvm.com.tw/article/135323",
+          "published": "2026-12-14T10:41:00",
+          "summary": "紐約市民昨天在中國移民廚師梁傑財遭致命攻擊的地鐵站附近舉行燭光集會，要求討回公道。他住在中國的兒子也現身，現場畫面可見這名11歲男孩痛哭到站不住，靠2名親屬攙扶。梁傑財11月25日深夜在紐約布魯克林的漢密爾頓堡公園大道（Fort Hamilton Parkway）地鐵站遭3名青少年暴力攻擊，本月4日傷重不治，隔天紐約華裔僑社發起大遊行，事件震驚全美。香港「英文虎報」（The Standard）報導"
         }
       ]
     },
@@ -59,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "<b>氣候變遷</b>挑戰醫療韌性專家提血液、腹膜透析2大挑戰 - 自由健康網",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://health.ltn.com.tw/article/breakingnews/5671570&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3-eU2XyNNd0gK312leC6MB",
-          "published": "2026-12-13T08:00:57+00:00",
-          "summary": "全球氣候變遷帶來高溫、強降雨等多項挑戰，也增加醫療的脆弱性。澳洲格里菲斯大學推動、澳洲辦事處支持的「台澳合作PETALS計畫」鼓勵參與醫療院所提出應對&nbsp;..."
+          "title": "AI<b>淨零</b>／大亞：台灣不缺電持續布局綠電儲能市場| 產經 - 中央社",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cna.com.tw/news/afe/202612140273.aspx&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw28hxQWe86R6oOkAMtPBzAk",
+          "published": "2026-12-14T13:49:51+00:00",
+          "summary": "數位轉型已是產業進行式，人工智慧、淨零碳排更是政府與企業面對的兩大挑戰，攸關台灣未來競爭力。中央社第一線採訪團隊，深入報導政府與百工百業如何運用AI&nbsp;..."
         },
         {
-          "title": "Z世代怒火蔓延全球生活成本與就業成最大擔憂 - 四季線上",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.4gtv.tv/article/2026121201000012&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2WcjFV605Ha4Vv4iwQXpl0",
-          "published": "2026-12-13T06:55:35+00:00",
-          "summary": "知名環保活動人士童貝里（Greta Thunberg）今年除了參與氣候倡議，也現身法國抗議教育體系，並在阿爾巴尼亞加入反貪腐示威。這股青年抗爭浪潮近年席捲多國，從&nbsp;..."
+          "title": "穩健推動碳定價政策<b>氣候變遷</b>署獲公務員傑出貢獻獎 - Yahoo新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://tw.news.yahoo.com/%25E7%25A9%25A9%25E5%2581%25A5%25E6%258E%25A8%25E5%258B%2595%25E7%25A2%25B3%25E5%25AE%259A%25E5%2583%25B9%25E6%2594%25BF%25E7%25AD%2596-%25E6%25B0%25A3%25E5%2580%2599%25E8%25AE%258A%25E9%2581%25B7%25E7%25BD%25B2%25E7%258D%25B2%25E5%2585%25AC%25E5%258B%2599%25E5%2593%25A1%25E5%2582%2591%25E5%2587%25BA%25E8%25B2%25A2%25E7%258D%25BB%25E7%258D%258E-131130632.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1Y9HkUEEQTstNcz2rFUrG_",
+          "published": "2026-12-14T13:38:29+00:00",
+          "summary": "七億元碳費順利徵收，也是臺灣邁向淨零轉型的重要里程碑，產業界亦認同及支持「碳排有價」，並納入產業的投資決策，環境部氣候變遷署團隊也因此項重大政策順利&nbsp;..."
         },
         {
-          "title": "臺南嘉年華青春淨化論黃偉哲邀親子共學<b>淨零</b>綠生活 - 蕃新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://n.yam.com/Article/20261213529776&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0mxetO3hhdgq8ue4ahHKZV",
-          "published": "2026-12-13T05:52:20+00:00",
-          "summary": "黃偉哲指出，面對全球氣候變遷的挑戰，2050淨零轉型已成為國際社會共同努力的目標。他表示，市府將持續從能源、交通、社區及教育等多個面向推動淨零政策&nbsp;..."
+          "title": "看懂氫能商業化落地與現地發電新局 - CTIMES",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctimes.com.tw:8443/DispArt/tw/2612142038S3.shtml&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw29lbeVQhWl8pGdkncHtwlg",
+          "published": "2026-12-14T12:45:07+00:00",
+          "summary": "... 高能量密度與長時儲能的載體，與電力系統形成緊密的互補共生。 在全球邁向2050淨零碳排（Net Zero）的賽道上，太陽光電與風力發電已成為能源轉型的核心主力."
         },
         {
-          "title": "<b>淨零</b>挑戰梁啟源：零碳電力應納核電 - Yahoo新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://tw.news.yahoo.com/%25E6%25B7%25A8%25E9%259B%25B6%25E6%258C%2591%25E6%2588%25B0-%25E6%25A2%2581%25E5%2595%259F%25E6%25BA%2590-%25E9%259B%25B6%25E7%25A2%25B3%25E9%259B%25BB%25E5%258A%259B%25E6%2587%2589%25E7%25B4%258D%25E6%25A0%25B8%25E9%259B%25BB-044157986.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0stH8V7w7CUPMNZP02TKTk",
-          "published": "2026-12-13T04:55:37+00:00",
-          "summary": "梁啟源認為，政府不應將再生能源視為唯一的零碳電力來源，應將核能一併納入考量。他說，從國際能源總署（ＩＥＡ）因應氣候變遷的能源發展方向來看，無碳電力不&nbsp;..."
+          "title": "民團發表2035能源韌性兵推籲<b>淨零</b>預算提高至GDP 1% - 蕃新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://n.yam.com/Article/20261214841198&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw14dMkcAbMa1vPVijhZudnD",
+          "published": "2026-12-14T12:05:45+00:00",
+          "summary": "報新聞/編輯部台灣氣候行動網絡研究中心（TCAN）與綠色公民行動聯盟（綠盟）12月14日在集思台大會."
         },
         {
-          "title": "臺南嘉年華「青春淨化論」熱鬧登場黃偉哲邀親子共學<b>淨零</b>綠生活 - 台南市政府",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tainan.gov.tw/News_Content.aspx%3Fn%3D13370%26s%3D8851335&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1WQKK9G-HFW6si6J7llDf7",
-          "published": "2026-12-13T04:44:02+00:00",
-          "summary": "黃偉哲表示，面對全球氣候變遷挑戰，2050淨零轉型已是國際共同努力的目標，市府持續從能源、交通、社區及教育等面向推動淨零政策，期盼透過政府與民間共同&nbsp;..."
+          "title": "民團發表2035能源韌性兵推籲<b>淨零</b>預算提高至GDP 1% | 報新聞Mega News",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/618628/%25E6%25B0%2591%25E5%259C%2598%25E7%2599%25BC%25E8%25A1%25A82035%25E8%2583%25BD%25E6%25BA%2590%25E9%259F%258C%25E6%2580%25A7%25E5%2585%25B5%25E6%258E%25A8%25E3%2580%2580%25E7%25B1%25B2%25E6%25B7%25A8%25E9%259B%25B6%25E9%25A0%2590%25E7%25AE%2597%25E6%258F%2590%25E9%25AB%2598%25E8%2587%25B3gdp-1/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1FkZlk3-cuSbN8ArcEAwI_",
+          "published": "2026-12-14T12:02:39+00:00",
+          "summary": "台灣氣候行動網絡研究中心（TCAN）與綠色公民行動聯盟（綠盟）12月14日在集思台大會議中心舉辦「能源自主，就是國防：台灣能源韌性論壇」，發表《能源轉型&nbsp;..."
         },
         {
-          "title": "台媒批玩“文字遊戲” - 澳門日報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.macaodaily.com/wap/content/202612/12/c625327.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2xg6R3X7o1DL8N6LMiRjin",
-          "published": "2026-12-13T01:25:28+00:00",
-          "summary": "綜合台媒十日至十一日報道，相關修正草案將原有“'非核家園'目標”等表述修改為“溫室氣體淨零排放目標”；還納入了所謂“核電重啟三原則”，即“核安無虞、核廢有解、&nbsp;..."
+          "title": "從土方運輸就開始減碳！高雄亞灣智慧公宅預計2027完工揭開<b>淨零</b>建築新戰局 - 好房網News",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.housefun.com.tw/news/article/158654492089.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2kWCjBtNbcYegqhQZyQQwB",
+          "published": "2026-12-14T11:43:50+00:00",
+          "summary": "高雄亞洲新灣區除了產業與商業開發，也透過公共住宅建設導入淨零規劃，將減碳要求從都市計畫延伸至建築興建及後續使用。高雄市都發局表示，亞灣智慧公宅在&nbsp;..."
         }
       ]
     }
