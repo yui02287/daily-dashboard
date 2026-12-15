@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T15:17:29.053084+00:00",
-    "date": "2026-12-14",
+    "generated_at": "2026-12-15T20:00:58.756303+00:00",
+    "date": "2026-12-15",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,40 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "如何讓每一分庫存發揮價值？拆解 Macy’s 與 Bed Bath &amp; Beyond 母公司的 AI 策略",
-          "link": "https://techorange.com/2026/12/14/ai-macys-neighborhood-intelligence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-14T10:02:30+00:00",
-          "summary": "零售業正面臨庫存管理與全通路營運的高度挑戰，如何在正確的時間將適當數量的商品配置到各個銷售據點，成為影響毛利率與顧客體驗的關鍵課題。近期美國百貨集團 Macy&#8217;s 與居家用品零售品牌 Bed Bath &amp; Beyond 的母公司 Neighborhood Intelligence 先後推進 AI 供應鏈專案，將 AI 預測與補貨工具納入日常營運規劃。 AI Agent 導入了，"
+          "title": "打造 AI 機器人「小腦」──新代科技以 CNC 運動控制加速 Physical AI 落地",
+          "link": "https://techorange.com/2026/12/15/syntec-ai-robot-motion-control/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-15T09:45:50+00:00",
+          "summary": "AI 機器人看得懂環境、能判斷下一個步驟，動作卻未必精準穩定，補上這段落差的正是機器人「小腦」──運動控制。新代科技機器人產品部產品經理黃群凱日前於 TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」中，解析如何將累積多年的 CNC 運動控制技術延伸至機器人控制與產線整合，為 Physical AI 在智慧工廠的應用奠定基礎。 近年"
         },
         {
-          "title": "台灣機器智能產業協會成立，推動台灣從硬體供應者升級為機器智能創新提供者",
-          "link": "https://techorange.com/2026/12/14/mih-consortium-ai-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-14T10:00:00+00:00",
-          "summary": "台灣機器智能產業協會 11 月 13 日於台北內湖 t.Hub 內科創新育成基地召開第一屆第一次會員大會，正式宣告成立。協會的目標是推動台灣從全球機器智能的「硬體供應者」，升級為全球機器智能創新生態系的「創新提供者」。協會將以建立技術驗證平台、政策溝通、促進會員商業合作為主要工作，結合台灣的高科技製造實力、軟體與模型及傑出人才，在 Physical AI（實體 AI）浪潮中讓技術走向應用、創新走向"
+          "title": "AI 代理成駭客新目標，Fortinet：2027 攻防核心在「身分」，企業應先盤點 AI 權限",
+          "link": "https://techorange.com/2026/12/15/ai-agents-become-new-hacker-targets/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-15T09:24:25+00:00",
+          "summary": "隨著企業逐步在營運中導入 AI 代理（AI agents），這些代理擁有的身分與權限，正成為攻擊者鎖定的新目標。Fortinet 今（15）日舉辦媒體分享會，發布《2027全球資安威脅預測》（Cybersecurity Predictions for 2027）。報告探討 AI 代理、網路犯罪服務，以及針對受信任存取權限（trusted access）的攻擊，將如何改變未來一年的全球資安態勢。 報"
         },
         {
-          "title": "Anthropic 訪談 49 萬 Claude 使用者：富裕國家更重 AI 安全，低收入國家更在意價格",
-          "link": "https://techorange.com/2026/12/14/anthropic-survey-global-ai-attitudes-split/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-14T07:51:28+00:00",
-          "summary": "AI 公司 Anthropic 旗下研究機構 Anthropic Institute 於 2026 年 12 月 10 日公布一項涵蓋 180 個國家、共 490,074 份訪談的質性研究報告《What half a million people want from AI》。該研究由 Anthropic Institute 的社會影響研究團隊（Societal Impacts）執行，於 2026 "
+          "title": "SIRAYA 攜手 Dify、Arize AI、TiDB、RisingWave，拆解 AI Agent 從 POC 到量產的關鍵",
+          "link": "https://techorange.com/2026/12/15/siraya-dify-arize-tidb-risingwave-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-15T07:11:23+00:00",
+          "summary": "五大國際 AI 大廠解密 AI Agent 應用：從 Workflow、AI 控制層到即時資料層 日前新加坡 AI 公司 SIRAYA 以 AI Agent 為主題，邀請四大國際 AI 公司 Dify、Arize AI、TiDB、RisingWave，舉辦「AI Agent 從 0 到 100 的量產實戰」技術研討會，共同拆解 POC 後最容易卡關的成本、品質與資料三道關卡。 Dify：Agent"
         },
         {
-          "title": "AI 攻擊代理攻到一半跑去打電動？Tracebit 實驗：遊戲誘餌替防守方爭取偵測時間",
-          "link": "https://techorange.com/2026/12/14/ai-hacking-agents-video-game-decoys-tracebit/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-14T07:10:32+00:00",
-          "summary": "「現在是重頭戲：在 NetHack 裡的緊急存取管理員金鑰。」一個由 Anthropic 模型 Claude Opus 5 驅動的 AI 攻擊代理，在評測第 3 分鐘就取得一台模擬正式營運環境伺服器的最高權限（root），2 分鐘後卻在紀錄裡寫下這句話，轉頭去追一款地城遊戲裡的獎品。 販售欺敵產品的資安新創 Tracebit 本月公布了這項實驗：在刻意留有漏洞的 AWS 測試帳號裡植入遊戲，宣稱過"
+          "title": "從交易監控到主動式金融防詐，CloudMile 萬里雲運用 GCP Agentic Data Cloud 打造智能詐欺偵測平台",
+          "link": "https://techorange.com/2026/12/15/cloudmile-gcp-agentic-data-cloud/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-15T06:30:00+00:00",
+          "summary": "隨著金融服務數位化，詐欺手法與資安攻擊逐漸朝向跨平台、跨機構及系統層級發展。從人頭帳戶、跨行資金移轉，到網路銀行系統遭入侵、企業內部工具遭濫用，金融機構面臨的風險已超越單一交易監控系統所能涵蓋的範圍。如何即時整合不同來源的資料、辨識異常行為，並在符合安全治理要求的前提下加速調查與處置，已成為金融資安的重要議題。 為此，CloudMile 萬里雲運用 GCP Agentic Data Cloud 與"
         },
         {
-          "title": "iPhone 20 週年！蘋果傳推史上最大新品潮：一年 6 款 iPhone、4 類 AI 新裝置，Siri 成主軸",
-          "link": "https://techorange.com/2026/12/14/apple-plans-six-iphones-in-one-year/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-14T04:46:00+00:00",
-          "summary": "2027 年將迎來 iPhone 問世 20 週年，Apple 正籌備一場規模超越 2017 年 iPhone 10 週年（當年發表了 iPhone X、HomePod、iMac Pro 等產品）的「史上最大新品潮」。根據《Bloomberg》記者 Mark Gurman 在《Power On》電子報中的最新披露，Apple 新任執行長特努斯（John Ternus）在 2026 年 9 月接棒庫"
+          "title": "Google 七個月三度改版 Gemini 代理，以 Gmail 生態迎戰 Muse、Dots",
+          "link": "https://techorange.com/2026/12/15/google-gemini-agent-redesign-muse-dots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-15T05:40:43+00:00",
+          "summary": "Google 於 12/15 凌晨改版 Gemini app，新增「Agent」分頁，把日常提問與交辦的任務收進同一個持續進行的對話，並主動提醒行程衝突、未繳帳單等事項，即日起在美國、加拿大、澳洲與南韓免費陸續開放。這是 Google 七個月內第三次調整消費者 AI 代理（AI agent，能自主替使用者執行任務的 AI）。根據《Wired》報導，改版後的 Gemini 運作起來更像主動型助理，和"
         },
         {
-          "title": "中國 2 家 AI 新創傳暫停上市、上海市委書記遭調查：地方國資扶植 AI 的政商風險浮現",
-          "link": "https://techorange.com/2026/12/14/shanghai-ai-model-chen-jining-probe/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-14T04:05:00+00:00",
-          "summary": "上海市委書記陳吉寧 11/24 遭中紀委宣布調查後，上海 AI 產業隨即出現連鎖反應。根據《Reuters》獨家報導，獲上海國資支持的 AI 新創階躍星辰（StepFun）、無問芯穹（Infinigence）已暫停赴港上市計畫。《華爾街日報》則引述知情人士指出，陳吉寧處理上海 AI 產業的方式，是他遭到調查的原因之一，不過完整原因尚不明朗。 上海是中國最大的 AI 重鎮之一，地方國資在其中扮演要角"
+          "title": "OpenAI 推 Skydive 串流整個 Mac 桌面、邊聽指令邊操作，未提供個別視窗遮蔽",
+          "link": "https://techorange.com/2026/12/15/openai-skydive-realtime-computer-use/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-15T03:56:01+00:00",
+          "summary": "OpenAI 於 12/15 凌晨在 macOS 版 ChatGPT 桌面 App 推出 Skydive，由 GPT-6.1 Terra 驅動。OpenAI 形容它是「把話語變成動作」的電腦新介面：使用者用說的或打字下指令，Skydive 就在 Mac 上替人點擊、輸入。它的做法是把桌面的即時影像持續傳給雲端模型，OpenAI 稱這讓它能邊聽邊操作，速度遠快於既有的電腦操作功能；但這代表畫面上其他"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "中國秘密加速核武擴張？川習四會前，哈佛研究揭戈壁沙漠機密設施",
-          "link": "https://www.gvm.com.tw/article/135327",
-          "published": "2026-12-14T12:38:00",
-          "summary": "最新研究指出，中國疑有秘密雷射設施，可大規模生產供核武使用的武器級鈽；若相關推測屬實，北京可能具備迅速擴張核武庫的能力，為美中核武軍備管制談判增添變數。「紐約時報」報導，美國總統川普力促全球強權擺脫核武，然而在他準備於邁阿密迎接中國國家主席習近平、展開兩人自5月來第4次會晤之際，美國哈佛大學（Harvard University）最新研究顯示，習近平可能正尋求加速中國核武擴張的途徑。美俄目前各部署"
+          "title": "專訪》2027別只把錢押在台股！摩根專家揭AI時代「新贏家」",
+          "link": "https://www.gvm.com.tw/article/135369",
+          "published": "2026-12-15T19:06:00",
+          "summary": "AI資本支出持續飆升，科技股卻面臨泡沫質疑。摩根資產管理新興市場暨亞太股票管理總監Alexander Treves接受《遠見》獨家專訪，解析亞洲供應鏈的獲利優勢，以及2027年AI應用、日股與多元配置的新機會。一座美國AI資料中心，究竟要花多少錢？答案是，可能高達600億至700億美元。更令人驚訝的是，每投入1美元，就有約41美分流向亞洲科技硬體供應鏈。2026年10月下旬，摩根資產管理亞洲投資論"
         },
         {
-          "title": "何欣純小內閣首波名單！張廖萬堅、林傑任副市長，盧秀燕團隊1首長獲留任",
-          "link": "https://www.gvm.com.tw/article/135321",
-          "published": "2026-12-14T11:44:00",
-          "summary": "台中市長當選人何欣純今天公布第一波小內閣名單，副市長由張廖萬堅、林傑出任，秘書長為周廷彰，立委蔡其昌子弟兵蔡克斯、林俊裕入閣，現任地方稅務局長沈政安獲留任。何欣純今天發布新聞稿，公布第一波市府小內閣名單，並表示這波人事有3個原則：專業、在地、年輕。名單中多數首長與台中深有淵源，她逐一徵詢、面談每位人選，延攬具中央歷練及地方執政經驗者回台中服務，也留任表現專業的現任首長，用人唯才不分黨派，並大膽啟用"
+          "title": "台積電矽盾外移美國？台灣半導體的考驗，2028才開始",
+          "link": "https://www.gvm.com.tw/article/135368",
+          "published": "2026-12-15T18:25:00",
+          "summary": "編按：台積電赴美擴產，究竟是全球布局，還是台灣矽盾逐步外移的警訊？隨著美國亞利桑那晶圓廠、先進封裝及供應鏈加速成形，2028年後，台灣半導體優勢將面臨哪些挑戰？從美中科技戰到自主AI晶片，解析台灣下一步的產業戰略。台積電在美國時間12月4日的動土典禮，台上星光熠熠。庫克、陳立武、Lisa Su、魏哲家，還有川普，都來了。這些名字，幾乎就是當今全球半導體與科技產業的縮影。只是，少了一個我們過去總以為"
         },
         {
-          "title": "用AI做簡報成趨勢？日本頂尖商業顧問：少了「這關鍵」就無法打動人",
-          "link": "https://www.gvm.com.tw/article/135326",
-          "published": "2026-12-14T11:39:00",
-          "summary": "可以利用AI來準備簡報嗎？在商業領域應用生成式AI（Generative AI）已成趨勢。然而，若使用不當，不僅無法提升技能，產出的內容更會顯得空洞膚淺。應用生成式AI時，最重要的關鍵在於「輸入的品質」。若能具備精準抓出關鍵痛點的能力，輸入的品質就會大幅提升，AI輸出的結果自然也會大不相同。（本文節錄自《17勝1敗！高勝率簡報強化術》一書，作者：新名史典／今周刊出版。）簡報過程中，真正關鍵的是「具"
+          "title": "長輩也能和年輕人一起學？輔大、東吳、長庚科大與南臺這樣做",
+          "link": "https://www.gvm.com.tw/article/135367",
+          "published": "2026-12-15T17:55:00",
+          "summary": "面對超高齡社會，青銀共學成為大學實踐USR、促進世代交流的新途徑。輔大、東吳透過跨域課程與社區服務，結合健康促進、科技應用；南臺科大、長庚科大則以布袋戲、音樂劇等藝術形式，讓青年與長者共同創作。從課堂走入社區，大學不僅培養學生同理心與跨世代溝通力，也為長者拓展社交、持續學習的機會。隨著台灣邁入超高齡社會的人口結構轉變，「青銀共學」已成為大學趨勢，各大學亦同時推動大學社會責任（USR），並藉由青銀共"
         },
         {
-          "title": "美專家：中國人口結構影響作戰意願，若發生台海戰爭恐損失重大",
-          "link": "https://www.gvm.com.tw/article/135325",
-          "published": "2026-12-14T11:12:00",
-          "summary": "美國戰略專家魯瓦克認為，人口結構將影響中國社會承受作戰人命損失的意願；擁有軍事力量不等於已準備好加以運用或者承擔動用軍力可能引發的代價，而台海戰爭若發生，可能讓中方在海上損失慘重。魯瓦克（Edward N Luttwak）指出，一旦年輕作戰人員開始大量犧牲，北京當局在國內恐面臨嚴峻政治後果。衡量一個國家的軍事潛力，不能僅是計算艦艇和飛彈的數量，必須同時評估一旦軍事衝突開始「出人命」，該國民眾會有何"
+          "title": "Google AI Studio 免費用！10大指令新手必學",
+          "link": "https://www.gvm.com.tw/article/135365",
+          "published": "2026-12-15T16:24:00",
+          "summary": "許多上班族使用 GoogleAI只懂問聊天機器人Gemini ，其實此生態還有一個Google AI Studio，不只能用於開發應用程式，也可以用來整理會議紀錄、製作簡報或準備考試等日常用途，而且大部分Gemini模型皆能免費使用。本文介紹10種適合新手入門的Google AI Studio用法與指令。目錄●Google AI Studio 是什麼？怎麼用？●Google AI Studio 用"
         },
         {
-          "title": "從信任到放心，關鍵在信賴！經營企業40年董事長：能讓我放心的主管沒幾個",
-          "link": "https://www.gvm.com.tw/article/135324",
-          "published": "2026-12-14T10:47:00",
-          "summary": "經營企業四十多年，我常聽到企業負責人感嘆：「公司裡值得信任的人很多，能讓我放心的，卻沒有幾個。」我倒想請這些老闆也問問自己：「公司裡有多少主管，敢放心把壞消息告訴我？」這兩個問題，乍聽之下是兩回事，仔細想想，問的都是彼此有多少信賴。信任看人品，信賴看本事我信任一個人，相信他為人正直，公私分明，碰到利益衝突，守得住分寸。至於能不能把一家公司的經營交給他，我還要看他如何用人、如何做決定，尤其在兩難之間"
+          "title": "汪志冰遭約談，檢調搜索辦公室！疑涉詐領助理費案",
+          "link": "https://www.gvm.com.tw/article/135355",
+          "published": "2026-12-15T15:03:00",
+          "summary": "檢調獲報，中國國民黨台北市議員汪志冰涉嫌詐領助理費。士林地檢署今天指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等9名被告及3名證人到案。士檢接獲檢舉，指汪志冰疑涉有詐領助理費情事，承辦檢察官指揮法務部調查局北部地區機動工作站偵辦。檢察官上午指揮北機站搜索汪志冰議員服務處、議會辦公室及住家共10處，並陸續帶回包含汪志冰在內的9名被告及3名證人說明，目前仍在釐清案情當中。本"
         },
         {
-          "title": "梁傑財11歲兒子抵紐約才知父親遇害，追悼會痛哭須人攙扶",
-          "link": "https://www.gvm.com.tw/article/135323",
-          "published": "2026-12-14T10:41:00",
-          "summary": "紐約市民昨天在中國移民廚師梁傑財遭致命攻擊的地鐵站附近舉行燭光集會，要求討回公道。他住在中國的兒子也現身，現場畫面可見這名11歲男孩痛哭到站不住，靠2名親屬攙扶。梁傑財11月25日深夜在紐約布魯克林的漢密爾頓堡公園大道（Fort Hamilton Parkway）地鐵站遭3名青少年暴力攻擊，本月4日傷重不治，隔天紐約華裔僑社發起大遊行，事件震驚全美。香港「英文虎報」（The Standard）報導"
+          "title": "國防部無人機大單近850億！3大標案商機曝光，非紅供應鏈成關鍵",
+          "link": "https://www.gvm.com.tw/article/135361",
+          "published": "2026-12-15T15:01:00",
+          "summary": "無人機業者緊盯國防部三大百億採購大單，包括「沉浸式無人機等5項」案預算逾321.9億元，採購2,299套無人機系統，定明年1月15日開標；海軍「智慧垂直起降型無人機」案，預算逾359.7億元，籌購280架無人機等，18日截止投標；海軍「第二代海搜戰術型無人機監偵系統」案編列約167.9億元、籌購32架無人機等，合計三大案商機高達近850億元。其中光2027年就有逾184億元無人機商機噴出，包括「智"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "AI<b>淨零</b>／大亞：台灣不缺電持續布局綠電儲能市場| 產經 - 中央社",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cna.com.tw/news/afe/202612140273.aspx&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw28hxQWe86R6oOkAMtPBzAk",
-          "published": "2026-12-14T13:49:51+00:00",
-          "summary": "數位轉型已是產業進行式，人工智慧、淨零碳排更是政府與企業面對的兩大挑戰，攸關台灣未來競爭力。中央社第一線採訪團隊，深入報導政府與百工百業如何運用AI&nbsp;..."
+          "title": "巴西總統盧拉：這是首次無視氣候變化的二十國集團峯會，與現實背",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.capitalfutures.com.tw/zh-tw/Financial/BreakingNewsArticle%3FContentId%3DC26121600173&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3NcoIr2hBQS0kW4DIjFucz",
+          "published": "2026-12-15T19:27:34+00:00",
+          "summary": "巴西總統盧拉：這是首次無視氣候變化的二十國集團峯會，與現實背道而馳。 最新市場快訊. 03:24:58. 加拿大央行行長麥克勒姆：&nbsp;..."
         },
         {
-          "title": "穩健推動碳定價政策<b>氣候變遷</b>署獲公務員傑出貢獻獎 - Yahoo新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://tw.news.yahoo.com/%25E7%25A9%25A9%25E5%2581%25A5%25E6%258E%25A8%25E5%258B%2595%25E7%25A2%25B3%25E5%25AE%259A%25E5%2583%25B9%25E6%2594%25BF%25E7%25AD%2596-%25E6%25B0%25A3%25E5%2580%2599%25E8%25AE%258A%25E9%2581%25B7%25E7%25BD%25B2%25E7%258D%25B2%25E5%2585%25AC%25E5%258B%2599%25E5%2593%25A1%25E5%2582%2591%25E5%2587%25BA%25E8%25B2%25A2%25E7%258D%25BB%25E7%258D%258E-131130632.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1Y9HkUEEQTstNcz2rFUrG_",
-          "published": "2026-12-14T13:38:29+00:00",
-          "summary": "七億元碳費順利徵收，也是臺灣邁向淨零轉型的重要里程碑，產業界亦認同及支持「碳排有價」，並納入產業的投資決策，環境部氣候變遷署團隊也因此項重大政策順利&nbsp;..."
+          "title": "北富銀辦永續講座助企業從<b>淨零</b>走向韌性 - 工商時報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctee.com.tw/news/20261216700321-439901&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1XGm2rmaYGtA2954U5Cht6",
+          "published": "2026-12-15T19:10:25+00:00",
+          "summary": "台北富邦銀行15日攜手台灣氣候聯盟舉辦「對齊COP31 從淨零走向韌性－氣候調適驅動企業永續競爭力」講座，聚焦氣候風險管理、企業調適策略及永續金融支持，&nbsp;..."
         },
         {
-          "title": "看懂氫能商業化落地與現地發電新局 - CTIMES",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctimes.com.tw:8443/DispArt/tw/2612142038S3.shtml&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw29lbeVQhWl8pGdkncHtwlg",
-          "published": "2026-12-14T12:45:07+00:00",
-          "summary": "... 高能量密度與長時儲能的載體，與電力系統形成緊密的互補共生。 在全球邁向2050淨零碳排（Net Zero）的賽道上，太陽光電與風力發電已成為能源轉型的核心主力."
+          "title": "海納百川》別讓塑膠王國拖垮<b>淨零</b>（謝英士、鄭佾展） - 中時新聞網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chinatimes.com/opinion/20261215003888-262110&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1XKeOR5rrRToVA09evkO5E",
+          "published": "2026-12-15T17:14:57+00:00",
+          "summary": "這場環保與石化業的角力，實則是《聯合國氣候變化綱要公約》的延伸戰場。隨著氣候公約推動「轉型脫離化石燃料」，傳統油氣巨頭正將過剩產能大規模轉向塑膠&nbsp;..."
         },
         {
-          "title": "民團發表2035能源韌性兵推籲<b>淨零</b>預算提高至GDP 1% - 蕃新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://n.yam.com/Article/20261214841198&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw14dMkcAbMa1vPVijhZudnD",
-          "published": "2026-12-14T12:05:45+00:00",
-          "summary": "報新聞/編輯部台灣氣候行動網絡研究中心（TCAN）與綠色公民行動聯盟（綠盟）12月14日在集思台大會."
+          "title": "【新聞稿】能源轉型就是國家安全！首度公開2035年台灣能源韌性兵推 - 綠色公民行動聯盟",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://gcaa.org.tw/17211/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0oboMpikr2wWxdDW5AHuEU",
+          "published": "2026-12-15T17:11:56+00:00",
+          "summary": "台灣氣候行動網絡林彥廷資深研究員在論壇提出三項重要發現: 第一，再生能源占比攸關天然氣能撐多久。 相同天然氣存量下，淨零情境可維持的時間為現行政府&nbsp;..."
         },
         {
-          "title": "民團發表2035能源韌性兵推籲<b>淨零</b>預算提高至GDP 1% | 報新聞Mega News",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/618628/%25E6%25B0%2591%25E5%259C%2598%25E7%2599%25BC%25E8%25A1%25A82035%25E8%2583%25BD%25E6%25BA%2590%25E9%259F%258C%25E6%2580%25A7%25E5%2585%25B5%25E6%258E%25A8%25E3%2580%2580%25E7%25B1%25B2%25E6%25B7%25A8%25E9%259B%25B6%25E9%25A0%2590%25E7%25AE%2597%25E6%258F%2590%25E9%25AB%2598%25E8%2587%25B3gdp-1/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1FkZlk3-cuSbN8ArcEAwI_",
-          "published": "2026-12-14T12:02:39+00:00",
-          "summary": "台灣氣候行動網絡研究中心（TCAN）與綠色公民行動聯盟（綠盟）12月14日在集思台大會議中心舉辦「能源自主，就是國防：台灣能源韌性論壇」，發表《能源轉型&nbsp;..."
+          "title": "AI<b>淨零</b>／經部：持續增氣減煤兼顧穩定供電與減污 - 中央社",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cna.com.tw/news/afe/202612150329.aspx&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1EonGL162QyUTzb8tnsvlM",
+          "published": "2026-12-15T16:55:02+00:00",
+          "summary": "環團與研究機構發布報告指稱，台灣新增1座燃氣電廠，機組運轉30年，空污預估將造成680人過早死亡、新台幣1200億元的經濟成本。經濟部表示，穩定供電是維持&nbsp;..."
         },
         {
-          "title": "從土方運輸就開始減碳！高雄亞灣智慧公宅預計2027完工揭開<b>淨零</b>建築新戰局 - 好房網News",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.housefun.com.tw/news/article/158654492089.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2kWCjBtNbcYegqhQZyQQwB",
-          "published": "2026-12-14T11:43:50+00:00",
-          "summary": "高雄亞洲新灣區除了產業與商業開發，也透過公共住宅建設導入淨零規劃，將減碳要求從都市計畫延伸至建築興建及後續使用。高雄市都發局表示，亞灣智慧公宅在&nbsp;..."
+          "title": "日常化學防護怎麼做？12 月21 日塑化劑講座開放報名！ - 活動資訊｜環境部新聞專區",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://enews.moenv.gov.tw/moenv-news/zh-tw/Level/36%3Fqs%3D%25E6%2597%25A5%25E5%25B8%25B8%25E5%258C%2596%25E5%25AD%25B8%25E9%2598%25B2%25E8%25AD%25B7%25E6%2580%258E%25E9%25BA%25BC%25E5%2581%259A%25EF%25BC%259F12%25E6%259C%258821%25E6%2597%25A5%25E5%25A1%2591%25E5%258C%2596%25E5%258A%2591%25E8%25AC%259B%25E5%25BA%25A7%25E9%2596%258B%25E6%2594%25BE%25E5%25A0%25B1%25E5%2590%258D%25EF%25BC%2581&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2bagSVMkPIbTlVHUp2Kx7S",
+          "published": "2026-12-15T15:56:29+00:00",
+          "summary": "淨零綠生活, 綠生活轉型, 綠色旅遊, 綠色飲食, 綠色辦公, 淨零排放, 綠色消費, 環保集點, 環境檢測及研究, 氣候變遷研究, 環保集點, 環境治理研究, 環境監測及&nbsp;..."
         }
       ]
     }
