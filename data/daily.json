@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T12:05:40.862064+00:00",
-    "date": "2026-12-16",
+    "generated_at": "2026-12-17T06:53:46.359279+00:00",
+    "date": "2026-12-17",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,40 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "讓 AI 成為高效協作團隊一份子，Atlassian 拆解企業 AI 規模化三大決策關鍵",
-          "link": "https://techorange.com/2026/12/16/atlassian-ai-teamwork-graph/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-16T10:25:08+00:00",
-          "summary": "麥肯錫（McKinsey）2026 年 AI 現況調查顯示，八成受訪者認為 AI 提升了個人生產力，但僅 37% 表示 AI 對企業整體獲利（EBIT）有正面貢獻。全球企業軟體公司 Atlassian 在《State of Teams 2026》調查中也指出，僅 6% 的高階主管看見全組織層級的 AI 投資報酬率；同時有 87% 的知識工作者表示因忙於執行工作而缺乏時間進行團隊協調。當員工各自使用"
+          "title": "Google 推資安 AI 模型 Titanium 尋找和修補漏洞，只開放關鍵基礎設施、資安廠商等審核對象",
+          "link": "https://techorange.com/2026/12/17/google-gemini-titanium-cyber-model-fairwind-beacon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-17T04:36:02+00:00",
+          "summary": "Google DeepMind 在 12/17 發布資安專用模型 Gemini Titanium，Google 稱它是具備頂尖資安防禦表現的前沿資安模型，並以研究人員試用、自家 Chrome 測試與多項基準測試的成績佐證，這些成績都由 Google 自行公布。不過，Titanium 目前只透過新設的 Fairwind Beacon 層級，提供給通過核准的合作夥伴，一般使用者無法直接取用。 不只 G"
         },
         {
-          "title": "NVIDIA 首款決策模型 Nemotron 3.5 Decision 登場：快速、精準雙模式，AI 代理小型判斷更省",
-          "link": "https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-16T08:58:24+00:00",
-          "summary": "NVIDIA 於美國時間 12 月 15 日宣布推出旗下首款「決策模型」（Decision Model）Nemotron 3.5 Decision。這款以 Mistral 為基礎的開放模型參數規模約 85 億（8.5 B），不生成任何文字，而是針對開發者給定的選項直接輸出機率，讓 AI 代理在執行路由、資安檢查與工具呼叫等大量例行判斷時，能兼顧高效率與準確度。 根據 NVIDIA 官方技術部落格發"
+          "title": "AI 看見了你的品牌，為何訂單沒跟著來？CYBERBIZ 技術長拆解品牌 2027 下一步",
+          "link": "https://techorange.com/2026/12/17/ai-traffic-order-cyberbiz/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-17T03:02:42+00:00",
+          "summary": "文／CYBERBIZ 技術長 李健華 品牌成功「被 AI 看見」這件事，2026 年算是交卷了。 這一年，品牌致力於將商品資料結構化、內容改寫成 AI 讀得懂的格式、認真經營 AEO，把「在 AI 的回答裡出現」當成新的 SEO 在追。成果確實反映在數據上：Adobe Analytics 在今年 9 月發布的假期購物季預測中指出，AI 導流到美國零售網站的流量，去年購物季成長了 693%，今年購物"
         },
         {
-          "title": "芬蘭總統在 G20 示警半年內恐有 AI 災難，稱失控 AI 代理「一定」牽涉其中",
-          "link": "https://techorange.com/2026/12/16/g20-stubb-ai-catastrophe-warning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-16T07:31:33+00:00",
-          "summary": "美國時間 12/14，G20 領袖峰會在美國總統川普位於邁阿密地區的高爾夫球場開幕。根據芬蘭公共廣播《Yle》報導，芬蘭總統史塔布（Alexander Stubb）應川普邀請出席並發言，是在任芬蘭總統第二次參加 G20 峰會。他在首場會議上對各國領袖表示：「我預測未來 6 個月內，我們會遇上某種形式的 AI 災難。」並點名失控的 AI 代理（AI agents）與不受控的前沿模型（frontier"
+          "title": "【讓資深員工的經驗傳下去】AI 代理整理工廠換線與檢驗經驗，經人員確認後轉成作業指引",
+          "link": "https://techorange.com/2026/12/17/ai-agents-and-human-expertise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-17T02:05:19+00:00",
+          "summary": "在製造業現場，許多作業仰賴資深員工累積的經驗，例如當設備換線時，哪些細節需要特別留意？檢查結果出現差異，在哪些情況下需要再追查？這些問題，資深員工往往能憑經驗判斷，卻未必已經完整記錄在作業手冊中。 當知識留在少數人的腦海中，新人訓練與生產線的優化也容易太過仰賴他們；現在 AI 代理提供了一種做法協助整理現場知識，再由專業人員確認，逐步轉成其他員工能學習、使用的作業程序。 製造業職缺看重 AI 技能"
         },
         {
-          "title": "資安大廠也遭 NemesIIS 入侵：趨勢科技修補時發現合作夥伴入口網站帳密外洩",
-          "link": "https://techorange.com/2026/12/16/trend-micro-nemesiis-partner-portal-breach/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-16T04:22:50+00:00",
-          "summary": "資安大廠趨勢科技 12/15 在日本官網發布公告，證實旗下一台 Microsoft IIS 網頁伺服器遭重大漏洞 NemesIIS 攻擊，合作夥伴入口網站使用者的帳號、密碼等資料外洩。趨勢科技表示，漏洞公開後，公司已在集團內找出超過 5 萬項可能受影響的資產並立即採取防護，出事的伺服器則是在修補過程中才發現遭入侵。 趨勢科技的遭遇並非個案。微軟在美國時間 12/8 修補 NemesIIS 至今約一"
+          "title": "「每個 AI Agent 就是一個員工。」Atlassian 攜手國泰人壽、華邦電子、趨勢科技解析企業 AI 轉型實戰",
+          "link": "https://techorange.com/2026/12/17/atlassian-cathaylife-winbond-trendmicro-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-17T02:00:00+00:00",
+          "summary": "AI 參與日常營運後，企業面臨的挑戰不再是工具好不好用，而是組織文化、治理機制是否同步就緒。全球企業軟體公司 Atlassian 日前舉辦「企業 AI 高效團隊協作論壇」，專題座談「跨產業 AI 轉型實戰──當 AI 走進核心流程，團隊協作與治理如何同步升級」由 Atlassian 大中華區客戶總監 Thomas Chan 主持，邀請國泰人壽數據暨人工智慧發展部首席數據分析師黃喬敬博士、華邦電子企"
         },
         {
-          "title": "Anthropic 如何管理 4.3 萬個 AI 代理？能將數年工程縮至 5 個月，也有團隊單日請求核准逾 6 萬次",
-          "link": "https://techorange.com/2026/12/16/anthropic-report-agent-open-tasks-rise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-16T04:06:42+00:00",
-          "summary": "當許多企業還在探索如何用 AI 輔助日常文書時，Claude 開發商 Anthropic 內部的運作模式已經大幅轉變。根據 Anthropic 旗下研究團隊 The Anthropic Institute 於 2026 年 12 月 15 日發布的報告《Evidence from scaling agents at Anthropic》，截至 10 月，該公司最常用的內部代理平台上，任一時刻同時運"
+          "title": "Anthropic、OpenAI、Meta 首度聯手揭露俄軍招募騙局：AI 聊天機器人、間諜 App 誘騙外籍求職者上戰場前線",
+          "link": "https://techorange.com/2026/12/17/russia-ai-war-recruitment-anthropic-openai-meta/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-17T00:10:00+00:00",
+          "summary": "Anthropic、OpenAI 和 Meta 在美國時間 12/15 共同揭露一起橫跨三家公司平台的騙局。Anthropic 與 OpenAI 將這起行動歸因於登記在莫斯科的軟體公司 Skala Technologies，指其以司機、水電工等「非戰鬥職」高薪職缺為餌，鎖定低收入國家經濟弱勢的求職者，實則打算把人送上烏克蘭前線。《紐約時報》指出，這是第一起由多家 AI 企業協調，針對橫跨各平台惡意"
         },
         {
-          "title": "AMD CEO Lisa Su、Micron CEO Sanjay 與耐能智慧 CEO 同登 NYSE Wired 專訪",
-          "link": "https://techorange.com/2026/12/16/amd-micron-kneron-ceos-wired-interview/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-16T02:53:29+00:00",
-          "summary": "全球人工智慧產業正迎來新一輪技術典範轉移。從大型 AI 資料中心、先進記憶體，到邊緣運算與 Physical AI，AI 的發展正從雲端集中式運算，逐步延伸至真實世界的各種應用場景。 今年 NYSE Wired 專訪邀請三位來自全球半導體與 AI 產業的重要企業領袖，包括 AMD 董事長暨執行長 Lisa Su（蘇姿豐）、Micron Technology 董事長暨執行長 Sanjay Mehro"
+          "title": "迪士尼與 AWS 打造「實體 AI」角色！AI 不生成對白、只挑預錄台詞進行對話，目標認出回訪遊客",
+          "link": "https://techorange.com/2026/12/17/disney-ai-droid-uses-prerecorded-lines/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-17T00:00:00+00:00",
+          "summary": "走進主題樂園，卡通角色向你揮手、陪你合照已是基本款；但如果下一秒，它不僅記得你上次來過，看見你別著生日徽章就知道今天是你生日，甚至順便開你幾個無傷大雅的小玩笑呢？ 根據《Fortune》報導，迪士尼承諾在未來十年投入約 600 億美元，擴建旗下樂園、郵輪與度假村；華特迪士尼幻想工程（Walt Disney Imagineering）研發資深副總裁 Kyle Laughlin 也向《Forbes》表"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "Meta Muse​能讀信、代訂位，但使用前必做4大安全設定",
-          "link": "https://www.gvm.com.tw/article/135378",
-          "published": "2026-12-16T12:44:00",
-          "summary": "Meta的個人AI代理Muse上週在台灣上線，能幫忙查機票、整理信箱，也能代為寄信、發文和購物。上線後有台灣網友反映社群帳號被盜用，海外用戶先前也傳出一些疑似與Muse有關的災情。把事情交給Muse之前，該怎麼確認它能使用哪些個人資料？本文提供4點Muse安全設定指南。目錄●Muse 是什麼？目前傳出哪些資安疑慮？●Muse 在哪裡工作？Meta 怎麼取得權限、使用個人資料？●Muse 怎麼用比較"
+          "title": "中信金310億併安泰銀！分行躍居全台第二、資產逾8兆",
+          "link": "https://www.gvm.com.tw/article/135404",
+          "published": "2026-12-16T22:38:00",
+          "summary": "金融界再爆震撼彈！中信金控今（16）日晚間召開臨時董事會，決議斥資310億元，以全現金取得安泰銀行100％股權，整體交易股價淨值比（P／B）約0.86倍。合併後，中信銀的全國分行據點將由160家增至210家，可望從全台第八躍升第二，成為分行家數最多的民營銀行。中信金控（2891）16日召開臨時董事會，決議斥資310億元，以全現金方式取得安泰銀行（2849）100％股權，整體交易股價淨值比（P／B）"
         },
         {
-          "title": "台股重挫千點後翻紅！輝達吐光黃仁勳回任漲幅，全球股災煞不住？",
-          "link": "https://www.gvm.com.tw/article/135376",
-          "published": "2026-12-16T12:06:00",
-          "summary": "台股今（16）日開盤一度重挫1255點，盤中下探至34847.88點、失守3萬5000點大關，也跌破11月股災低點；但在早上11點左右翻紅，中午前漲逾600點！權值股方面，台積電一度失守2000元大關，引發投資人心慌。而此波全球股災的主角之一「輝達」（NVIDIA），其股價已吐光執行長黃仁勳回任之後的漲幅，究竟全球股災何時止血？台股16日盤中再次重挫千點，雖然跌深後拉回，但目前的市場氣氛充滿許多不"
+          "title": "梁傑財案少年犯掀司法爭議！是否比照成人重判？5國制度大不同",
+          "link": "https://www.gvm.com.tw/article/135401",
+          "published": "2026-12-16T18:37:00",
+          "summary": "梁傑財遇襲案，讓少年重大犯罪的刑責問題再受關注。面對青少年犯下重罪，澳洲、加拿大、日本、英國、德國採取不同的司法制度，從成人刑罰、移送審判，到強調教育與重新融入社會，各有考量。當社會要求嚴懲，司法如何兼顧被害者權益、公共安全與少年未來？美國紐約華裔廚師梁傑財遭三名青少年毆打致死，引發社會對少年暴力犯罪的關注。美國總統川普（Donald Trump）隨後簽署行政命令，推動各州將涉及重大暴力犯罪的未成"
         },
         {
-          "title": "G20邁阿密峰會成果如何？川習會難解AI治理分歧、川普不顧歐洲抨擊挺普丁",
-          "link": "https://www.gvm.com.tw/article/135374",
-          "published": "2026-12-16T11:52:00",
-          "summary": "G20邁阿密峰會15日落幕，美中未能化解貿易與AI競爭，歐洲領袖當面批評普丁，川普則持續為其辯護。美國主導通過《多拉宣言》，巴西拒絕背書，突顯各國在能源轉型、貿易規則與全球治理上的分歧。G20峰會15日在美國佛羅里達州邁阿密川普國家多拉高爾夫度假村（Trump National Doral Miami）落幕。這場峰會不僅是美國總統川普（Donald Trump）與中國國家主席習近平2026年最後一"
+          "title": "涉詐領助理費1100萬元！國民黨台北市議員汪志冰羈押禁見",
+          "link": "https://www.gvm.com.tw/article/135355",
+          "published": "2026-12-16T18:28:00",
+          "summary": "國民黨籍台北市議員汪志冰被控自98年至115年間，詐領助理費約1100萬元，涉犯貪污等罪。士林地檢署昨天搜索、約談汪志冰等人到案，今天聲押禁見。士林地方法院下午裁定羈押禁見。由於台北市議員宣誓就職典禮將於25日舉辦，汪志冰遭羈押恐無法出席。台北市議會表示，依「宣誓條例」第3條，若因故未於規定日期宣誓就職，將另定日期宣誓。士檢獲報，汪志冰自民國98年至115年間，申報的公費助理聘用資料疑與實際情形不"
         },
         {
-          "title": "2026雙城論壇找陶晶瑩主持巧思、上海台辦首缺席原因？本屆重點一次看",
-          "link": "https://www.gvm.com.tw/article/135373",
-          "published": "2026-12-16T11:13:00",
-          "summary": "2026年12月15日至16日，第17屆台北上海城市論壇（雙城論壇）在台北登場。這場邁入第17年的城市交流平台，今年破例邀請藝人陶晶瑩主持主論壇，卻也創下首度無上海市台辦正副主任獲准入境的紀錄，引發各界爭論。北市府為何改找藝人掌主持棒？新簽的時尚與交通2項MOU談了什麼？對照《遠見雜誌》近年持續追蹤的歷屆雙城論壇里程碑，本屆互動出現哪些轉折？以下一次整理。目錄●2026雙城論壇為何找陶晶瑩主持？1"
+          "title": "交換禮物怎麼挑？盤點2026聖誕禮物話題王，Threads注音解謎玩法爆紅",
+          "link": "https://www.gvm.com.tw/article/135400",
+          "published": "2026-12-16T18:22:00",
+          "summary": "2026年聖誕節進入倒數，社群平台Threads再度掀起交換禮物熱潮！除了考驗腦洞的「注音提示」解謎玩法，今年脆友們更挖掘出多款「合法但有病」的奇葩好禮，笑料百出。本文一次盤點今年最夯的聖誕交換清單，今年的禮物你準備好了嗎？【目錄】 • Threads最夯交換禮物玩法！注音提示掀集體解謎潮• 「合法但有病」的交換禮物奇葩與地獄榜• 最抗通膨黑馬！交換禮物送「黃金」，不到千元就能入手• 拒絕踩雷！實"
         },
         {
-          "title": "台積電拍板226億美元德州建2奈米廠！經濟部長：最先進製程一定留台灣",
-          "link": "https://www.gvm.com.tw/article/135371",
-          "published": "2026-12-16T10:24:00",
-          "summary": "晶圓代工廠台積電赴美國德州投資建廠一案拍板定案，預計投資226億美元，建置2奈米廠。台積電董事長暨總裁魏哲家表示，這一里程碑展現客戶對台積電產品的信任以及市場對先進晶片的巨大需求。彭博（Bloomberg News）報導，美國德州州長艾波特（Greg Abbott）透過聲明表示，台積電已選定布拉左斯郡（Brazos County）作為新半導體製造園區的設址地點。投資金額達226億美元（約新台幣74"
+          "title": "為何投資AI新創？從機器人到數學學習App，打造更好的生活",
+          "link": "https://www.gvm.com.tw/article/135399",
+          "published": "2026-12-16T18:20:00",
+          "summary": "編按：AI浪潮席捲全球，創業者不斷提出新應用，投資人如何判斷哪些值得投入？早期投資不只是評估市場與獲利，更要看見產品背後的願景。從能適應不同環境的機器人，到幫助孩子學數學的App，真正有價值的創新，往往來自生活中尚未被解決的難題。前陣子在新加坡，一位外媒記者問我接下來看好哪些機會。我們從國防科技，一路聊到這幾年最熱門的AI創業趨勢。我跟他說，聽不同領域的創業者，談起自己想用AI解決的問題時，我常常"
         },
         {
-          "title": "紐時：黃仁勳認與更多外籍人士有婚外情，包括一名台灣女性",
-          "link": "https://www.gvm.com.tw/article/135370",
-          "published": "2026-12-16T10:04:00",
-          "summary": "「紐約時報」（The New York Times）今天引述知悉證詞內容的人士報導，輝達（Nvidia）執行長黃仁勳上週在國會一場閉門聽證會中承認，曾與比先前揭露更多的外籍人士發生性關係，其中包括至少一名在台灣的女性。國會議員目前正檢視黃仁勳在眾議院情報委員會機密會議上的證詞，並進一步追問，他的行為是否可能使他遭到勒索，或更容易受到外國情報機構操控。黃仁勳本月在參議院銀行委員會公開作證時，承認曾與"
+          "title": "不想無意間變「有毒父母」？請對孩子說這7句話",
+          "link": "https://www.gvm.com.tw/article/135398",
+          "published": "2026-12-16T18:01:00",
+          "summary": "Threads上近期有人討論「有毒家庭」該如何定義？我想說爸媽如何教養小孩，恐怕就決定了一個家庭是否「有毒」吧。最近聽到一位業務主管朋友，描述自己的童年傷痛，如何讓她長大連戀愛都很難談得順利，讓我很傷感。許多人也不是故意要當「有毒父母」，但一定要小心跟孩子溝通的關鍵。有七句話你聽了一定會覺得受用。前陣子社群平台Threads上有一則貼文引發了極大的共鳴，內容探討的是「有毒父母」的特徵。大體上，這類"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "川普主場G20峰會落幕！閉幕宣言對俄烏戰爭、<b>氣候變遷</b>隻字未提「讓G20再次偉大」寫進國際 ...",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fountmedia.io/article/455036&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0bVYtd5luosqsEfabOuPvE",
-          "published": "2026-12-16T10:52:45+00:00",
-          "summary": "俄羅斯入侵烏克蘭即將屆滿五年，全球極端氣候災害接連發生，然而，全球主要經濟體領袖齊聚美國佛羅里達州邁阿密，歷經兩天會議後共同發表的G20峰會宣言，&nbsp;..."
+          "title": "特朗普AI用语写进G20宣言，气候与俄乌战争首度缺席 - 新浪",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://k.sina.com.cn/article_7295511708_1b2d8ac9c04001e7ah.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3U1BHofxf1lQ_Ma1CApXj2",
+          "published": "2026-12-17T02:05:45+00:00",
+          "summary": "美國主辦的2026年G20峰會結束後發表《杜蘭宣言》（Doral Declaration），內容以經濟增長、能源安全及科技創新為重點，但沒有提及氣候變化，也沒有直接提及俄烏&nbsp;..."
         },
         {
-          "title": "中國<b>碳中和</b>(01372)終止一份集資2.1億元配售協議 - etnet 經濟通",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.etnet.com.hk/www/tc/news/categorized_news_detail.php%3Fpage%3D1%26category%3Dproperty%26newsid%3D20261216563&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3WreUZt-GodvwOdqFW5NeC",
-          "published": "2026-12-16T10:12:08+00:00",
-          "summary": "中國碳中和(01372)公布，訂約雙方已協定終止日期為今年11月25日訂立的認購協議，由於認購人未能滿足配售規定要求條件，自終止協議日期，即今日(16日)起生效&nbsp;..."
+          "title": "碳費49.7億進溫管基金林月琴要求先訂分配原則 - 報新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/623376/%25E7%25A2%25B3%25E8%25B2%25BB49-7%25E5%2584%2584%25E9%2580%25B2%25E6%25BA%25AB%25E7%25AE%25A1%25E5%259F%25BA%25E9%2587%2591%25E3%2580%2580%25E6%259E%2597%25E6%259C%2588%25E7%2590%25B4%25E8%25A6%2581%25E6%25B1%2582%25E5%2585%2588%25E8%25A8%2582%25E5%2588%2586%25E9%2585%258D%25E5%258E%259F%25E5%2589%2587/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3BiynGPbG_MCMxgayObhRb",
+          "published": "2026-12-16T23:44:38+00:00",
+          "summary": "立法院社福衛環委員會12月16日審查環境部基金預算，民進黨立委林月琴說碳費49.7億元已進溫管基金，環境部沒有訂出分配原則與比例。氣候變遷署長蔡玲儀說會把&nbsp;..."
         },
         {
-          "title": "巴西拒簽G20宣言中國反而簽了",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.shotnews.tw/news/b8463c2a31924&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2pfdfOOVNFGo3tQ73lYki6",
-          "published": "2026-12-16T09:49:57+00:00",
-          "summary": "巴西與中國曾聯手反對美方貿易條文，宣言未提氣候變遷。"
+          "title": "公投不是空白授權    撤除非核家園，行政院仍須交代理由 - 鏡週刊",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mirrormedia.mg/external/dailycolumn_103649&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0v6PvFKW6G_l0JAq0COm9i",
+          "published": "2026-12-16T22:51:20+00:00",
+          "summary": "行政院隨即於12月10日通過《環境基本法》第23條及《氣候變遷因應法》第2、5、8條修正草案，擬以溫室氣體淨零排放取代原有非核家園政策文字，並將核安、核廢&nbsp;..."
         },
         {
-          "title": "#廣告【<b>淨零</b>轉型，高雄與時代同行】 - YouTube",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DDTJaDji_yjU&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw27-HNaZutNYEHls__OniwQ",
-          "published": "2026-12-16T09:40:38+00:00",
-          "summary": "面對國際減碳浪潮，高雄做為工業重鎮，始終將2050淨零視為最重要的任務，六年來，高雄從自治條例、碳權交易所、淨零學院，一步步布局，完善轉型所需要的工具&nbsp;..."
+          "title": "公投不是空白授權    撤除非核家園，行政院仍須交代理由 - 鏡報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mirrordaily.news/story/103649&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1rOTJV5xEPssLh4ZrihNRp",
+          "published": "2026-12-16T22:34:49+00:00",
+          "summary": "更值得注意的是，修法還涉及《氣候變遷因應法》第5條，將再生能源中長期目標改為中長期計畫，並以淨零排放取代非核家園願景；第2條及第8條則配合行政院組織改造&nbsp;..."
         },
         {
-          "title": "G20通過「多拉爾宣言」 俄烏戰爭、<b>氣候變遷</b>全未提！川普主導政策轉向成焦點 - Newtalk新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://newtalk.tw/news/view/2026-12-16/1077334&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3pxePWQMj4TPDsBq3nCENE",
-          "published": "2026-12-16T08:53:58+00:00",
-          "summary": "美國總統川普（Donald Trump）主辦的2026 年二十國集團（G20）峰會於12 月14 日至15 日在美國佛羅里達州邁阿密舉行，會後白宮正式公布《多拉爾宣言》（Doral&nbsp;..."
+          "title": "【謎思放大鏡】《Our Pacific》太平洋島國在COP31 氣候大會上的訴求未獲重視 - Facebook",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/SBSCantonese/videos/%25E8%25AC%258E%25E6%2580%259D%25E6%2594%25BE%25E5%25A4%25A7%25E9%258F%25A1our-pacific%25E5%25A4%25AA%25E5%25B9%25B3%25E6%25B4%258B%25E5%25B3%25B6%25E5%259C%258B%25E5%259C%25A8-cop31-%25E6%25B0%25A3%25E5%2580%2599%25E5%25A4%25A7%25E6%259C%2583%25E4%25B8%258A%25E7%259A%2584%25E8%25A8%25B4%25E6%25B1%2582%25E6%259C%25AA%25E7%258D%25B2%25E9%2587%258D%25E8%25A6%2596%25E4%25BD%2586%25E4%25BB%2596%25E5%2580%2591%25E8%25AA%2593%25E8%25A8%2580%25E7%25B9%25BC%25E7%25BA%258C%25E7%2588%25AD%25E5%258F%2596%25E6%259B%25B4%25E5%25BC%25B7%25E8%2580%258C%25E6%259C%2589%25E5%258A%259B%25E7%259A%2584%25E6%25B0%25A3%25E5%2580%2599%25E8%25A1%258C%25E5%258B%2595sbsexamines-sbscanto/30703234482598514/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw280XVQ_zbJwyWkwmNVf-iq",
+          "published": "2026-12-16T22:30:40+00:00",
+          "summary": "... climate change. 02:26. From wild storms to rising seas, the Pacific is on the frontline ... Sep 6, 2026 · 28K views. Pacific priorities at the&nbsp;..."
         },
         {
-          "title": "Yangguofu Group Receives CDP A- Score for <b>Climate Change</b> | Macau Business",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://macaubusiness.com/yangguofu-group-receives-cdp-a-score-for-climate-change/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw34RKkCCToFCyVqYhDkUzGl",
-          "published": "2026-12-16T08:50:55+00:00",
-          "summary": "By PR Newswire. ​. SHANGHAI, Dec. 16, 2026 /PRNewswire/ — Yangguofu Group has earned an A- Leadership score for climate change in its first CDP&nbsp;..."
+          "title": "美促成多羅宣言AI監管仍陷分歧- 國際 - 自由時報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ltn.com.tw/news/world/paper/1782598&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3bfMxuhDhuHCbNGkIT3ZXz",
+          "published": "2026-12-16T21:39:44+00:00",
+          "summary": "白宮指出，幾乎所有G20成員國及十七個受邀國都支持多羅宣言，揚棄「極端氣候議程與反成長主張」，全力聚焦就業、能源、貿易與創新；這是G20史上首次在宣言中完全&nbsp;..."
         }
       ]
     }
