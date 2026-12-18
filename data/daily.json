@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T06:53:46.359279+00:00",
-    "date": "2026-12-17",
+    "generated_at": "2026-12-18T06:16:30.999334+00:00",
+    "date": "2026-12-18",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,40 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "Google 推資安 AI 模型 Titanium 尋找和修補漏洞，只開放關鍵基礎設施、資安廠商等審核對象",
-          "link": "https://techorange.com/2026/12/17/google-gemini-titanium-cyber-model-fairwind-beacon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-17T04:36:02+00:00",
-          "summary": "Google DeepMind 在 12/17 發布資安專用模型 Gemini Titanium，Google 稱它是具備頂尖資安防禦表現的前沿資安模型，並以研究人員試用、自家 Chrome 測試與多項基準測試的成績佐證，這些成績都由 Google 自行公布。不過，Titanium 目前只透過新設的 Fairwind Beacon 層級，提供給通過核准的合作夥伴，一般使用者無法直接取用。 不只 G"
+          "title": "Mistral 5 拿下中國以外開放權重最高分，小模型 Nano 可在單張 GPU 運行、資安可自管",
+          "link": "https://techorange.com/2026/12/18/mistral-5-nano-flash-open-weight-china/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T04:46:12+00:00",
+          "summary": "法國 AI 新創 Mistral AI 在 12/17 發布 Mistral 5 系列預覽版，包含 Nano 與 Flash 兩款開放權重（open-weight）模型，也就是可以下載權重、自行部署與調整的模型，由 Mistral 與 NVIDIA 共同預訓練。在第三方評測機構 Artificial Analysis 的綜合智慧指數中，Flash 拿下 40 分，是中國以外開發的開放權重模型最高分"
         },
         {
-          "title": "AI 看見了你的品牌，為何訂單沒跟著來？CYBERBIZ 技術長拆解品牌 2027 下一步",
-          "link": "https://techorange.com/2026/12/17/ai-traffic-order-cyberbiz/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-17T03:02:42+00:00",
-          "summary": "文／CYBERBIZ 技術長 李健華 品牌成功「被 AI 看見」這件事，2026 年算是交卷了。 這一年，品牌致力於將商品資料結構化、內容改寫成 AI 讀得懂的格式、認真經營 AEO，把「在 AI 的回答裡出現」當成新的 SEO 在追。成果確實反映在數據上：Adobe Analytics 在今年 9 月發布的假期購物季預測中指出，AI 導流到美國零售網站的流量，去年購物季成長了 693%，今年購物"
+          "title": "Anthropic 推「Claude Conjectures」：公開數百個 AI 生物學猜想，啟動最高 1 億美元補助實驗室驗證！",
+          "link": "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T04:16:34+00:00",
+          "summary": "人工智慧公司 Anthropic 於 2026 年 12 月 17 日宣布推出開放目錄「Claude Conjectures」，公開數百項由旗下 AI 模型找出的候選生物學發現，並啟動最高 1 億美元的研究補助計畫，邀請科學家進行實驗驗證。 過去兩個月，Anthropic 的分子生物學團隊與多組 AI 代理（Claude agents）合作，在公開的基因體與蛋白質結構資料中進行分析，總計產出數萬個"
         },
         {
-          "title": "【讓資深員工的經驗傳下去】AI 代理整理工廠換線與檢驗經驗，經人員確認後轉成作業指引",
-          "link": "https://techorange.com/2026/12/17/ai-agents-and-human-expertise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-17T02:05:19+00:00",
-          "summary": "在製造業現場，許多作業仰賴資深員工累積的經驗，例如當設備換線時，哪些細節需要特別留意？檢查結果出現差異，在哪些情況下需要再追查？這些問題，資深員工往往能憑經驗判斷，卻未必已經完整記錄在作業手冊中。 當知識留在少數人的腦海中，新人訓練與生產線的優化也容易太過仰賴他們；現在 AI 代理提供了一種做法協助整理現場知識，再由專業人員確認，逐步轉成其他員工能學習、使用的作業程序。 製造業職缺看重 AI 技能"
+          "title": "商品究竟該打幾折？從 Gap 到美妝品牌，用 AI 評估降價的必要性",
+          "link": "https://techorange.com/2026/12/18/ai-pricing-tools/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T02:58:41+00:00",
+          "summary": "面對通膨與關稅帶來的成本壓力，零售品牌正積極運用 AI 優化定價策略，希望在維持商品銷售的同時，減少促銷折扣對利潤的侵蝕。過去，零售商往往因庫存去化壓力或競爭對手降價而加大促銷力道，但隨著 AI 定價工具日益成熟，品牌開始依據商品需求與庫存狀況，用 AI 協助評估折扣幅度。 AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優"
         },
         {
-          "title": "「每個 AI Agent 就是一個員工。」Atlassian 攜手國泰人壽、華邦電子、趨勢科技解析企業 AI 轉型實戰",
-          "link": "https://techorange.com/2026/12/17/atlassian-cathaylife-winbond-trendmicro-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-17T02:00:00+00:00",
-          "summary": "AI 參與日常營運後，企業面臨的挑戰不再是工具好不好用，而是組織文化、治理機制是否同步就緒。全球企業軟體公司 Atlassian 日前舉辦「企業 AI 高效團隊協作論壇」，專題座談「跨產業 AI 轉型實戰──當 AI 走進核心流程，團隊協作與治理如何同步升級」由 Atlassian 大中華區客戶總監 Thomas Chan 主持，邀請國泰人壽數據暨人工智慧發展部首席數據分析師黃喬敬博士、華邦電子企"
+          "title": "Robinhood Chain 迷因幣熱潮退燒，熱門平台 Pons 豁免機制遭指控被用來套現",
+          "link": "https://techorange.com/2026/12/18/robinhood-chain-pons-rug-pulls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T02:13:05+00:00",
+          "summary": "區塊鏈分析師指控，有心份子利用 Pons 協議與 Robinhood Chain 上的加密貨幣發行活動，從一般買家手中騙取超過數百萬美元。"
         },
         {
-          "title": "Anthropic、OpenAI、Meta 首度聯手揭露俄軍招募騙局：AI 聊天機器人、間諜 App 誘騙外籍求職者上戰場前線",
-          "link": "https://techorange.com/2026/12/17/russia-ai-war-recruitment-anthropic-openai-meta/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-17T00:10:00+00:00",
-          "summary": "Anthropic、OpenAI 和 Meta 在美國時間 12/15 共同揭露一起橫跨三家公司平台的騙局。Anthropic 與 OpenAI 將這起行動歸因於登記在莫斯科的軟體公司 Skala Technologies，指其以司機、水電工等「非戰鬥職」高薪職缺為餌，鎖定低收入國家經濟弱勢的求職者，實則打算把人送上烏克蘭前線。《紐約時報》指出，這是第一起由多家 AI 企業協調，針對橫跨各平台惡意"
+          "title": "Google 付 10 億美元和解兒少隱私案，FTC 點名 Gemini 預設開啟、搜尋 AI 關不掉",
+          "link": "https://techorange.com/2026/12/18/google-ftc-1-billion-coppa-gemini-default-on/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T00:10:00+00:00",
+          "summary": "美國聯邦貿易委員會（FTC）於美國時間 12/16 宣布，Google 同意支付 10 億美元，和解兒少隱私指控。FTC 稱，這是違反《兒童線上隱私保護法》（COPPA）規則案件有史以來最高的金額；據《Reuters》報導，先前紀錄是 TikTok 今年 8 月與美國司法部達成的 4 億美元和解。FTC 指控 Google 沒有充分告知家長與學校、也未取得同意，就替 13 歲以下兒童預設開啟 Ge"
         },
         {
-          "title": "迪士尼與 AWS 打造「實體 AI」角色！AI 不生成對白、只挑預錄台詞進行對話，目標認出回訪遊客",
-          "link": "https://techorange.com/2026/12/17/disney-ai-droid-uses-prerecorded-lines/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-17T00:00:00+00:00",
-          "summary": "走進主題樂園，卡通角色向你揮手、陪你合照已是基本款；但如果下一秒，它不僅記得你上次來過，看見你別著生日徽章就知道今天是你生日，甚至順便開你幾個無傷大雅的小玩笑呢？ 根據《Fortune》報導，迪士尼承諾在未來十年投入約 600 億美元，擴建旗下樂園、郵輪與度假村；華特迪士尼幻想工程（Walt Disney Imagineering）研發資深副總裁 Kyle Laughlin 也向《Forbes》表"
+          "title": "【科技早餐】Apple 砸 85 億美元鎖定記憶體供應！機器人占網頁請求六成",
+          "link": "https://techorange.com/2026/12/18/apple-micron-memory-supply-cloudflare-bot-traffic/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-17T21:30:00+00:00",
+          "summary": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊Apple 砸 85 億美元鎖定美光記憶體供應，品牌商提前布局 2028 年產能 蘋果（Apple）與美光（Micron）12 月 16 日宣布擴大合作，簽署涉及約 85 億美元直接財務承諾的策略協議，共同開發整合至 Apple 自研 5G 行動數據機的低功耗記憶體 LPDDR5X，預計 2028 年開始量產，供應延續至 2030 年以後。美光也"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "中信金310億併安泰銀！分行躍居全台第二、資產逾8兆",
-          "link": "https://www.gvm.com.tw/article/135404",
-          "published": "2026-12-16T22:38:00",
-          "summary": "金融界再爆震撼彈！中信金控今（16）日晚間召開臨時董事會，決議斥資310億元，以全現金取得安泰銀行100％股權，整體交易股價淨值比（P／B）約0.86倍。合併後，中信銀的全國分行據點將由160家增至210家，可望從全台第八躍升第二，成為分行家數最多的民營銀行。中信金控（2891）16日召開臨時董事會，決議斥資310億元，以全現金方式取得安泰銀行（2849）100％股權，整體交易股價淨值比（P／B）"
+          "title": "央行升息半碼、結束連十凍！同步刪除第2戶限貸，千萬房貸一年多付7700元",
+          "link": "https://www.gvm.com.tw/article/135426",
+          "published": "2026-12-17T18:37:00",
+          "summary": "美國聯準會（Fed）12月再升息1碼，台灣央行今（17）日召開理監事會議後，也跟進升息半碼。這是央行自2024年3月以來首度升息，結束連續10季按兵不動。同時，央行也刪除自然人第2戶購屋貸款成數上限、上調高價住宅（豪宅）認定門檻，等於一手升息、另一手鬆綁房市。美國聯準會（Fed）12月再升息1碼，台灣央行今（17）日召開理監事會議後，也跟進升息半碼，結束利率連續十季凍漲。央行指出，近月國內通膨壓力"
         },
         {
-          "title": "梁傑財案少年犯掀司法爭議！是否比照成人重判？5國制度大不同",
-          "link": "https://www.gvm.com.tw/article/135401",
-          "published": "2026-12-16T18:37:00",
-          "summary": "梁傑財遇襲案，讓少年重大犯罪的刑責問題再受關注。面對青少年犯下重罪，澳洲、加拿大、日本、英國、德國採取不同的司法制度，從成人刑罰、移送審判，到強調教育與重新融入社會，各有考量。當社會要求嚴懲，司法如何兼顧被害者權益、公共安全與少年未來？美國紐約華裔廚師梁傑財遭三名青少年毆打致死，引發社會對少年暴力犯罪的關注。美國總統川普（Donald Trump）隨後簽署行政命令，推動各州將涉及重大暴力犯罪的未成"
+          "title": "姚仁喜50年體悟：每棟建築都是兩棟，一棟石頭造、一棟光線築",
+          "link": "https://www.gvm.com.tw/article/135430",
+          "published": "2026-12-17T18:26:00",
+          "summary": "「大學畢業至今，我做建築已整整五十年，回顧這半個世紀的漫長歲月，我常戲稱自己是個『被虐狂』，一個在遭受折磨與拉扯中獲得快樂的人。」台灣知名建築師、大元建築工場創始人姚仁喜今（17）日受邀至《遠見》領導力學院，透過哲學思索何謂美學，他認為每棟建築物都有兩種生命，現代社會對第一種「有形」生命的掌控，雖已登峰造極，但卻對第二種「無形」生命的探索卻日益匱乏。姚仁喜說，自己的生涯，始終被三道「悖論」（Par"
         },
         {
-          "title": "涉詐領助理費1100萬元！國民黨台北市議員汪志冰羈押禁見",
-          "link": "https://www.gvm.com.tw/article/135355",
-          "published": "2026-12-16T18:28:00",
-          "summary": "國民黨籍台北市議員汪志冰被控自98年至115年間，詐領助理費約1100萬元，涉犯貪污等罪。士林地檢署昨天搜索、約談汪志冰等人到案，今天聲押禁見。士林地方法院下午裁定羈押禁見。由於台北市議員宣誓就職典禮將於25日舉辦，汪志冰遭羈押恐無法出席。台北市議會表示，依「宣誓條例」第3條，若因故未於規定日期宣誓就職，將另定日期宣誓。士檢獲報，汪志冰自民國98年至115年間，申報的公費助理聘用資料疑與實際情形不"
+          "title": "台灣人把日本當「補貨站」！2027消費關鍵字：AI短劇、日本、股市",
+          "link": "https://www.gvm.com.tw/article/135427",
+          "published": "2026-12-17T18:04:00",
+          "summary": "2026年前九個月台灣零售業表現亮眼，整體綜合商品零售業年增率逼近6%，不過這股榮景卻在10月中旬台股急跌後出現反轉。東方線上營運長蘇湘婷在「2027消費者生活型態趨勢年度研討會」指出，零售戰場正經歷三大轉變：海外日本補貨成常態、消費入口轉向AI推薦，以及50歲世代引爆的AI短劇熱潮。好市多靠生鮮肉類穩坐量販霸主&nbsp;從電子發票數據觀察，今年前九月零售業的主要成長引擎來自量販與電商兩大通路，"
         },
         {
-          "title": "交換禮物怎麼挑？盤點2026聖誕禮物話題王，Threads注音解謎玩法爆紅",
-          "link": "https://www.gvm.com.tw/article/135400",
-          "published": "2026-12-16T18:22:00",
-          "summary": "2026年聖誕節進入倒數，社群平台Threads再度掀起交換禮物熱潮！除了考驗腦洞的「注音提示」解謎玩法，今年脆友們更挖掘出多款「合法但有病」的奇葩好禮，笑料百出。本文一次盤點今年最夯的聖誕交換清單，今年的禮物你準備好了嗎？【目錄】 • Threads最夯交換禮物玩法！注音提示掀集體解謎潮• 「合法但有病」的交換禮物奇葩與地獄榜• 最抗通膨黑馬！交換禮物送「黃金」，不到千元就能入手• 拒絕踩雷！實"
+          "title": "2027消費趨勢／全台一人戶衝破四成「台灣人更捨得花在自己身上」，專家揭四大行銷法則",
+          "link": "https://www.gvm.com.tw/article/135425",
+          "published": "2026-12-17T17:53:00",
+          "summary": "2026年全球AI帶動台灣經濟成長亮眼，但台灣人花錢卻愈趨精明。東方線上舉辦「2027消費者生活型態趨勢年度研討會」，長期追蹤消費趨勢的政大企管系特聘教授別蓮蒂直指，當大環境不確定性高，加上2025年全台一人戶逼近400萬戶、占整體家戶40.5％，平均每戶人數降至2.37人，消費者更懂得把錢花在自己身上；面對「一人經濟」崛起，四大行銷法則必須掌握。&nbsp;2026年台灣受惠於全球AI產業需求，"
         },
         {
-          "title": "為何投資AI新創？從機器人到數學學習App，打造更好的生活",
-          "link": "https://www.gvm.com.tw/article/135399",
-          "published": "2026-12-16T18:20:00",
-          "summary": "編按：AI浪潮席捲全球，創業者不斷提出新應用，投資人如何判斷哪些值得投入？早期投資不只是評估市場與獲利，更要看見產品背後的願景。從能適應不同環境的機器人，到幫助孩子學數學的App，真正有價值的創新，往往來自生活中尚未被解決的難題。前陣子在新加坡，一位外媒記者問我接下來看好哪些機會。我們從國防科技，一路聊到這幾年最熱門的AI創業趨勢。我跟他說，聽不同領域的創業者，談起自己想用AI解決的問題時，我常常"
+          "title": "巨大被擋在美國門外一年多終解禁！看好2027年EPS翻倍，股價漲停後還有哪些挑戰？",
+          "link": "https://www.gvm.com.tw/article/135423",
+          "published": "2026-12-17T16:48:00",
+          "summary": "美國海關暨邊境保護局（CBP）正式撤除暫扣令（WRO），巨大集團台灣廠區產品即日起可全面恢復輸美。分析師認為，禁令解除可望帶動台灣製造的高階車款銷售回升，明年EPS可望翻倍。不過，美國消費力呈現保守，被封鎖一年多的巨大要再度打開北美市場，不是沒有挑戰。被烏雲籠罩許久的市場，終於透出一絲曙光。巨大集團（下稱巨大）宣布，美國海關暨邊境保護局(U.S. Customs and Border Protec"
         },
         {
-          "title": "不想無意間變「有毒父母」？請對孩子說這7句話",
-          "link": "https://www.gvm.com.tw/article/135398",
-          "published": "2026-12-16T18:01:00",
-          "summary": "Threads上近期有人討論「有毒家庭」該如何定義？我想說爸媽如何教養小孩，恐怕就決定了一個家庭是否「有毒」吧。最近聽到一位業務主管朋友，描述自己的童年傷痛，如何讓她長大連戀愛都很難談得順利，讓我很傷感。許多人也不是故意要當「有毒父母」，但一定要小心跟孩子溝通的關鍵。有七句話你聽了一定會覺得受用。前陣子社群平台Threads上有一則貼文引發了極大的共鳴，內容探討的是「有毒父母」的特徵。大體上，這類"
+          "title": "本土茲卡病毒首例台中現蹤！症狀？傳染途徑？疾管署提醒孕婦更須留意",
+          "link": "https://www.gvm.com.tw/article/135422",
+          "published": "2026-12-17T16:32:00",
+          "summary": "疾管署今天公布台灣監測23年來史上首例本土茲卡病毒感染症確定病例，台中60多歲男性全身痠痛、發燒、咳嗽等，三度就醫確診、仍住院中，個案主要活動地點咬人狗坑步道也列為疫情風險區。衛生福利部疾病管制署今天公布國內首例本土茲卡病毒感染症確定病例，為台中市本國籍60多歲男性，個案於12月11日出現全身痠痛、發燒、咳嗽、喉嚨痛等症狀，至診所就醫。因症狀未改善，且疼痛加劇，個案於12月12、13日兩度到醫院急"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "特朗普AI用语写进G20宣言，气候与俄乌战争首度缺席 - 新浪",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://k.sina.com.cn/article_7295511708_1b2d8ac9c04001e7ah.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3U1BHofxf1lQ_Ma1CApXj2",
-          "published": "2026-12-17T02:05:45+00:00",
-          "summary": "美國主辦的2026年G20峰會結束後發表《杜蘭宣言》（Doral Declaration），內容以經濟增長、能源安全及科技創新為重點，但沒有提及氣候變化，也沒有直接提及俄烏&nbsp;..."
+          "title": "「2026近零碳建築設計獎」聚焦全生命週期低碳設計 - 工商時報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctee.com.tw/news/20261218700958-431206&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2XjJaMPOIiqIke1ihAXf7N",
+          "published": "2026-12-18T04:15:43+00:00",
+          "summary": "內政部建築研究所所長王榮進表示，建築部門是臺灣達成2050淨零排放的關鍵一環，政府已訂定2030年新建公有建築物達建築能效1級或近零碳建築、2050年所有新建&nbsp;..."
         },
         {
-          "title": "碳費49.7億進溫管基金林月琴要求先訂分配原則 - 報新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/623376/%25E7%25A2%25B3%25E8%25B2%25BB49-7%25E5%2584%2584%25E9%2580%25B2%25E6%25BA%25AB%25E7%25AE%25A1%25E5%259F%25BA%25E9%2587%2591%25E3%2580%2580%25E6%259E%2597%25E6%259C%2588%25E7%2590%25B4%25E8%25A6%2581%25E6%25B1%2582%25E5%2585%2588%25E8%25A8%2582%25E5%2588%2586%25E9%2585%258D%25E5%258E%259F%25E5%2589%2587/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3BiynGPbG_MCMxgayObhRb",
-          "published": "2026-12-16T23:44:38+00:00",
-          "summary": "立法院社福衛環委員會12月16日審查環境部基金預算，民進黨立委林月琴說碳費49.7億元已進溫管基金，環境部沒有訂出分配原則與比例。氣候變遷署長蔡玲儀說會把&nbsp;..."
+          "title": "臺南市政府攜手南科管理局串聯中小企業服務團輔導能量促成龍崎區農會與南茂科技竹林碳匯合作",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tainan.gov.tw/News_Content.aspx%3Fn%3D13370%26s%3D8852304&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2ioRf5VOLNAqRfqype6_hU",
+          "published": "2026-12-18T03:44:06+00:00",
+          "summary": "發稿單位：經濟發展局. 發稿時間：115年12月18日11:25 為響應2050淨零排放政策，南市府積極串聯中央及地方資源，協助企業拓展淨零轉型合作機會。"
         },
         {
-          "title": "公投不是空白授權    撤除非核家園，行政院仍須交代理由 - 鏡週刊",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mirrormedia.mg/external/dailycolumn_103649&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0v6PvFKW6G_l0JAq0COm9i",
-          "published": "2026-12-16T22:51:20+00:00",
-          "summary": "行政院隨即於12月10日通過《環境基本法》第23條及《氣候變遷因應法》第2、5、8條修正草案，擬以溫室氣體淨零排放取代原有非核家園政策文字，並將核安、核廢&nbsp;..."
+          "title": "AI發展恐加劇全球碳排放，《Nature <b>Climate Change</b>》研究揭示2040年能源轉型與氣候治理挑戰",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://iknow.stpi.niar.org.tw/article/3/25989&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw10cjIWaeLbMQFcmk_SjYQY",
+          "published": "2026-12-18T03:06:14+00:00",
+          "summary": "... Climate Change》研究揭示2040年能源轉型與氣候治理挑戰. 關鍵字：. iam. ;. 人工智慧. ;. artificial intelligence. ;. ai. ;. 資料中心. ;. data center. ;."
         },
         {
-          "title": "公投不是空白授權    撤除非核家園，行政院仍須交代理由 - 鏡報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mirrordaily.news/story/103649&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1rOTJV5xEPssLh4ZrihNRp",
-          "published": "2026-12-16T22:34:49+00:00",
-          "summary": "更值得注意的是，修法還涉及《氣候變遷因應法》第5條，將再生能源中長期目標改為中長期計畫，並以淨零排放取代非核家園願景；第2條及第8條則配合行政院組織改造&nbsp;..."
+          "title": "永續土壤管理邁向<b>淨零</b>排放、水資源韌性及資源循環 - 農業知識入口網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://kmweb.moa.gov.tw/knowledgebase.php%3Ffunc%3D%26type%3D0%26keyword%3D%26id%3D432206&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0GgYVVEqROo8X2g29kb5pz",
+          "published": "2026-12-18T02:54:58+00:00",
+          "summary": "另一方面,本報告以梨山地區為案例,探討於氣候變遷下高山集水區農業活動所造成之土壤養分累積與非點源污染問題。梨山地區果園及農地施肥行為,為影響德基水庫&nbsp;..."
         },
         {
-          "title": "【謎思放大鏡】《Our Pacific》太平洋島國在COP31 氣候大會上的訴求未獲重視 - Facebook",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/SBSCantonese/videos/%25E8%25AC%258E%25E6%2580%259D%25E6%2594%25BE%25E5%25A4%25A7%25E9%258F%25A1our-pacific%25E5%25A4%25AA%25E5%25B9%25B3%25E6%25B4%258B%25E5%25B3%25B6%25E5%259C%258B%25E5%259C%25A8-cop31-%25E6%25B0%25A3%25E5%2580%2599%25E5%25A4%25A7%25E6%259C%2583%25E4%25B8%258A%25E7%259A%2584%25E8%25A8%25B4%25E6%25B1%2582%25E6%259C%25AA%25E7%258D%25B2%25E9%2587%258D%25E8%25A6%2596%25E4%25BD%2586%25E4%25BB%2596%25E5%2580%2591%25E8%25AA%2593%25E8%25A8%2580%25E7%25B9%25BC%25E7%25BA%258C%25E7%2588%25AD%25E5%258F%2596%25E6%259B%25B4%25E5%25BC%25B7%25E8%2580%258C%25E6%259C%2589%25E5%258A%259B%25E7%259A%2584%25E6%25B0%25A3%25E5%2580%2599%25E8%25A1%258C%25E5%258B%2595sbsexamines-sbscanto/30703234482598514/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw280XVQ_zbJwyWkwmNVf-iq",
-          "published": "2026-12-16T22:30:40+00:00",
-          "summary": "... climate change. 02:26. From wild storms to rising seas, the Pacific is on the frontline ... Sep 6, 2026 · 28K views. Pacific priorities at the&nbsp;..."
+          "title": "全生命週期低碳設計成焦點！「2026近零碳建築設計獎」30件作品展現臺灣建築邁向<b>淨零</b>的實踐力",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://tyenews.com/2026/12/1442349/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3-63safrPJZLv1db9--otl",
+          "published": "2026-12-18T02:52:43+00:00",
+          "summary": "為鼓勵各界投入2050建築淨零轉型，內政部建築研究所於12月16日舉辦「2026近零碳建築設計獎」頒獎典禮暨成果分享活動，表揚大專院校組及產業組共30件獲獎作品&nbsp;..."
         },
         {
-          "title": "美促成多羅宣言AI監管仍陷分歧- 國際 - 自由時報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ltn.com.tw/news/world/paper/1782598&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3bfMxuhDhuHCbNGkIT3ZXz",
-          "published": "2026-12-16T21:39:44+00:00",
-          "summary": "白宮指出，幾乎所有G20成員國及十七個受邀國都支持多羅宣言，揚棄「極端氣候議程與反成長主張」，全力聚焦就業、能源、貿易與創新；這是G20史上首次在宣言中完全&nbsp;..."
+          "title": "迎戰AI與<b>淨零</b>轉型訓練補助最高8成116年度大人提計畫開放申請",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.1111.com.tw/news/jobns/168605&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0cqQtOjJj0sZkzszKBO1Si",
+          "published": "2026-12-18T01:43:33+00:00",
+          "summary": "為協助企業及早布局人才培育，勞動部勞動力發展署北分署推動「企業人力資源提升計畫」（簡稱大人提計畫），鼓勵企業依營運需求規劃在職訓練，115年度轄區已有逾&nbsp;..."
         }
       ]
     }
