@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T06:16:30.999334+00:00",
-    "date": "2026-12-18",
+    "generated_at": "2026-12-19T05:56:05.560579+00:00",
+    "date": "2026-12-19",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -11,6 +11,30 @@
       "feed_name": "TechOrange 科技報橘",
       "feed_url": "https://techorange.com/feed/",
       "items": [
+        {
+          "title": "【WEF 2027 未來工作報告】全球將新增 2.17 億、取代 1.28 億職位，企業工作重心從執行轉向監督與驗收 AI",
+          "link": "https://techorange.com/2026/12/19/https-www-weforum-org-publications-the-future-of-jobs-report-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T22:29:00+00:00",
+          "summary": "世界經濟論壇（World Economic Forum，簡稱 WEF）旗下新經濟與社會中心，發布《2027 未來工作報告》（Future of Jobs Report 2027）。報告彙整了全球 55 個經濟體、28 個產業、超過 1,500 家大型雇主的調查資料。這些受訪企業合計僱用逾 2,400 萬名員工，占全球股市總市值約 20%，可作為了解大型正規企業 2027 至 2032 年人力規劃的"
+        },
+        {
+          "title": "AI 做 80%、設計師收尾 20%：Best Buy 如何重新分配內容產線的人機分工",
+          "link": "https://techorange.com/2026/12/18/best-buy-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T10:12:57+00:00",
+          "summary": "過去一年，北美最大消費性電子零售商 Best Buy 新增了近 35 萬件數位素材，系統內的資產總量更突破 140 萬件。當素材必須同時流向實體門市、電商、零售媒體、第三方市集與企業業務等通路，最大的瓶頸早已不是「做不夠快」，而是分散在 22 套系統裡的檔案彼此孤立、權限混亂，缺少共通的標註與分類，素材越多，誤用與重工的風險就越高。 為了解決這個問題，Best Buy 整合 Adobe Exper"
+        },
+        {
+          "title": "Claude 新增跨 App 語音擬稿功能，主打不截圖、讀取文字須經授權，和 Skydive 有何不同？",
+          "link": "https://techorange.com/2026/12/18/claude-voice-quick-write-cross-app/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T07:57:11+00:00",
+          "summary": "Anthropic 於美國時間 12/17 更新 Claude 的語音功能，讓語音不再只能在 Claude 視窗裡使用。Mac、Windows 與 Linux 桌面版新增測試版的快速撰寫（Quick write），使用者在電腦上幾乎任何 App 或網站按住快捷鍵說話，就能把口語整理成文字，或請 Claude 代擬回覆；語音模式則能用語音交辦 Claude 製作簡報、撰寫文件或更新試算表。 《Tec"
+        },
+        {
+          "title": "Muse 企業版傳 2027 上半年登場！Meta 自建業務團隊、聯手埃森哲、德勤、IBM 搶大企業",
+          "link": "https://techorange.com/2026/12/18/meta-takes-muse-to-enterprises/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-18T07:49:25+00:00",
+          "summary": "Meta Platforms（META）針對大型企業的 AI 助理布局有了更具體的名稱與推出時程！根據《Reuters》（路透社）等媒體引述《The Information》對 Meta 產品長 Chris Cox 內部備忘錄的報導，Meta 計劃在 2027 年上半年推出企業版 AI 助理「Muse for Enterprise」，將 9 月初首度亮相的 Muse 產品線，從目前的日常任務與小型"
+        },
         {
           "title": "Mistral 5 拿下中國以外開放權重最高分，小模型 Nano 可在單張 GPU 運行、資安可自管",
           "link": "https://techorange.com/2026/12/18/mistral-5-nano-flash-open-weight-china/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -22,30 +46,6 @@
           "link": "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
           "published": "2026-12-18T04:16:34+00:00",
           "summary": "人工智慧公司 Anthropic 於 2026 年 12 月 17 日宣布推出開放目錄「Claude Conjectures」，公開數百項由旗下 AI 模型找出的候選生物學發現，並啟動最高 1 億美元的研究補助計畫，邀請科學家進行實驗驗證。 過去兩個月，Anthropic 的分子生物學團隊與多組 AI 代理（Claude agents）合作，在公開的基因體與蛋白質結構資料中進行分析，總計產出數萬個"
-        },
-        {
-          "title": "商品究竟該打幾折？從 Gap 到美妝品牌，用 AI 評估降價的必要性",
-          "link": "https://techorange.com/2026/12/18/ai-pricing-tools/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-18T02:58:41+00:00",
-          "summary": "面對通膨與關稅帶來的成本壓力，零售品牌正積極運用 AI 優化定價策略，希望在維持商品銷售的同時，減少促銷折扣對利潤的侵蝕。過去，零售商往往因庫存去化壓力或競爭對手降價而加大促銷力道，但隨著 AI 定價工具日益成熟，品牌開始依據商品需求與庫存狀況，用 AI 協助評估折扣幅度。 AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優"
-        },
-        {
-          "title": "Robinhood Chain 迷因幣熱潮退燒，熱門平台 Pons 豁免機制遭指控被用來套現",
-          "link": "https://techorange.com/2026/12/18/robinhood-chain-pons-rug-pulls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-18T02:13:05+00:00",
-          "summary": "區塊鏈分析師指控，有心份子利用 Pons 協議與 Robinhood Chain 上的加密貨幣發行活動，從一般買家手中騙取超過數百萬美元。"
-        },
-        {
-          "title": "Google 付 10 億美元和解兒少隱私案，FTC 點名 Gemini 預設開啟、搜尋 AI 關不掉",
-          "link": "https://techorange.com/2026/12/18/google-ftc-1-billion-coppa-gemini-default-on/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-18T00:10:00+00:00",
-          "summary": "美國聯邦貿易委員會（FTC）於美國時間 12/16 宣布，Google 同意支付 10 億美元，和解兒少隱私指控。FTC 稱，這是違反《兒童線上隱私保護法》（COPPA）規則案件有史以來最高的金額；據《Reuters》報導，先前紀錄是 TikTok 今年 8 月與美國司法部達成的 4 億美元和解。FTC 指控 Google 沒有充分告知家長與學校、也未取得同意，就替 13 歲以下兒童預設開啟 Ge"
-        },
-        {
-          "title": "【科技早餐】Apple 砸 85 億美元鎖定記憶體供應！機器人占網頁請求六成",
-          "link": "https://techorange.com/2026/12/18/apple-micron-memory-supply-cloudflare-bot-traffic/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-17T21:30:00+00:00",
-          "summary": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊Apple 砸 85 億美元鎖定美光記憶體供應，品牌商提前布局 2028 年產能 蘋果（Apple）與美光（Micron）12 月 16 日宣布擴大合作，簽署涉及約 85 億美元直接財務承諾的策略協議，共同開發整合至 Apple 自研 5G 行動數據機的低功耗記憶體 LPDDR5X，預計 2028 年開始量產，供應延續至 2030 年以後。美光也"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "央行升息半碼、結束連十凍！同步刪除第2戶限貸，千萬房貸一年多付7700元",
-          "link": "https://www.gvm.com.tw/article/135426",
-          "published": "2026-12-17T18:37:00",
-          "summary": "美國聯準會（Fed）12月再升息1碼，台灣央行今（17）日召開理監事會議後，也跟進升息半碼。這是央行自2024年3月以來首度升息，結束連續10季按兵不動。同時，央行也刪除自然人第2戶購屋貸款成數上限、上調高價住宅（豪宅）認定門檻，等於一手升息、另一手鬆綁房市。美國聯準會（Fed）12月再升息1碼，台灣央行今（17）日召開理監事會議後，也跟進升息半碼，結束利率連續十季凍漲。央行指出，近月國內通膨壓力"
+          "title": "「新病毒」爆發？咳到肺痛、皮膚像被燙傷，疾管署揭真相：多種病原流行",
+          "link": "https://www.gvm.com.tw/article/135439",
+          "published": "2026-12-19T07:00:00",
+          "summary": "近日社群平台 Threads 出現不少民眾關於「感染新病毒」的討論，表示自己染病後，全身痠痛、皮膚感覺像被燙傷一樣，碰一下就痛！且咳嗽咳到肺很痛，加上上吐下瀉、一下低燒一下高燒，讓網友大呼吃不消；呼籲大家出門戴好口罩、備好酒精、做好防護。疾管署澄清未偵測到新病毒，目前為多種呼吸道病原體同時流行，請民眾勿過度恐慌，但也呼籲若出現７危險徵兆務必儘速就醫。第三方代碼 - 1Threads瘋傳「新病毒」皮"
         },
         {
-          "title": "姚仁喜50年體悟：每棟建築都是兩棟，一棟石頭造、一棟光線築",
-          "link": "https://www.gvm.com.tw/article/135430",
-          "published": "2026-12-17T18:26:00",
-          "summary": "「大學畢業至今，我做建築已整整五十年，回顧這半個世紀的漫長歲月，我常戲稱自己是個『被虐狂』，一個在遭受折磨與拉扯中獲得快樂的人。」台灣知名建築師、大元建築工場創始人姚仁喜今（17）日受邀至《遠見》領導力學院，透過哲學思索何謂美學，他認為每棟建築物都有兩種生命，現代社會對第一種「有形」生命的掌控，雖已登峰造極，但卻對第二種「無形」生命的探索卻日益匱乏。姚仁喜說，自己的生涯，始終被三道「悖論」（Par"
+          "title": "12/22冬至更要懂「節制」！醫師：進補飲食失衡，當心加重「內臟脂肪」",
+          "link": "https://www.gvm.com.tw/article/117930",
+          "published": "2026-12-18T18:58:00",
+          "summary": "國曆12/22（農曆11/14）為24節氣中的「冬至」。冬至的「至」，是至極的「至」。陰極之至、日南至、日短之至、日影長之至，正因這四個極端，冬至成為特殊的節氣。醫師認為冬至更要懂得「節制」，學會節制不但不會讓人吃虧，反而能在年末的重要節日盡情享受美食與小酌，卻不會讓健康付出代價。（本文節錄自《靜心・淨心》一書，作者：洛桑加參，時報出版，以下為摘文。）冬至這天，白晝最短、夜晚最長，你的影子也會是一"
         },
         {
-          "title": "台灣人把日本當「補貨站」！2027消費關鍵字：AI短劇、日本、股市",
-          "link": "https://www.gvm.com.tw/article/135427",
-          "published": "2026-12-17T18:04:00",
-          "summary": "2026年前九個月台灣零售業表現亮眼，整體綜合商品零售業年增率逼近6%，不過這股榮景卻在10月中旬台股急跌後出現反轉。東方線上營運長蘇湘婷在「2027消費者生活型態趨勢年度研討會」指出，零售戰場正經歷三大轉變：海外日本補貨成常態、消費入口轉向AI推薦，以及50歲世代引爆的AI短劇熱潮。好市多靠生鮮肉類穩坐量販霸主&nbsp;從電子發票數據觀察，今年前九月零售業的主要成長引擎來自量販與電商兩大通路，"
+          "title": "犯同樣的錯誤，A做B做評價大不同？跟能力態度無關，問題「出在這」",
+          "link": "https://www.gvm.com.tw/article/126869",
+          "published": "2026-12-18T18:50:00",
+          "summary": "在職場中，你是否曾經困惑：同樣的錯誤，為何不同人承擔的後果卻截然不同？有人被輕輕帶過，有人卻被放大檢視，甚至貼上負面標籤。這樣的差異，未必源自能力或態度，而是人性中常被忽略的心理偏誤——「內團體偏誤」。當主管無意識地區分圈內與圈外，評價標準便悄然改變。（本文節錄自《你的心靈雞湯需要加點剝皮辣椒》一書，作者：李恬芳，時報出版，以下為摘文。）有一天，A在工作中犯了一個錯，立刻改正後，A和主管承認自己的"
         },
         {
-          "title": "2027消費趨勢／全台一人戶衝破四成「台灣人更捨得花在自己身上」，專家揭四大行銷法則",
-          "link": "https://www.gvm.com.tw/article/135425",
-          "published": "2026-12-17T17:53:00",
-          "summary": "2026年全球AI帶動台灣經濟成長亮眼，但台灣人花錢卻愈趨精明。東方線上舉辦「2027消費者生活型態趨勢年度研討會」，長期追蹤消費趨勢的政大企管系特聘教授別蓮蒂直指，當大環境不確定性高，加上2025年全台一人戶逼近400萬戶、占整體家戶40.5％，平均每戶人數降至2.37人，消費者更懂得把錢花在自己身上；面對「一人經濟」崛起，四大行銷法則必須掌握。&nbsp;2026年台灣受惠於全球AI產業需求，"
+          "title": "我們與金錢的關係出了問題？真正的黑暗不是貧窮，而是缺乏財商教育",
+          "link": "https://www.gvm.com.tw/article/126938",
+          "published": "2026-12-18T18:48:00",
+          "summary": "在貧富差距持續擴大的時代，真正讓人陷入不安的，往往不是收入多寡，而是缺乏基本的財商教育。多數人從未被教導如何理解金錢、風險與選擇，卻必須在日益陡峭的收入曲線上承受沉重的金錢焦慮。當金融知識缺席，錯誤決策便更容易發生，甚至讓人一步步靠近財務懸崖。（本文節錄自《正念財務自由計畫》一書，作者：7美元百萬富翁，樂金文化出版，以下為摘文。）真正的黑暗，是缺乏財商教育哲學家艾倫．沃茨（Alan Watts）對"
         },
         {
-          "title": "巨大被擋在美國門外一年多終解禁！看好2027年EPS翻倍，股價漲停後還有哪些挑戰？",
-          "link": "https://www.gvm.com.tw/article/135423",
-          "published": "2026-12-17T16:48:00",
-          "summary": "美國海關暨邊境保護局（CBP）正式撤除暫扣令（WRO），巨大集團台灣廠區產品即日起可全面恢復輸美。分析師認為，禁令解除可望帶動台灣製造的高階車款銷售回升，明年EPS可望翻倍。不過，美國消費力呈現保守，被封鎖一年多的巨大要再度打開北美市場，不是沒有挑戰。被烏雲籠罩許久的市場，終於透出一絲曙光。巨大集團（下稱巨大）宣布，美國海關暨邊境保護局(U.S. Customs and Border Protec"
+          "title": "醫師：想瘦身別把脂肪當敵人！「4個簡單方法」降脂又不傷身",
+          "link": "https://www.gvm.com.tw/article/126353",
+          "published": "2026-12-18T18:46:00",
+          "summary": "真正能長久維持的，是與體脂肪和平共處，而不是把它當成敵人。許多人努力節食但體態不見改善，身體還愈來愈虛。若方向抓錯，再多努力都可能白費。因為真正的問題從來不是「脂肪」本身，而是脂肪囤積過度時所引發的連鎖效應。（本文節錄自《淨心安好》一書，作者：洛桑加參，時報出版，以下為摘文。）洛桑加參醫師提醒，肥胖症、慢性發炎、代謝症候群與三高、骨關節炎、睡眠窒息症甚至某些癌症的風險息息相關，百病之源指向的是肥胖"
         },
         {
-          "title": "本土茲卡病毒首例台中現蹤！症狀？傳染途徑？疾管署提醒孕婦更須留意",
-          "link": "https://www.gvm.com.tw/article/135422",
-          "published": "2026-12-17T16:32:00",
-          "summary": "疾管署今天公布台灣監測23年來史上首例本土茲卡病毒感染症確定病例，台中60多歲男性全身痠痛、發燒、咳嗽等，三度就醫確診、仍住院中，個案主要活動地點咬人狗坑步道也列為疫情風險區。衛生福利部疾病管制署今天公布國內首例本土茲卡病毒感染症確定病例，為台中市本國籍60多歲男性，個案於12月11日出現全身痠痛、發燒、咳嗽、喉嚨痛等症狀，至診所就醫。因症狀未改善，且疼痛加劇，個案於12月12、13日兩度到醫院急"
+          "title": "006208確定分割，每張3萬就買到？「記好日期」分割期間不能買賣",
+          "link": "https://www.gvm.com.tw/article/135467",
+          "published": "2026-12-18T18:45:00",
+          "summary": "富邦投信旗下規模最大的ETF「富邦台50」（006208）分割案通過！富邦投信今（18）日召開受益人會議，受益人支持分割議案，議案照案通過。依目前規劃，2027年2月16日是分割前最後交易日，2月23日恢復交易。不過，實際分割比例還沒公布，富邦投信表示會另行公告，但以今日股價202.55元，目前一張006208要價逾20萬，未來也可望「1拆7」，每張約3萬元。為什麼要分割？&nbsp;不過，006"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "「2026近零碳建築設計獎」聚焦全生命週期低碳設計 - 工商時報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctee.com.tw/news/20261218700958-431206&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2XjJaMPOIiqIke1ihAXf7N",
-          "published": "2026-12-18T04:15:43+00:00",
-          "summary": "內政部建築研究所所長王榮進表示，建築部門是臺灣達成2050淨零排放的關鍵一環，政府已訂定2030年新建公有建築物達建築能效1級或近零碳建築、2050年所有新建&nbsp;..."
+          "title": "中國可望睽違10年再現年度碳排減少估2028年達峰值",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://netzero.cna.com.tw/news/202612190078/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3NpPIT3iTNgGZ6C4T9xb8p",
+          "published": "2026-12-19T05:10:35+00:00",
+          "summary": "... 碳中和」。 路透社報導，中國究竟何時達到峰值、達峰值時的排放量有 ... 歐盟氣候監測機構哥白尼氣候變遷服務（Copernicus Climate Change Service, C3S）&nbsp;..."
         },
         {
-          "title": "臺南市政府攜手南科管理局串聯中小企業服務團輔導能量促成龍崎區農會與南茂科技竹林碳匯合作",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tainan.gov.tw/News_Content.aspx%3Fn%3D13370%26s%3D8852304&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2ioRf5VOLNAqRfqype6_hU",
-          "published": "2026-12-18T03:44:06+00:00",
-          "summary": "發稿單位：經濟發展局. 發稿時間：115年12月18日11:25 為響應2050淨零排放政策，南市府積極串聯中央及地方資源，協助企業拓展淨零轉型合作機會。"
+          "title": "竹市表揚186個環保英雄高虹安市長：攜手實踐<b>淨零</b>綠生活共創幸福友善永續城市 - 新竹市政府",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.hccg.gov.tw/hccg/app/know/view%3Fmodule%3Dmunicipalnews%26id%3D30122%26serno%3Ded347868-c445-4200-9f34-6bc2be728be5&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1z_8SOtG15mmCcPyq26RVw",
+          "published": "2026-12-19T04:02:31+00:00",
+          "summary": "新竹市政府今(19)日舉辦「115年新竹市環保績優人員及單位聯合頒獎表揚活動」，共表揚14類獎項、153個績優單位及33名績優志工，肯定各界長期投入環境保護、&nbsp;..."
         },
         {
-          "title": "AI發展恐加劇全球碳排放，《Nature <b>Climate Change</b>》研究揭示2040年能源轉型與氣候治理挑戰",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://iknow.stpi.niar.org.tw/article/3/25989&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw10cjIWaeLbMQFcmk_SjYQY",
-          "published": "2026-12-18T03:06:14+00:00",
-          "summary": "... Climate Change》研究揭示2040年能源轉型與氣候治理挑戰. 關鍵字：. iam. ;. 人工智慧. ;. artificial intelligence. ;. ai. ;. 資料中心. ;. data center. ;."
+          "title": "富邦<b>淨零</b>ESG50新增18檔、刪除長榮與臻鼎-KY，換股邏輯... - 股市爆料同學會 - 理財寶",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cmoney.tw/forum/readmo/b70cbc42-1b0c-426d-977b-711453869b3c&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0psiwMUBt8GGjEb4OQPTux",
+          "published": "2026-12-19T03:44:45+00:00",
+          "summary": "台股ETF人氣洗牌下，換股邏輯與資金流向怎麼看？ 近一週台股ETF受益人數普遍成長，人氣排行的變動，反映的不只是市場熱度，也是在測試投資人對「高股息配&nbsp;..."
         },
         {
-          "title": "永續土壤管理邁向<b>淨零</b>排放、水資源韌性及資源循環 - 農業知識入口網",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://kmweb.moa.gov.tw/knowledgebase.php%3Ffunc%3D%26type%3D0%26keyword%3D%26id%3D432206&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0GgYVVEqROo8X2g29kb5pz",
-          "published": "2026-12-18T02:54:58+00:00",
-          "summary": "另一方面,本報告以梨山地區為案例,探討於氣候變遷下高山集水區農業活動所造成之土壤養分累積與非點源污染問題。梨山地區果園及農地施肥行為,為影響德基水庫&nbsp;..."
+          "title": "外媒：中國汽車跑出“佳速度” - 鉅亨號",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://hao.cnyes.com/post/283453&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0GfkUUo9nfp1jeJ7wtvxb8",
+          "published": "2026-12-19T02:56:51+00:00",
+          "summary": "美國擬通過《2026年網聯車輛安全法案》禁止中國汽車入市，被指將使美國在全球電動化浪潮中淪為「孤島」，不利於應對氣候變化。同時，大眾、現代等全球車企正&nbsp;..."
         },
         {
-          "title": "全生命週期低碳設計成焦點！「2026近零碳建築設計獎」30件作品展現臺灣建築邁向<b>淨零</b>的實踐力",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://tyenews.com/2026/12/1442349/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3-63safrPJZLv1db9--otl",
-          "published": "2026-12-18T02:52:43+00:00",
-          "summary": "為鼓勵各界投入2050建築淨零轉型，內政部建築研究所於12月16日舉辦「2026近零碳建築設計獎」頒獎典禮暨成果分享活動，表揚大專院校組及產業組共30件獲獎作品&nbsp;..."
+          "title": "農業結合科技邁向<b>淨零</b>！龍崎區農會與南茂科技攜手打造竹林碳匯新模式 - 南部最大聲",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://ssno1.net/news_detail.php%3FNewsID%3D94341&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1eD2RoNpgUTvSBz18QRZWg",
+          "published": "2026-12-19T02:17:49+00:00",
+          "summary": "此外，南市府持續從產業設備改善、能源效率提升及碳管理等面向推動產業低碳化，自108年至今已協助汰換461座工業鍋爐，成果居全國第一，每年減少約7,500公噸碳&nbsp;..."
         },
         {
-          "title": "迎戰AI與<b>淨零</b>轉型訓練補助最高8成116年度大人提計畫開放申請",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.1111.com.tw/news/jobns/168605&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0cqQtOjJj0sZkzszKBO1Si",
-          "published": "2026-12-18T01:43:33+00:00",
-          "summary": "為協助企業及早布局人才培育，勞動部勞動力發展署北分署推動「企業人力資源提升計畫」（簡稱大人提計畫），鼓勵企業依營運需求規劃在職訓練，115年度轄區已有逾&nbsp;..."
+          "title": "減碳日常隨手做共創永續新未來「一日<b>淨零</b>新生活體驗」活動11月4日中午起開放報名",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.gov.taipei/News_Content.aspx%3Fn%3DF0DDAF49B89E9413%26s%3DD6D4F5EF30924646&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw02HYg4iPkreaoKG0NvywY6",
+          "published": "2026-12-19T00:08:55+00:00",
+          "summary": "本次活動規劃2場象山步道生態導覽及3場剝皮寮歷史街區文化巡禮，透過城市小旅行，實踐日常生活中的減碳作法。從出門選擇搭乘大眾運輸或騎乘自行車或步行前往活動&nbsp;..."
         }
       ]
     }
