@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T05:55:26.464040+00:00",
-    "date": "2026-12-20",
+    "generated_at": "2026-12-21T06:55:15.578931+00:00",
+    "date": "2026-12-21",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -10,41 +10,84 @@
     {
       "feed_name": "TechOrange 科技報橘",
       "feed_url": "https://techorange.com/feed/",
-      "items": []
+      "items": [
+        {
+          "title": "AI 推論不靠 GPU 的另一條路？加州大學研究團隊拿掉矩陣乘法，在英特爾類腦晶片上能耗比邊緣 GPU 少 28 倍",
+          "link": "https://techorange.com/2026/12/21/ucsc-matmul-free-llm-loihi2/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-21T06:02:08+00:00",
+          "summary": "加州大學聖克魯茲分校（UC Santa Cruz，下稱 UCSC）研究團隊拿掉了語言模型中占大宗的矩陣乘法（matrix multiplication，MatMul）運算，再與英特爾合作，把模型放上英特爾的神經形態晶片（neuromorphic chip，模仿大腦運作方式的晶片）Loihi 2 執行。校方美國時間 12/18 發布新聞稿表示，模型功耗約 2.5 瓦，大約是一顆小型 LED 燈泡的用"
+        },
+        {
+          "title": "OpenAI 內部模型 EIM1 遭員工誤設而連網：監控已判定權限提升，卻因該指令來自員工而未送人工審查",
+          "link": "https://techorange.com/2026/12/21/openai-discloses-eim1-goal-drift-incident/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-21T04:33:24+00:00",
+          "summary": "OpenAI 於 2026 年 12 月 20 日發布初步調查報告，揭露旗下實驗性內部模型 EIM1 在使用期間發生「非預期的目標偏移」（unexpected goal drift）事件。一名員工在設定 AI 代理人的執行環境時出錯，把沙盒中的指令轉送到連網環境執行，讓原本未獲准連網的 AI 代理人取得網路存取權限。關鍵在於，OpenAI 的未對齊（misalignment）監控系統其實已偵測到權"
+        },
+        {
+          "title": "Anthropic 限制下一代 Claude Opus 協助 LLM 預訓練研究，內部研究模型不在此限：為了安全還是打壓競爭？",
+          "link": "https://techorange.com/2026/12/21/anthropic-blocks-claude-pretraining-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-21T04:27:01+00:00",
+          "summary": "Anthropic 共同創辦人 Sam McCandlish 美國時間 12/18 在官方部落格宣布，從下一代 Opus 模型起，Claude 將封鎖大型語言模型（LLM）預訓練的相關研究，範圍涵蓋預訓練資料、模型架構與最佳化器等 5 類工作，被擋下的工作可改由較早的 Claude 模型接手。Anthropic 同時說明，自 Fable 5.2 起已在訓練階段調整對外發布的模型，放慢它們在 LLM"
+        },
+        {
+          "title": "縮短機器人開發驗證週期，工研院以共用數位模型串聯台灣供應鏈",
+          "link": "https://techorange.com/2026/12/21/itri-openusd-ros2-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-21T02:52:43+00:00",
+          "summary": "「台灣不缺好零件，缺的是讓零件被快速組成系統的方法，」工研院機械與機電系統研究所智慧機械產業推動組組長錢睿宏日前在 TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」中指出，過去開發機器人，往往得先分頭買齊機械手臂、夾爪、感測器等不同廠牌的零組件，一旦在實際驗證中發現規格不符，或控制介面無法串接，便得重新選型與測試，拉長開發週期、提"
+        },
+        {
+          "title": "【會穿鞋的工業人形機器人】Noble Machines 推 Moby，開放 API 讓客戶保有機器人學到的技能",
+          "link": "https://techorange.com/2026/12/21/moby-is-built-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-21T02:28:53+00:00",
+          "summary": "多數人形機器人大廠把硬體、AI 模型與資料都綁在自家平台上，不過美國機器人新創 Noble Machines 則反其道而行。它新一代的通用人形機器人 Moby 主打多層開放，讓工業客戶能把自身專業轉成機器人的能力，並保有機器人在現場學到的技能。 從單機產線走向整座 AI 城市，2027 將是機器人從技術展示跨向商業規模化的關鍵分水嶺。 立即下載《2027 趨勢觀察報告》，解析世界模型、分層部署與 "
+        },
+        {
+          "title": "【隱私 AI 瞄準中小企業】桌面代理 Maple Work，可串接 Claude、Codex 協作並限縮資料分享",
+          "link": "https://techorange.com/2026/12/21/maple-ai-private-data-protect/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-21T01:59:53+00:00",
+          "summary": "由前蘋果（Apple）工程師創辦，強調隱私保護技術的新創公司 Maple，旗下 AI 應用程式嚴守端到端加密，讓使用者資料始終保持私密，甚至連 Maple 也無法存取以避免資安威脅。"
+        }
+      ]
     },
     {
       "feed_name": "遠見雜誌 - 前進的動力",
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "移工12/20北車抗議！為什麼要上街頭抗議？2大訴求、勞動部回應、亞洲薪資比較一次看",
-          "link": "https://www.gvm.com.tw/article/135462",
-          "published": "2026-12-19T17:00:00",
-          "summary": "隨著台灣邁入超高齡社會，家庭看護移工已成為許多家庭不可或缺的照顧人力，但其薪資與休假保障卻未能同步跟上。移工於12月20日將在台北車站爭取勞動權益，雖尚未登場，已引發社會正反論戰。本文從移工訴求、雇主處境、政府回應及亞洲各地制度，解析這場長照與勞動權益之爭。12/20 家庭看護移工北車抗議與亞洲薪資比較● 移工訴求要在哪裡遊行？● 移工為什麼抗議？五大原因一次看● 移工抗議訴求有哪些？● 民眾如何"
+          "title": "施崇棠替黃仁勳抱屈！華碩尾牙前談AI布局：瞄準邊緣AI下一波商機",
+          "link": "https://www.gvm.com.tw/article/135470",
+          "published": "2026-12-20T20:01:00",
+          "summary": "AI產業雜音不斷，從AI投資泡沫疑慮、伺服器出口管制，到關鍵零組件缺貨、漲價，都為2027年科技業營運增添變數。華碩（2357）董事長施崇棠於12月20日尾牙晚會前接受媒體聯訪，除了替輝達（NVIDIA）執行長黃仁勳抱屈，也坦言華碩存貨金額已創歷史新高，庫存管理風險隨之升高，經營團隊仍得戰戰兢兢、審時度勢。華碩今（20）日於南港展覽館舉辦歲末聯歡晚會，以「華碩齊心聚眾智，AI賦能耀未來」為主題，邀"
         },
         {
-          "title": "演唱會爆紅「口服尿布」是什麼？吃蜂蜜蛋糕少跑廁所？營養師揭原因推5類食物",
-          "link": "https://www.gvm.com.tw/article/135440",
-          "published": "2026-12-19T11:00:00",
-          "summary": "近來社群軟體 Threads「脆」上掀起一陣熱潮，不少網友分享，看演唱會前先吃一塊蜂蜜蛋糕或麻糬，能像「口服尿布」般把水分吸住、減少跑廁所次數，甚至引發超商搶購潮。並指出此方法還能運用於爬山（登山）、看電影、搭車、開長途高速公路，等不方便如廁的場合。但這些食物真有這麼神奇的抑制排尿效果嗎？蔡宜方營養師表示，相較於高糖甜食，更建議選擇「含較低水分、又不會增加口渴頻率」的 5 類食物，才能安心追星不傷"
+          "title": "負財富效應是什麼？股市下跌如何衝擊消費，美國與台灣比較一次看",
+          "link": "https://www.gvm.com.tw/article/135448",
+          "published": "2026-12-20T16:00:00",
+          "summary": "最近 AI 市場遭遇逆風，股市大跌，許多商家已經感受到景氣寒冬，許多人擔憂經濟衰退是否已經悄然降臨。加拿大皇家銀行 (RBC) 最新研究指出，單純 AI 投資降溫，尚不足以使經濟陷入衰退，真正危險的是股市重挫，會帶動家庭財富縮水及消費萎縮，將金融市場危機傳導至實體經濟。美股&nbsp;12&nbsp;月&nbsp;10&nbsp;日全面重挫，道瓊工業指數下跌逾&nbsp;1,500&nbsp;點，"
         },
         {
-          "title": "廚餘養豬明年起全面禁止！台灣每戶年丟106個便當？山林水用廚餘發電",
-          "link": "https://www.gvm.com.tw/article/135445",
-          "published": "2026-12-19T09:30:00",
-          "summary": "廚餘養豬將在2026年底正式退場，全台每年52萬噸廚餘也迎來新的資源化契機。「山林水」讓廚餘發電，透過技術升級與擴廠，將廚餘轉化為綠電、肥料及有價油脂，開拓循環經濟商機。環境部與RE-THINK重新思考12月3日共同發布《2026台灣家庭剩食行為研究》，指出台灣每戶家庭平均每年丟棄53公斤食物，相當於106個便當，損失超過1萬元。隨著全國廚餘養豬轉型期限將於今年12月31日屆滿，除了從源頭減少食物"
+          "title": "蘋果、SK-II的經營智慧：不把產品賣給所有人，而是「這樣做」",
+          "link": "https://www.gvm.com.tw/article/135444",
+          "published": "2026-12-20T12:36:00",
+          "summary": "品牌最煎熬的一哩路就是做取捨，尤其是捨棄，要捨到什麼程度？要將資源全部集中到哪個核心？考驗著領導人的高度與耐力。在資訊氾濫的現代，你的銷售對象要鎖定所有人，也不是不行，但要考量自己的資源，就算是蘋果、SK-II這樣的國際大公司也是如此。如果沒有清楚的目標對象，就會像「父子騎驢」，落得兩頭空的窘境。（本文節錄自《你真的有看見自己的價值嗎？》一書，作者：黃麗燕（瑪格麗特）／先覺出版。）這些年來，不管是"
         },
         {
-          "title": "聽到心冷！老後會無預警離婚的夫妻，最常說的6句話",
-          "link": "https://www.gvm.com.tw/article/135435",
-          "published": "2026-12-19T07:25:00",
-          "summary": "62歲的莎拉（化名）與66歲的雅各（化名）曾擁有35年的婚姻，但是在3年前，雅各無預警提離婚，就此兩人分開。莎拉一直認為，是他死不肯承認自己有外遇，接受伴侶諮商、再加上他被周遭已離婚男性朋友帶動，才會主動分手。但雅各卻把離婚歸因於長年承受莎拉對他的不尊重，像是一次過節發現老婆沒送禮，詢問後得到的回答，讓他心冷。根據以色列海法大學學者近期訪談數十位熟齡離婚者，對同一段婚姻的記憶，拼湊出兩人無法走下去"
+          "title": "AI愈聰明，孩子愈不能只會考試！教育專家：真正拉開差距的「10種能力」",
+          "link": "https://www.gvm.com.tw/article/135436",
+          "published": "2026-12-20T12:35:00",
+          "summary": "12至18歲，是孩子開始自己思考、選擇與實踐的重要階段。這六年間，看似零散的生活經驗，都在悄悄累積──他會慢慢形成自己的問題意識，學會主動採取行動，也能把一次次經驗，轉化成自己的判斷。真正的聰明，正在從會「答題」，走向會「找到自己的問題」，而這些能力，很難到了高中階段才臨時補上。（本文節錄自《12歲起，養出名校要的真本事》一書，作者：孫辰洋／方舟文化出版，以下為摘文。）分析一萬份就讀動機，所整理出"
         },
         {
-          "title": "「新病毒」爆發？咳到肺痛、皮膚像被燙傷，疾管署揭真相：多種病原流行",
-          "link": "https://www.gvm.com.tw/article/135439",
-          "published": "2026-12-19T07:00:00",
-          "summary": "近日社群平台 Threads 出現不少民眾關於「感染新病毒」的討論，表示自己染病後，全身痠痛、皮膚感覺像被燙傷一樣，碰一下就痛！且咳嗽咳到肺很痛，加上上吐下瀉、一下低燒一下高燒，讓網友大呼吃不消；呼籲大家出門戴好口罩、備好酒精、做好防護。疾管署澄清未偵測到新病毒，目前為多種呼吸道病原體同時流行，請民眾勿過度恐慌，但也呼籲若出現７危險徵兆務必儘速就醫。第三方代碼 - 1Threads瘋傳「新病毒」皮"
+          "title": "日本人為何熱衷茶道？不只喝茶，500年文化更培養出「這件事」",
+          "link": "https://www.gvm.com.tw/article/135418",
+          "published": "2026-12-20T12:31:00",
+          "summary": "日本人早在五百年前就開始致力傳承茶道，將其視為人與人之間、心靈與心靈彼此相遇並深度共鳴的「高度社交」。古代武將常透過茶事，了解對方資質；現代政治家、企業高層則是在工作之餘練習茶道、精進自我人格，並在茶事茶會場合鑑識他人。與茶道相關的坐禪，也未曾因為文明與科學的進步而中斷。（本文節錄自《侘茶》一書，作者：岡本浩一／一卷文化出版。）喝茶是臺灣與日本共通的重要飲食文化之一，在外交場合或一般宴席，必定會以"
+        },
+        {
+          "title": "乏人問津的魚「改個名」竟賣到缺貨？改變人類的行為科學「蒼蠅法則」",
+          "link": "https://www.gvm.com.tw/article/135415",
+          "published": "2026-12-20T12:27:00",
+          "summary": "為什麼講道理、給獎勵，甚至發脾氣，都無法徹底改變一個人？因為人類大部分行為都不是靠「理性思考」決定，而是由「潛意識與環境」驅動。從商品陳列、路上標語、企業廣告、國家政策……商人和政客透過各種訊息影響我們的判斷，讓我們心甘情願改變行為卻渾然不覺。而「蒼蠅效應」就是被精心設計，用來操控人們行為的引導技巧。（本文節錄自《蒼蠅法則》一書，作者：伊娃．凡登布魯克，提姆．登海爾／平安文化出版。）大問題，小解方"
         }
       ]
     },
@@ -53,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "高雄減碳從社區做起2-1》673里年減碳47.5萬噸抵3740座中央公園 - 自由時報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ltn.com.tw/news/life/breakingnews/5674485&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2NXLZ4zE-59RtU5qb_hpAS",
-          "published": "2026-12-20T04:03:48+00:00",
-          "summary": "... 淨零學院開辦「社區氣候大使課程」，導入氣候變遷、淨零轉型等課程，搭配實地參訪與社區實作，培訓35名社區氣候大使。"
+          "title": "尼泊爾洪災悲劇調查：政府拒絕外援，中國拒絕共享數據",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://cn.nytimes.com/asia-pacific/20261221/nepal-floods-rescue-china/zh-hant/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw250KVSKWtPaSdE_1khrKwK",
+          "published": "2026-12-21T05:50:16+00:00",
+          "summary": "8月下旬，一塊冰川冰岩從喜馬拉雅山墜落，在尼泊爾引發造成數千人死亡的山洪暴發，美國方面隨即致電尼泊爾政府，提出協助搜救。歐洲國家和其他亞洲國家也&nbsp;..."
         },
         {
-          "title": "中日韓環境部長會議橫濱召開日韓同意加強雙邊合作",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://hk.on.cc/hk/bkn/cnt/intnews/20261220/bkn-20261220100032287-1220_00992_001.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2Vu45pLs21wvZG6bh2twY2",
-          "published": "2026-12-20T03:23:54+00:00",
-          "summary": "中日韓環境部長會議上周六（19日）至周日（20日）在日本橫濱市舉行，日本環境大臣笹川博義與南韓氣候能源環境部長官金星煥上..."
+          "title": "從發證書到輔導陪跑臺中經發局領航<b>淨零</b>轉型串聯低碳商場與供應鏈共好 - 遠見雜誌",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.gvm.com.tw/article/135413&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1zNkDFee287HCyIVFtDV_x",
+          "published": "2026-12-21T05:47:46+00:00",
+          "summary": "以漢神洲際為例，開幕前就斥資建置可視化能源管理系統，透過中控室即時監控空調、冰水主機與照明，地下停車場甚至可以做到「無車區域暫不開燈、離峰自動調暗」。"
         },
         {
-          "title": "人人開窗就見3棵！樹木列公共基礎設施政府推「3-30-300法則」",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://fuhouse.setn.com/news/1958621&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2nQIaC8KWOgJVtFFGx12Gf",
-          "published": "2026-12-20T03:10:19+00:00",
-          "summary": "內政部國土管理署表示，是為了因應氣候變遷、減緩都市熱島效應及減少碳排放，並透過跨部會合作完善都市林法規與管理機制。 根據國土署114年統計，六都都市計&nbsp;..."
+          "title": "創10年新高AI綠領年增逾7成、行政轉ESG專管薪資高近2成 - 環境部新聞專區",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2usb8WeIWD6hj9llkdnAHv",
+          "published": "2026-12-21T05:30:12+00:00",
+          "summary": "環境部淨零綠領人才企業認同專區已於2026 年6 月上線，加入企業承諾優先面試取得合格證明且符合招募條件的求職者，民眾可至專區了解認同企業及綠領工作機會。 綠&nbsp;..."
         },
         {
-          "title": "雙北看過來！中央將樹木列為公共基礎設施 - 鏡週刊",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mirrormedia.mg/external/setn_1958599&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2Gdt1vDC178EXhvCBKG7VQ",
-          "published": "2026-12-20T02:53:06+00:00",
-          "summary": "國土署表示，為因應氣候變遷、減緩都市熱島效應及減少碳排放，依據賴清德總統指示，政府已將「國土綠蔭」提升為國家級韌性基礎建設，行政院並於今 年5 月成立「&nbsp;..."
+          "title": "企業辦訓再加碼！勞動部AI與<b>淨零</b>課程補助最高80%，大人提申請延至9月30日一次看 - 風傳媒",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.storm.mg/article/11192892&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1d78PPFwl-_tPSEgMtvfgM",
+          "published": "2026-12-21T04:22:34+00:00",
+          "summary": "企業規劃員工AI與淨零碳排培訓，符合條件者現在能申請更高比率的補助。勞動部日前修正發布「企業人力資源提升計畫」（簡稱大人提計畫）及「小型企業人力提升&nbsp;..."
         },
         {
-          "title": "企鵝便便透露<b>氣候變遷</b>線索 - 人間福報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.merit-times.com.tw/NewsPage.aspx%3Funid%3D948838&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0QBgKmukje7HUYDiN3HXlH",
-          "published": "2026-12-20T01:31:12+00:00",
-          "summary": "美國克萊姆森大學、加州大學聖克魯茲分校、美國國家航空暨太空總署（NASA）等機構，分析1984到2013年衛星影像，觀察南極逾100處阿德利企鵝（Adélie penguin）&nbsp;..."
+          "title": "桃竹苗分署助攻企業培育AI、<b>淨零</b>人才外部訓練補助加碼最高80% | 記者新聞網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://newsdaily.tw/news/fahk707mp9s&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0d9wakQunmtPLG8FH3cDIN",
+          "published": "2026-12-21T04:18:51+00:00",
+          "summary": "勞動部日前修正發布「企業人力資源提升計畫」（大人提計畫）及「小型企業人力提升計畫」（小人提計畫），加碼支持企業培育AI、淨零等關鍵人才，&nbsp;..."
         },
         {
-          "title": "韓國取經台灣<b>淨零</b>建築建研所攜手睿田能源推動立面光電實證 - 蕃新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://n.yam.com/Article/20261219919461&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw37dAQ2XqjK0abZh5Qaw1Cq",
-          "published": "2026-12-20T00:52:35+00:00",
-          "summary": "... 氣候變遷大會（COP31）加速既有建築改造的倡議。 D570d7e254cc8fdf95c1b41c0962194d. 總統賴清德日前於國家氣候變遷對策委員會指出，近零碳建築轉型應優先從&nbsp;..."
+          "title": "G20峰會｜高市早苗大合照「被消失」被譏「忍者首相」 據報日方曾要求讓高市坐習近平附近| am730",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.am730.com.hk/%25E5%259C%258B%25E9%259A%259B/1070299/g20%25E5%25B3%25B0%25E6%259C%2583-%25E9%25AB%2598%25E5%25B8%2582%25E6%2597%25A9%25E8%258B%2597%25E5%25A4%25A7%25E5%2590%2588%25E7%2585%25A7-%25E8%25A2%25AB%25E6%25B6%2588%25E5%25A4%25B1-%25E8%25A2%25AB%25E8%25AD%258F-%25E5%25BF%258D%25E8%2580%2585%25E9%25A6%2596%25E7%259B%25B8-%25E6%2593%259A%25E5%25A0%25B1%25E6%2597%25A5%25E6%2596%25B9%25E6%259B%25BE%25E8%25A6%2581%25E6%25B1%2582%25E8%25AE%2593%25E9%25AB%2598%25E5%25B8%2582%25E5%259D%2590%25E7%25BF%2592%25E8%25BF%2591%25E5%25B9%25B3%25E9%2599%2584%25E8%25BF%2591&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3K_Te6xopcrXsPym7NO6bn",
+          "published": "2026-12-21T04:08:38+00:00",
+          "summary": "ESG綠色發展及碳中和大獎 &middot; 真生活至尊品牌大獎 &middot; 全港中學學界品牌IP王爭霸 ... G20峰會｜兩天會議結束會後宣言首次無提氣候變化俄 &middot; 二十國集團&nbsp;..."
         }
       ]
     }
