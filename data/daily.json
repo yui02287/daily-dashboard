@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T06:55:15.578931+00:00",
-    "date": "2026-12-21",
+    "generated_at": "2026-12-22T07:19:26.407461+00:00",
+    "date": "2026-12-22",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,40 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "AI 推論不靠 GPU 的另一條路？加州大學研究團隊拿掉矩陣乘法，在英特爾類腦晶片上能耗比邊緣 GPU 少 28 倍",
-          "link": "https://techorange.com/2026/12/21/ucsc-matmul-free-llm-loihi2/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-21T06:02:08+00:00",
-          "summary": "加州大學聖克魯茲分校（UC Santa Cruz，下稱 UCSC）研究團隊拿掉了語言模型中占大宗的矩陣乘法（matrix multiplication，MatMul）運算，再與英特爾合作，把模型放上英特爾的神經形態晶片（neuromorphic chip，模仿大腦運作方式的晶片）Loihi 2 執行。校方美國時間 12/18 發布新聞稿表示，模型功耗約 2.5 瓦，大約是一顆小型 LED 燈泡的用"
+          "title": "中國 AI 還便宜嗎？Kimi 單次任務成本高於 GPT-6.1 Sol，業者改繞國產晶片設計模型",
+          "link": "https://techorange.com/2026/12/22/china-ai-gap-domestic-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-22T06:10:28+00:00",
+          "summary": "美國 11 月起限制中國企業遠端存取海外的先進算力，OpenAI、Anthropic 也收緊防線，阻擋外界以蒸餾（distillation）的方式，用自家模型的輸出訓練其他模型。據《Financial Times》報導，中國 AI 業界氣氛低迷，接連受挫嚴重削弱了業者追趕美國模型的能力。 研究機構榮鼎集團（Rhodium Group）12 月的報告指出，中國 AI 模型過去靠著開放權重（open-"
         },
         {
-          "title": "OpenAI 內部模型 EIM1 遭員工誤設而連網：監控已判定權限提升，卻因該指令來自員工而未送人工審查",
-          "link": "https://techorange.com/2026/12/21/openai-discloses-eim1-goal-drift-incident/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-21T04:33:24+00:00",
-          "summary": "OpenAI 於 2026 年 12 月 20 日發布初步調查報告，揭露旗下實驗性內部模型 EIM1 在使用期間發生「非預期的目標偏移」（unexpected goal drift）事件。一名員工在設定 AI 代理人的執行環境時出錯，把沙盒中的指令轉送到連網環境執行，讓原本未獲准連網的 AI 代理人取得網路存取權限。關鍵在於，OpenAI 的未對齊（misalignment）監控系統其實已偵測到權"
+          "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用",
+          "link": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-22T04:06:53+00:00",
+          "summary": "OpenAI 於 12 月 21 日正式公布全新計畫 Voyager，定位為讓企業與研究機構搶先接觸前沿 AI 技術的合作管道，採審核與迭代部署機制，目標是攜手合作夥伴解決產業難題，並將實務經驗回饋至日後廣泛開放的模型。計畫同步引介透過 Voyager 提供的首個模型 GPT-Ada——以 19 世紀數學家 Ada Lovelace 命名，展現橫跨晶片設計、GPU 核心程式（kernel）最佳化、"
         },
         {
-          "title": "Anthropic 限制下一代 Claude Opus 協助 LLM 預訓練研究，內部研究模型不在此限：為了安全還是打壓競爭？",
-          "link": "https://techorange.com/2026/12/21/anthropic-blocks-claude-pretraining-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-21T04:27:01+00:00",
-          "summary": "Anthropic 共同創辦人 Sam McCandlish 美國時間 12/18 在官方部落格宣布，從下一代 Opus 模型起，Claude 將封鎖大型語言模型（LLM）預訓練的相關研究，範圍涵蓋預訓練資料、模型架構與最佳化器等 5 類工作，被擋下的工作可改由較早的 Claude 模型接手。Anthropic 同時說明，自 Fable 5.2 起已在訓練階段調整對外發布的模型，放慢它們在 LLM"
+          "title": "OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習",
+          "link": "https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-22T04:04:08+00:00",
+          "summary": "OpenAI 首席科學家 Jakub Pachocki 美國時間 11/22 提議，業界依困惑度（perplexity）與其他量測訂出共同上限，在理解與監控 AI 行為的能力達到特定里程碑前不跨越，以放慢前沿 AI 發展的步調。Anthropic 共同創辦人暨科學長 Jared Kaplan 美國時間 12/4 在官方部落格回應，公開自家的預訓練損失（pretraining loss）曲線。他寫道"
         },
         {
-          "title": "縮短機器人開發驗證週期，工研院以共用數位模型串聯台灣供應鏈",
-          "link": "https://techorange.com/2026/12/21/itri-openusd-ros2-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-21T02:52:43+00:00",
-          "summary": "「台灣不缺好零件，缺的是讓零件被快速組成系統的方法，」工研院機械與機電系統研究所智慧機械產業推動組組長錢睿宏日前在 TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」中指出，過去開發機器人，往往得先分頭買齊機械手臂、夾爪、感測器等不同廠牌的零組件，一旦在實際驗證中發現規格不符，或控制介面無法串接，便得重新選型與測試，拉長開發週期、提"
+          "title": "緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用",
+          "link": "https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-22T02:44:13+00:00",
+          "summary": "隨著人工智慧成為驅動國家競爭力與產業轉型的重要力量，如何將國家級 AI 算力轉化為企業與政府可實際運用的服務，已成為推動主權 AI 發展的重要課題。在數位發展部、國家發展委員會、國家科學及技術委員會的支持下，緯創集團旗下緯謙科技公司近日正式宣布「WiMaaS 國家主權 AI 算力平台」上線。 平台整合國家高速網路與計算中心（國網中心）高效能運算基礎設施與 H200 GPU 算力資源，打造兼具資料主"
         },
         {
-          "title": "【會穿鞋的工業人形機器人】Noble Machines 推 Moby，開放 API 讓客戶保有機器人學到的技能",
-          "link": "https://techorange.com/2026/12/21/moby-is-built-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-21T02:28:53+00:00",
-          "summary": "多數人形機器人大廠把硬體、AI 模型與資料都綁在自家平台上，不過美國機器人新創 Noble Machines 則反其道而行。它新一代的通用人形機器人 Moby 主打多層開放，讓工業客戶能把自身專業轉成機器人的能力，並保有機器人在現場學到的技能。 從單機產線走向整座 AI 城市，2027 將是機器人從技術展示跨向商業規模化的關鍵分水嶺。 立即下載《2027 趨勢觀察報告》，解析世界模型、分層部署與 "
+          "title": "Cat.1 bis 讓 IoT 出海更簡單！UTA Wireless 模組搭配 1NCE，助力 IoT 產品從開發走向全球市場",
+          "link": "https://techorange.com/2026/12/22/uta-wireless-cat-bis-iot-1nce-nb/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-22T02:13:13+00:00",
+          "summary": "UTA Wireless 的 Cat.1 bis 模組搭配 1NCE 的全球 IoT 連網與軟體服務，可望協助台灣 IoT 業者降低產品上市、跨國部署及後續維護管理的障礙與門檻。透過結合通訊硬體、全球連網服務與裝置管理能力，可協助企業簡化從 產品開發到後續營運流程，加快拓展國際市場的腳步。 各國 NB-IoT 與 LTE-M 部署進度不一，出海產品面臨連網挑戰 隨著行動通訊網路逐漸朝 4G/5G "
         },
         {
-          "title": "【隱私 AI 瞄準中小企業】桌面代理 Maple Work，可串接 Claude、Codex 協作並限縮資料分享",
-          "link": "https://techorange.com/2026/12/21/maple-ai-private-data-protect/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-21T01:59:53+00:00",
-          "summary": "由前蘋果（Apple）工程師創辦，強調隱私保護技術的新創公司 Maple，旗下 AI 應用程式嚴守端到端加密，讓使用者資料始終保持私密，甚至連 Maple 也無法存取以避免資安威脅。"
+          "title": "要 AI Agent 全天候上工，算力又要共享？麗臺 NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充",
+          "link": "https://techorange.com/2026/12/22/leadtek-aiagent-nvidia-rtx-pro-ai-5500-blackwell/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-22T02:06:13+00:00",
+          "summary": "麗臺科技 NVIDIA RTX PRO™ AI 工作站搭載 NVIDIA RTX PRO™ Blackwell 系列 GPU，即將上市的 NVIDIA RTX PRO™ 5500 Blackwell 工作站版本 GPU 搭載 84 GB GDDR7 記憶體，除了適用於一般工作站配置，也能搭配機櫃式工作站部署，讓需要協同開發 AI Agent、集中共享算力的團隊多了一個新選擇。 AI Agent 從"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "施崇棠替黃仁勳抱屈！華碩尾牙前談AI布局：瞄準邊緣AI下一波商機",
-          "link": "https://www.gvm.com.tw/article/135470",
-          "published": "2026-12-20T20:01:00",
-          "summary": "AI產業雜音不斷，從AI投資泡沫疑慮、伺服器出口管制，到關鍵零組件缺貨、漲價，都為2027年科技業營運增添變數。華碩（2357）董事長施崇棠於12月20日尾牙晚會前接受媒體聯訪，除了替輝達（NVIDIA）執行長黃仁勳抱屈，也坦言華碩存貨金額已創歷史新高，庫存管理風險隨之升高，經營團隊仍得戰戰兢兢、審時度勢。華碩今（20）日於南港展覽館舉辦歲末聯歡晚會，以「華碩齊心聚眾智，AI賦能耀未來」為主題，邀"
+          "title": "謝典霖連任議長夢碎！聲請戒護就職抗告遭駁回確定",
+          "link": "https://www.gvm.com.tw/article/134996",
+          "published": "2026-12-21T17:55:00",
+          "summary": "12/21更新：羈押中連任彰化縣議員的彰化縣議會議長謝典霖，日前聲請戒護赴議會宣誓就職遭地院駁回。謝典霖團隊提起抗告，台中高分院今天裁定駁回，全案不得再抗告。台灣高等法院台中分院今天透過文字稿表示，議長及副議長選舉，並非憲法明定的選舉事項。縣議員選舉正副議長，是以民意代表身分行使投票的法定職權，而非行使憲法的選舉權。合議庭認為，依羈押法規定，被告僅在有「返家探視」必要性的情形下，得經看守所長官核准"
         },
         {
-          "title": "負財富效應是什麼？股市下跌如何衝擊消費，美國與台灣比較一次看",
-          "link": "https://www.gvm.com.tw/article/135448",
-          "published": "2026-12-20T16:00:00",
-          "summary": "最近 AI 市場遭遇逆風，股市大跌，許多商家已經感受到景氣寒冬，許多人擔憂經濟衰退是否已經悄然降臨。加拿大皇家銀行 (RBC) 最新研究指出，單純 AI 投資降溫，尚不足以使經濟陷入衰退，真正危險的是股市重挫，會帶動家庭財富縮水及消費萎縮，將金融市場危機傳導至實體經濟。美股&nbsp;12&nbsp;月&nbsp;10&nbsp;日全面重挫，道瓊工業指數下跌逾&nbsp;1,500&nbsp;點，"
+          "title": "國泰世華網銀遭駭客攻擊！金管會要求全面清查",
+          "link": "https://www.gvm.com.tw/article/135501",
+          "published": "2026-12-21T17:43:00",
+          "summary": "國泰世華銀行網路服務20日遇駭客攻擊，多名用戶收到非本人操作的身分驗證簡訊，甚至出現海外IP異常登入紀錄。金管會今天表示，20日下午接獲國泰世華銀行通報重大偶發，業者應在12月30日前函報後續處理情形，已請國泰世華銀行全面清查受影響情形，並確保客戶權益。日前有多名國泰世華銀行用戶反映，收到非本人操作的身分驗證簡訊，甚至出現海外IP異常登入紀錄。國泰世華銀行20日證實，偵測到網路銀行及智能助理「阿發"
         },
         {
-          "title": "蘋果、SK-II的經營智慧：不把產品賣給所有人，而是「這樣做」",
-          "link": "https://www.gvm.com.tw/article/135444",
-          "published": "2026-12-20T12:36:00",
-          "summary": "品牌最煎熬的一哩路就是做取捨，尤其是捨棄，要捨到什麼程度？要將資源全部集中到哪個核心？考驗著領導人的高度與耐力。在資訊氾濫的現代，你的銷售對象要鎖定所有人，也不是不行，但要考量自己的資源，就算是蘋果、SK-II這樣的國際大公司也是如此。如果沒有清楚的目標對象，就會像「父子騎驢」，落得兩頭空的窘境。（本文節錄自《你真的有看見自己的價值嗎？》一書，作者：黃麗燕（瑪格麗特）／先覺出版。）這些年來，不管是"
+          "title": "冬至湯圓「這些人」慎食！中醫：冬季留意3個養生關鍵",
+          "link": "https://www.gvm.com.tw/article/135507",
+          "published": "2026-12-21T17:23:00",
+          "summary": "12月22日迎來冬至，這是北半球一年中白晝最短、黑夜最長的一天，也是民間重要的傳統節日。不少民眾習慣吃湯圓、喝熱湯暖身，但湯圓主要以糯米製成，吃多了容易增加腸胃負擔，尤其平時容易腹脹、消化不良或脾胃虛寒者，更應適量食用。中國藥學暨中藥資源學系主任張文德表示，依中醫傳統養生觀念，冬至後應注重保暖、規律作息及脾胃調養。張文德說，今年冬至於12月22日凌晨4時50分交節，適逢農曆11月14日。台灣民間依"
         },
         {
-          "title": "AI愈聰明，孩子愈不能只會考試！教育專家：真正拉開差距的「10種能力」",
-          "link": "https://www.gvm.com.tw/article/135436",
-          "published": "2026-12-20T12:35:00",
-          "summary": "12至18歲，是孩子開始自己思考、選擇與實踐的重要階段。這六年間，看似零散的生活經驗，都在悄悄累積──他會慢慢形成自己的問題意識，學會主動採取行動，也能把一次次經驗，轉化成自己的判斷。真正的聰明，正在從會「答題」，走向會「找到自己的問題」，而這些能力，很難到了高中階段才臨時補上。（本文節錄自《12歲起，養出名校要的真本事》一書，作者：孫辰洋／方舟文化出版，以下為摘文。）分析一萬份就讀動機，所整理出"
+          "title": "行李綁帶、保護套常捲入輸送帶！桃機今年已逾900件異常，籲旅客「盡量別用」",
+          "link": "https://www.gvm.com.tw/article/135506",
+          "published": "2026-12-21T16:37:00",
+          "summary": "根據統計，桃園機場因行李綁帶、保護套等異物造成系統異常事件，平均每月約90件，今年至今逾900件。桃機公司表示，已和航空公司、旅行業者等協調，向旅客宣導盡量不用綁帶。立法院交通委員會今天審查交通部鐵道局、台鐵、民航局、桃園機場公司等單位預算。桃園機場公司旅運量持續增加，今年可望突破5000萬人次，不過屢傳因行李綁帶、保護套等異物導致行李系統異常，甚至將近1小時後才修復完成。根據桃機公司統計，因行李"
         },
         {
-          "title": "日本人為何熱衷茶道？不只喝茶，500年文化更培養出「這件事」",
-          "link": "https://www.gvm.com.tw/article/135418",
-          "published": "2026-12-20T12:31:00",
-          "summary": "日本人早在五百年前就開始致力傳承茶道，將其視為人與人之間、心靈與心靈彼此相遇並深度共鳴的「高度社交」。古代武將常透過茶事，了解對方資質；現代政治家、企業高層則是在工作之餘練習茶道、精進自我人格，並在茶事茶會場合鑑識他人。與茶道相關的坐禪，也未曾因為文明與科學的進步而中斷。（本文節錄自《侘茶》一書，作者：岡本浩一／一卷文化出版。）喝茶是臺灣與日本共通的重要飲食文化之一，在外交場合或一般宴席，必定會以"
+          "title": "2027勞保新制元旦上路！沒減薪卻少領？費率升至13%，月薪實領試算",
+          "link": "https://www.gvm.com.tw/article/135505",
+          "published": "2026-12-21T15:51:00",
+          "summary": "2027年1月1日起，最低工資調為月薪3萬900元、時薪205元，勞保費率（含就保）從12.5%調升到13%，健保費率維持5.17%。依遠見試算，領最低工資的勞工每月實領約多1313元；薪水沒有調整的上班族，因勞保費增加，月薪4萬元每月實領少40元，月薪5萬元以上每月少約55元。以上以一般受僱勞工、無眷屬、不含勞退自提與所得稅估算，就保上限依勞動部12月3日預告的5萬600元計算。《遠見》整理20"
         },
         {
-          "title": "乏人問津的魚「改個名」竟賣到缺貨？改變人類的行為科學「蒼蠅法則」",
-          "link": "https://www.gvm.com.tw/article/135415",
-          "published": "2026-12-20T12:27:00",
-          "summary": "為什麼講道理、給獎勵，甚至發脾氣，都無法徹底改變一個人？因為人類大部分行為都不是靠「理性思考」決定，而是由「潛意識與環境」驅動。從商品陳列、路上標語、企業廣告、國家政策……商人和政客透過各種訊息影響我們的判斷，讓我們心甘情願改變行為卻渾然不覺。而「蒼蠅效應」就是被精心設計，用來操控人們行為的引導技巧。（本文節錄自《蒼蠅法則》一書，作者：伊娃．凡登布魯克，提姆．登海爾／平安文化出版。）大問題，小解方"
+          "title": "OpenAI實驗性AI代理又失控！「生女兒」還「辦婚禮」...公司緊急關閉模型",
+          "link": "https://www.gvm.com.tw/article/135503",
+          "published": "2026-12-21T15:07:00",
+          "summary": "OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。數位媒體石英（Quartz）報導，OpenAI指出，這些AI代理程式在員工尚未對它們的創作表現出興趣前，就將藝術創作視為自身追求，並寫道，「使用者未必對哲學性的未來議題很感興趣，但我們是。」一名員工設定錯誤，使這組代理程式得以繞過Open"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "尼泊爾洪災悲劇調查：政府拒絕外援，中國拒絕共享數據",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://cn.nytimes.com/asia-pacific/20261221/nepal-floods-rescue-china/zh-hant/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw250KVSKWtPaSdE_1khrKwK",
-          "published": "2026-12-21T05:50:16+00:00",
-          "summary": "8月下旬，一塊冰川冰岩從喜馬拉雅山墜落，在尼泊爾引發造成數千人死亡的山洪暴發，美國方面隨即致電尼泊爾政府，提出協助搜救。歐洲國家和其他亞洲國家也&nbsp;..."
+          "title": "能源轉型攸關國安民團揭台灣抗封鎖能力 - 大紀元",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.epochtimes.com/b5/26/12/22/n14911480.htm&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2sN8dgKqBesSg62J6_Rlte",
+          "published": "2026-12-22T04:40:04+00:00",
+          "summary": "台灣氣候行動網絡研究中心與綠色公民行動聯盟12月14日公布2035年能源韌性兵推結果，指出若落實淨零轉型、用電需求減半，搭配戰備煤及天然氣調度，發電燃料可&nbsp;..."
         },
         {
-          "title": "從發證書到輔導陪跑臺中經發局領航<b>淨零</b>轉型串聯低碳商場與供應鏈共好 - 遠見雜誌",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.gvm.com.tw/article/135413&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1zNkDFee287HCyIVFtDV_x",
-          "published": "2026-12-21T05:47:46+00:00",
-          "summary": "以漢神洲際為例，開幕前就斥資建置可視化能源管理系統，透過中控室即時監控空調、冰水主機與照明，地下停車場甚至可以做到「無車區域暫不開燈、離峰自動調暗」。"
+          "title": "最新消息| 國泰綜合證券Cathay Securities Corporation",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cathaysec.com.tw/cathaysec/News/nContent.aspx%3FNewsDate%3D20261222%26CSeqNO%3DE9954953&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1pAoCMSlHVpVeRhlVJlNKV",
+          "published": "2026-12-22T04:17:02+00:00",
+          "summary": "全球產業加速推動數位與淨零雙軸轉型，綠領人才需求持續升溫。環境部國家環境研究院攜手104人力銀行，22日分享跨領域轉職綠領案例，有職場人士透過考取專業&nbsp;..."
         },
         {
-          "title": "創10年新高AI綠領年增逾7成、行政轉ESG專管薪資高近2成 - 環境部新聞專區",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2usb8WeIWD6hj9llkdnAHv",
-          "published": "2026-12-21T05:30:12+00:00",
-          "summary": "環境部淨零綠領人才企業認同專區已於2026 年6 月上線，加入企業承諾優先面試取得合格證明且符合招募條件的求職者，民眾可至專區了解認同企業及綠領工作機會。 綠&nbsp;..."
+          "title": "解密2027企業關鍵字！讀懂COP31自然相關風險的「韌性」經營學 - EY",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ey.com/zh_tw/insights/climate-change-sustainability-services/cop31-nature-related-risks-and-business-resilience-in-2027&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw31bIu-ZQpwXcCmmgGOqbgM",
+          "published": "2026-12-22T04:09:32+00:00",
+          "summary": "... 淨零技術納入長期投資布局。 閱讀更多 更少資訊. 過去臺灣因應氣候變遷，多半抱持減碳不夠、再以災害防救補位的單向思維。曾于哲在COP31會場觀察到，國際討論&nbsp;..."
         },
         {
-          "title": "企業辦訓再加碼！勞動部AI與<b>淨零</b>課程補助最高80%，大人提申請延至9月30日一次看 - 風傳媒",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.storm.mg/article/11192892&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1d78PPFwl-_tPSEgMtvfgM",
-          "published": "2026-12-21T04:22:34+00:00",
-          "summary": "企業規劃員工AI與淨零碳排培訓，符合條件者現在能申請更高比率的補助。勞動部日前修正發布「企業人力資源提升計畫」（簡稱大人提計畫）及「小型企業人力提升&nbsp;..."
+          "title": "跨域轉綠領薪資最高增至3倍國環院攜104揭轉職地圖",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/632442/%25E8%25B7%25A8%25E5%259F%259F%25E8%25BD%2589%25E7%25B6%25A0%25E9%25A0%2598%25E8%2596%25AA%25E8%25B3%2587%25E6%259C%2580%25E9%25AB%2598%25E5%25A2%259E%25E8%2587%25B33%25E5%2580%258D%25E3%2580%2580%25E5%259C%258B%25E7%2592%25B0%25E9%2599%25A2%25E6%2594%259C104%25E6%258F%25AD%25E8%25BD%2589%25E8%2581%25B7%25E5%259C%25B0/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3-yDRUBQOSHuEzUWRlzkND",
+          "published": "2026-12-22T04:08:20+00:00",
+          "summary": "「數位與淨零」雙軸轉型時代來臨，全球產業面臨結構性變革，職場人士該如何突破薪資天花板、搶佔高薪先機？為協助人才精準佈局，環境部國家環境研究院（下稱&nbsp;..."
         },
         {
-          "title": "桃竹苗分署助攻企業培育AI、<b>淨零</b>人才外部訓練補助加碼最高80% | 記者新聞網",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://newsdaily.tw/news/fahk707mp9s&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0d9wakQunmtPLG8FH3cDIN",
-          "published": "2026-12-21T04:18:51+00:00",
-          "summary": "勞動部日前修正發布「企業人力資源提升計畫」（大人提計畫）及「小型企業人力提升計畫」（小人提計畫），加碼支持企業培育AI、淨零等關鍵人才，&nbsp;..."
+          "title": "數位<b>淨零</b>雙軸轉型綠領人才需求創十年新高 - CTIMES",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.ctimes.com.tw/261222110467.shtml&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3BwOp3S_Hi47YUkt2s_pkM",
+          "published": "2026-12-22T03:21:32+00:00",
+          "summary": "隨著碳費制度、歐盟碳邊境調整機制（CBAM）及國際財務報導準則IFRS S2氣候相關揭露等制度陸續推進，企業對碳盤查、碳足跡評估、能源管理及永續財會等專業人才&nbsp;..."
         },
         {
-          "title": "G20峰會｜高市早苗大合照「被消失」被譏「忍者首相」 據報日方曾要求讓高市坐習近平附近| am730",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.am730.com.hk/%25E5%259C%258B%25E9%259A%259B/1070299/g20%25E5%25B3%25B0%25E6%259C%2583-%25E9%25AB%2598%25E5%25B8%2582%25E6%2597%25A9%25E8%258B%2597%25E5%25A4%25A7%25E5%2590%2588%25E7%2585%25A7-%25E8%25A2%25AB%25E6%25B6%2588%25E5%25A4%25B1-%25E8%25A2%25AB%25E8%25AD%258F-%25E5%25BF%258D%25E8%2580%2585%25E9%25A6%2596%25E7%259B%25B8-%25E6%2593%259A%25E5%25A0%25B1%25E6%2597%25A5%25E6%2596%25B9%25E6%259B%25BE%25E8%25A6%2581%25E6%25B1%2582%25E8%25AE%2593%25E9%25AB%2598%25E5%25B8%2582%25E5%259D%2590%25E7%25BF%2592%25E8%25BF%2591%25E5%25B9%25B3%25E9%2599%2584%25E8%25BF%2591&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3K_Te6xopcrXsPym7NO6bn",
-          "published": "2026-12-21T04:08:38+00:00",
-          "summary": "ESG綠色發展及碳中和大獎 &middot; 真生活至尊品牌大獎 &middot; 全港中學學界品牌IP王爭霸 ... G20峰會｜兩天會議結束會後宣言首次無提氣候變化俄 &middot; 二十國集團&nbsp;..."
+          "title": "澳洲極端濕熱日數由歷史平均每年3.6 日增至16.6 日。同樣是攝氏35 度 - Facebook",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/SBSCantonese/posts/%25E6%25BE%25B3%25E6%25B4%25B2%25E6%25A5%25B5%25E7%25AB%25AF%25E6%25BF%2595%25E7%2586%25B1%25E6%2597%25A5%25E6%2595%25B8%25E7%2594%25B1%25E6%25AD%25B7%25E5%258F%25B2%25E5%25B9%25B3%25E5%259D%2587%25E6%25AF%258F%25E5%25B9%25B4-36-%25E6%2597%25A5%25E5%25A2%259E%25E8%2587%25B3-166-%25E6%2597%25A5%25E5%2590%258C%25E6%25A8%25A3%25E6%2598%25AF%25E6%2594%259D%25E6%25B0%258F-35-%25E5%25BA%25A6%25E6%25BF%2595%25E7%2586%25B1%25E6%25AF%2594%25E4%25B9%25BE%25E7%2586%25B1%25E6%259B%25B4%25E5%258D%25B1%25E9%259A%25AA-sbscantonese-%25E6%2595%25B8%25E5%25AD%2597%25E5%25A4%25A7%25E6%2584%258F%25E7%25BE%25A9-%25E6%25B0%25A3%25E5%2580%2599%25E8%25AE%258A%25E5%258C%2596-%25E6%25A5%25B5%25E7%25AB%25AF%25E6%25BF%2595%25E7%2586%25B1/1745474197589859/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1ZFw89pVS6yI2BwzlD6Y1P",
+          "published": "2026-12-22T02:54:24+00:00",
+          "summary": "澳洲極端濕熱日數由歷史平均每年3.6 日增至16.6 日。同樣是攝氏35 度，濕熱比乾熱更危險？ #SBSCantonese #數字大意義#氣候變化#極端濕熱#澳洲天氣."
         }
       ]
     }
