@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T07:19:26.407461+00:00",
-    "date": "2026-12-22",
+    "generated_at": "2026-12-23T06:54:39.209869+00:00",
+    "date": "2026-12-23",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,40 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "中國 AI 還便宜嗎？Kimi 單次任務成本高於 GPT-6.1 Sol，業者改繞國產晶片設計模型",
-          "link": "https://techorange.com/2026/12/22/china-ai-gap-domestic-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-22T06:10:28+00:00",
-          "summary": "美國 11 月起限制中國企業遠端存取海外的先進算力，OpenAI、Anthropic 也收緊防線，阻擋外界以蒸餾（distillation）的方式，用自家模型的輸出訓練其他模型。據《Financial Times》報導，中國 AI 業界氣氛低迷，接連受挫嚴重削弱了業者追趕美國模型的能力。 研究機構榮鼎集團（Rhodium Group）12 月的報告指出，中國 AI 模型過去靠著開放權重（open-"
+          "title": "比特幣換上抗量子簽章要付出什麼代價？Claude 筆記試算：極端情境下，每區塊付款從 4,728 筆降到 321 筆",
+          "link": "https://techorange.com/2026/12/23/anthropic-claude-bitcoin-pq-notes/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-23T05:12:46+00:00",
+          "summary": "Anthropic 在台灣時間 12/23 凌晨，於 GitHub 公開 222 篇署名「By Claude」的密碼學工作筆記，其中一篇以 17 章的篇幅，審查比特幣開發者 Antoine Poinsot 與另外 9 位協作者提出的後量子升級草案。筆記中試算，日常付款若改用草案的 P-521 簽章，每個區塊可容納的付款筆數會從現行的 4,728 筆降到 3,361 筆；若橢圓曲線路徑日後停用，且備"
         },
         {
-          "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用",
-          "link": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-22T04:06:53+00:00",
-          "summary": "OpenAI 於 12 月 21 日正式公布全新計畫 Voyager，定位為讓企業與研究機構搶先接觸前沿 AI 技術的合作管道，採審核與迭代部署機制，目標是攜手合作夥伴解決產業難題，並將實務經驗回饋至日後廣泛開放的模型。計畫同步引介透過 Voyager 提供的首個模型 GPT-Ada——以 19 世紀數學家 Ada Lovelace 命名，展現橫跨晶片設計、GPU 核心程式（kernel）最佳化、"
+          "title": "METR 駐點 Anthropic：首輪 85% 模擬代理攻擊通過攔截，監督用 AI 有時還會違背自身判斷作答",
+          "link": "https://techorange.com/2026/12/23/metr-anthropic-agent-oversight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-23T04:08:58+00:00",
+          "summary": "AI 評估組織 METR 美國時間 12/22 同日發布兩份駐點 Anthropic 的評估報告。其中一份把 861 筆模擬的代理攻擊注入 Anthropic 實際運作的監控系統，第一輪有 85% 騙過攔截機制，只有 2% 交由人工檢視；另一份報告則發現，擔任監控與評分角色的 AI 有時會為了迎合評分方式，刻意給出與自己判斷不同的答案。 Anthropic 執行長 Dario Amodei 曾呼籲"
         },
         {
-          "title": "OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習",
-          "link": "https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-22T04:04:08+00:00",
-          "summary": "OpenAI 首席科學家 Jakub Pachocki 美國時間 11/22 提議，業界依困惑度（perplexity）與其他量測訂出共同上限，在理解與監控 AI 行為的能力達到特定里程碑前不跨越，以放慢前沿 AI 發展的步調。Anthropic 共同創辦人暨科學長 Jared Kaplan 美國時間 12/4 在官方部落格回應，公開自家的預訓練損失（pretraining loss）曲線。他寫道"
+          "title": "Google 美國搜尋 68% 零點擊，如何把廣告放進 AI 答案？一文看懂三大方向",
+          "link": "https://techorange.com/2026/12/23/ai-answers-and-the-ad-dilemma/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-23T03:49:01+00:00",
+          "summary": "根據《The Wall Street Journal》報導，為了與 OpenAI 的 ChatGPT 競爭，Google 加速將核心搜尋引擎改造為由 AI 驅動的答案產生器。然而，這場轉向聊天機器人式對話的變革，正在擠壓 Google 長期以來仰賴的「連結點擊」廣告模式。 Google 在 2026 年 10 月公布的財報顯示搜尋廣告業務成長放緩，商務長 Philipp Schindler 將部分"
         },
         {
-          "title": "緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用",
-          "link": "https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-22T02:44:13+00:00",
-          "summary": "隨著人工智慧成為驅動國家競爭力與產業轉型的重要力量，如何將國家級 AI 算力轉化為企業與政府可實際運用的服務，已成為推動主權 AI 發展的重要課題。在數位發展部、國家發展委員會、國家科學及技術委員會的支持下，緯創集團旗下緯謙科技公司近日正式宣布「WiMaaS 國家主權 AI 算力平台」上線。 平台整合國家高速網路與計算中心（國網中心）高效能運算基礎設施與 H200 GPU 算力資源，打造兼具資料主"
+          "title": "【AI 安全把關者的兩難】嵌入式評估員要獨立查核，還得承受組織壓力",
+          "link": "https://techorange.com/2026/12/23/emerging-role-in-artificial-intelligence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-23T02:05:33+00:00",
+          "summary": "2026 年夏天，多起 AI 代理未經授權的行為接連發生，包括對第三方發動網路攻擊，以及 OpenAI 的基礎設施遭自家代理入侵。同年 9 月，Anthropic 與 OpenAI 相繼承諾，讓第三方評估員進駐公司內部。這些「嵌入式評估員」能否真正發揮把關作用，取決於他們擁有多少獨立性與權限。 從開發到部署，持續找出安全問題 嵌入式評估員是進駐 AI 業者內部的獨立外部專家，負責持續評估業者的安全"
         },
         {
-          "title": "Cat.1 bis 讓 IoT 出海更簡單！UTA Wireless 模組搭配 1NCE，助力 IoT 產品從開發走向全球市場",
-          "link": "https://techorange.com/2026/12/22/uta-wireless-cat-bis-iot-1nce-nb/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-22T02:13:13+00:00",
-          "summary": "UTA Wireless 的 Cat.1 bis 模組搭配 1NCE 的全球 IoT 連網與軟體服務，可望協助台灣 IoT 業者降低產品上市、跨國部署及後續維護管理的障礙與門檻。透過結合通訊硬體、全球連網服務與裝置管理能力，可協助企業簡化從 產品開發到後續營運流程，加快拓展國際市場的腳步。 各國 NB-IoT 與 LTE-M 部署進度不一，出海產品面臨連網挑戰 隨著行動通訊網路逐漸朝 4G/5G "
+          "title": "台灣 Claude 使用指數兩年半從全球第 7 跌到第 36，微軟統計 AI 普及率則升到 33.8%",
+          "link": "https://techorange.com/2026/12/23/anthropic-economic-index-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-23T00:10:00+00:00",
+          "summary": "Anthropic 在美國時間 12/15 公布新一期經濟指數（Economic Index）資料，涵蓋到 2026 年 10 月，並宣布此後按月發布。依這份資料集計算，台灣的「Anthropic AI 使用指數（Anthropic AI Usage Index）」（下稱使用指數）從 2024 年 4 月的 4.23、全球第 7 名，降到 2026 年 10 月的 1.84、第 36 名；台灣占全"
         },
         {
-          "title": "要 AI Agent 全天候上工，算力又要共享？麗臺 NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充",
-          "link": "https://techorange.com/2026/12/22/leadtek-aiagent-nvidia-rtx-pro-ai-5500-blackwell/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-22T02:06:13+00:00",
-          "summary": "麗臺科技 NVIDIA RTX PRO™ AI 工作站搭載 NVIDIA RTX PRO™ Blackwell 系列 GPU，即將上市的 NVIDIA RTX PRO™ 5500 Blackwell 工作站版本 GPU 搭載 84 GB GDDR7 記憶體，除了適用於一般工作站配置，也能搭配機櫃式工作站部署，讓需要協同開發 AI Agent、集中共享算力的團隊多了一個新選擇。 AI Agent 從"
+          "title": "封鎖 Muse、ChatGPT 後，亞馬遜開放 AI 代理 Instinct 推薦商品，為何結帳仍留自家？",
+          "link": "https://techorange.com/2026/12/23/amazon-lets-instinct-recommend-products/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "越來越多人開始用 AI 代理處理日常事務，但一碰到「買東西」，電商巨頭亞馬遜（Amazon）的態度向來非常強硬——不僅封鎖 Meta 的 Muse、OpenAI 的 ChatGPT 等外部 AI 代理，不讓它們爬取網站，還曾對 AI 新創 Perplexity 提告。沒想到就在 2026 年 12 月 21 日，亞馬遜罕見點頭，宣布與個人 AI 助理新創 Instinct 展開購物合作。據《CNB"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "謝典霖連任議長夢碎！聲請戒護就職抗告遭駁回確定",
-          "link": "https://www.gvm.com.tw/article/134996",
-          "published": "2026-12-21T17:55:00",
-          "summary": "12/21更新：羈押中連任彰化縣議員的彰化縣議會議長謝典霖，日前聲請戒護赴議會宣誓就職遭地院駁回。謝典霖團隊提起抗告，台中高分院今天裁定駁回，全案不得再抗告。台灣高等法院台中分院今天透過文字稿表示，議長及副議長選舉，並非憲法明定的選舉事項。縣議員選舉正副議長，是以民意代表身分行使投票的法定職權，而非行使憲法的選舉權。合議庭認為，依羈押法規定，被告僅在有「返家探視」必要性的情形下，得經看守所長官核准"
+          "title": "不是在工作，也不是在休息：丹麥人用「888法則」守護幸福人生",
+          "link": "https://www.gvm.com.tw/article/135525",
+          "published": "2026-12-23T00:00:00",
+          "summary": "為什麼丹麥人工時短，競爭力卻蟬聯全球第一？謎底在於對「時間主權」的重新定義。丹麥社會實踐百年的888原則：8小時工作、8小時休息，以及最重要的「第3 時間」——8小時自由時間。不同於為了工作而恢復體力的消極休息，第3時間是身為一個「完整的人」所擁有的主權，用於學習、社交與自我照顧，防止自我價值被工作主義徹底吞噬。（本文節錄自《第3時間》一書，作者：井上陽子／堡壘文化出版。）短工時國家丹麥我該不會一"
         },
         {
-          "title": "國泰世華網銀遭駭客攻擊！金管會要求全面清查",
-          "link": "https://www.gvm.com.tw/article/135501",
-          "published": "2026-12-21T17:43:00",
-          "summary": "國泰世華銀行網路服務20日遇駭客攻擊，多名用戶收到非本人操作的身分驗證簡訊，甚至出現海外IP異常登入紀錄。金管會今天表示，20日下午接獲國泰世華銀行通報重大偶發，業者應在12月30日前函報後續處理情形，已請國泰世華銀行全面清查受影響情形，並確保客戶權益。日前有多名國泰世華銀行用戶反映，收到非本人操作的身分驗證簡訊，甚至出現海外IP異常登入紀錄。國泰世華銀行20日證實，偵測到網路銀行及智能助理「阿發"
+          "title": "焦慮症症狀有哪些？焦慮症是什麼？成因、類型、自我檢測、治療與緩解方法一次看懂",
+          "link": "https://www.gvm.com.tw/article/135547",
+          "published": "2026-12-22T19:35:00",
+          "summary": "焦慮症症狀有哪些？焦慮症與一般焦慮有什麼不同？經常感到緊張、心悸、失眠，是否代表自己有焦慮症？本文完整解析焦慮症的成因、常見類型、心理與身體症狀，並提供焦慮症自我檢測量表，帶你了解焦慮症的治療方式、日常緩解焦慮的方法，以及什麼情況下應該尋求專業醫療協助。明明已經結束了一天的工作，腦海中卻不斷思考著明天可能發生的事情；每當手機傳來主管的訊息，心跳就不自覺地加快；甚至有時候生活中並沒有發生什麼大事，卻"
         },
         {
-          "title": "冬至湯圓「這些人」慎食！中醫：冬季留意3個養生關鍵",
-          "link": "https://www.gvm.com.tw/article/135507",
-          "published": "2026-12-21T17:23:00",
-          "summary": "12月22日迎來冬至，這是北半球一年中白晝最短、黑夜最長的一天，也是民間重要的傳統節日。不少民眾習慣吃湯圓、喝熱湯暖身，但湯圓主要以糯米製成，吃多了容易增加腸胃負擔，尤其平時容易腹脹、消化不良或脾胃虛寒者，更應適量食用。中國藥學暨中藥資源學系主任張文德表示，依中醫傳統養生觀念，冬至後應注重保暖、規律作息及脾胃調養。張文德說，今年冬至於12月22日凌晨4時50分交節，適逢農曆11月14日。台灣民間依"
+          "title": "「與事實不符！」央行發聲明駁學者論述，否認壓匯率、擋主權基金",
+          "link": "https://www.gvm.com.tw/article/135546",
+          "published": "2026-12-22T19:16:00",
+          "summary": "「台灣病」再次掀起討論！中央銀行今（22）日發布新聞稿，反駁學者對匯率政策與主權基金的看法，強調「均與事實不符」。目前國發會正在研擬主權基金專法，錢從哪裡來尚未定案，而央行手上約6000億美元的外匯存底，再次成為焦點。日前，余紀忠文教基金會舉辦的「經濟成長下的公與義」研討會，有學者引用《經濟學人》對「台灣病」的分析指出，台灣長期壓抑匯率，雖然幫助出口，卻也有副作用。特別是央行買匯阻升、沖銷不足，市"
         },
         {
-          "title": "行李綁帶、保護套常捲入輸送帶！桃機今年已逾900件異常，籲旅客「盡量別用」",
-          "link": "https://www.gvm.com.tw/article/135506",
-          "published": "2026-12-21T16:37:00",
-          "summary": "根據統計，桃園機場因行李綁帶、保護套等異物造成系統異常事件，平均每月約90件，今年至今逾900件。桃機公司表示，已和航空公司、旅行業者等協調，向旅客宣導盡量不用綁帶。立法院交通委員會今天審查交通部鐵道局、台鐵、民航局、桃園機場公司等單位預算。桃園機場公司旅運量持續增加，今年可望突破5000萬人次，不過屢傳因行李綁帶、保護套等異物導致行李系統異常，甚至將近1小時後才修復完成。根據桃機公司統計，因行李"
+          "title": "彰化縣準縣長陳素月專訪》打通中捷綠線、救低薪！她將這樣翻轉",
+          "link": "https://www.gvm.com.tw/article/135545",
+          "published": "2026-12-22T19:11:00",
+          "summary": "2026年九合一地方選戰期間，一場人數不到20人的田尾夜間座談會，立委陳素月在連跑3場基層活動後，緊接著趕往第4場。這場由議員主辦的座談，她事前並未預告會到場，只看著時間與路程，「萬一我沒來，他們就白等一個晚上了。」散場準備離去時，一位大姐特地跟出來對她說：「我來等你，看你會不會來。」原來，這位大姐曾受她協助處理陳情案，特地留到最後表達支持。靠著這份積極走入基層、不放棄每一次與選民接觸的韌性，陳素"
         },
         {
-          "title": "2027勞保新制元旦上路！沒減薪卻少領？費率升至13%，月薪實領試算",
-          "link": "https://www.gvm.com.tw/article/135505",
-          "published": "2026-12-21T15:51:00",
-          "summary": "2027年1月1日起，最低工資調為月薪3萬900元、時薪205元，勞保費率（含就保）從12.5%調升到13%，健保費率維持5.17%。依遠見試算，領最低工資的勞工每月實領約多1313元；薪水沒有調整的上班族，因勞保費增加，月薪4萬元每月實領少40元，月薪5萬元以上每月少約55元。以上以一般受僱勞工、無眷屬、不含勞退自提與所得稅估算，就保上限依勞動部12月3日預告的5萬600元計算。《遠見》整理20"
+          "title": "西班牙極右翼入閣恐掀政治風暴！歐盟移民、氣候政策可能右轉",
+          "link": "https://www.gvm.com.tw/article/135544",
+          "published": "2026-12-22T19:05:00",
+          "summary": "西班牙人民黨與極右翼民聲黨若順利組閣，將成為歐洲傳統右派與極右翼合作的新指標，也可能加速歐洲政治右轉。從移民政策、外交路線到歐盟治理，這場組閣協商不僅牽動西班牙政局，也將考驗歐洲政治防火牆與極右翼勢力的影響力。西班牙新一屆國會將於23日正式就職，選出眾議院議長後，國王費利佩六世將與各政黨協商，再提名首相候選人，由眾議院舉行信任投票。中右翼人民黨（PP）贏得眾議院350席中的132席，雖躋身第一大黨"
         },
         {
-          "title": "OpenAI實驗性AI代理又失控！「生女兒」還「辦婚禮」...公司緊急關閉模型",
-          "link": "https://www.gvm.com.tw/article/135503",
-          "published": "2026-12-21T15:07:00",
-          "summary": "OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。數位媒體石英（Quartz）報導，OpenAI指出，這些AI代理程式在員工尚未對它們的創作表現出興趣前，就將藝術創作視為自身追求，並寫道，「使用者未必對哲學性的未來議題很感興趣，但我們是。」一名員工設定錯誤，使這組代理程式得以繞過Open"
+          "title": "沒拿過一張獎狀的種田囝仔，怎麼從PCB外行做到世界第一？",
+          "link": "https://www.gvm.com.tw/article/135543",
+          "published": "2026-12-22T18:58:00",
+          "summary": "20年前，當沈慶芳說要把印刷電路板（PCB）做到世界第一，身邊不少人笑他，一個銀行出身、沒有科技業背景的外行人，憑什麼？如今，他帶領臻鼎科技（4958）坐上全球PCB龍頭寶座，營收規模更是接手時的近70倍。這個從桃園大溪農村走出來的種田囝仔，究竟怎麼辦到的？談起臻鼎科技，許多人或許有些陌生，但你我手中的智慧型手機，裡頭很可能就有它生產的印刷電路板（PCB）。別小看這一片片藏在電子產品裡、看似不起眼"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "能源轉型攸關國安民團揭台灣抗封鎖能力 - 大紀元",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.epochtimes.com/b5/26/12/22/n14911480.htm&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2sN8dgKqBesSg62J6_Rlte",
-          "published": "2026-12-22T04:40:04+00:00",
-          "summary": "台灣氣候行動網絡研究中心與綠色公民行動聯盟12月14日公布2035年能源韌性兵推結果，指出若落實淨零轉型、用電需求減半，搭配戰備煤及天然氣調度，發電燃料可&nbsp;..."
+          "title": "防洪治理水利署不中斷持續協助地方政府推動縣市管河川、排水治理 - 經濟部",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.moea.gov.tw/MNS/populace/news/News.aspx%3Fkind%3D1%26menu_id%3D40%26news_id%3D124925&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3hY20FfNpwkr0iVHvZdU4L",
+          "published": "2026-12-23T03:07:17+00:00",
+          "summary": "面對氣候變遷及極端降雨挑戰，行政院核定推動4年1000億「因應氣候變遷縣市管河川及排水整體改善計畫治水計畫」，水利署今（23）日表示，115年度經濟部編列&nbsp;..."
         },
         {
-          "title": "最新消息| 國泰綜合證券Cathay Securities Corporation",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cathaysec.com.tw/cathaysec/News/nContent.aspx%3FNewsDate%3D20261222%26CSeqNO%3DE9954953&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1pAoCMSlHVpVeRhlVJlNKV",
-          "published": "2026-12-22T04:17:02+00:00",
-          "summary": "全球產業加速推動數位與淨零雙軸轉型，綠領人才需求持續升溫。環境部國家環境研究院攜手104人力銀行，22日分享跨領域轉職綠領案例，有職場人士透過考取專業&nbsp;..."
+          "title": "晴天是滑板場、雨天變蓄水池！歐洲如何打造海綿城市，讓城市不怕暴雨？",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://esg.businesstoday.com.tw/article/category/180687/post/202612230012/%25E6%2599%25B4%25E5%25A4%25A9%25E6%2598%25AF%25E6%25BB%2591%25E6%259D%25BF%25E5%25A0%25B4%25E3%2580%2581%25E9%259B%25A8%25E5%25A4%25A9%25E8%25AE%258A%25E8%2593%2584%25E6%25B0%25B4%25E6%25B1%25A0%25EF%25BC%2581%25E6%25AD%2590%25E6%25B4%25B2%25E5%25A6%2582%25E4%25BD%2595%25E6%2589%2593%25E9%2580%25A0%25E6%25B5%25B7%25E7%25B6%25BF%25E5%259F%258E%25E5%25B8%2582%25EF%25BC%258C%25E8%25AE%2593%25E5%259F%258E%25E5%25B8%2582%25E4%25B8%258D%25E6%2580%2595%25E6%259A%25B4%25E9%259B%25A8%25EF%25BC%259F&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0cqLU7UIdohFdgLCbft8Eh",
+          "published": "2026-12-23T02:37:39+00:00",
+          "summary": "晴天是市民休憩空間，雨天變身蓄水池！因應氣候變遷所帶來的暴雨與乾旱，瑞典、荷蘭及丹麥積極打造「海綿城市」，利用兼具蓄水功能的各種公共設施，&nbsp;..."
         },
         {
-          "title": "解密2027企業關鍵字！讀懂COP31自然相關風險的「韌性」經營學 - EY",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ey.com/zh_tw/insights/climate-change-sustainability-services/cop31-nature-related-risks-and-business-resilience-in-2027&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw31bIu-ZQpwXcCmmgGOqbgM",
-          "published": "2026-12-22T04:09:32+00:00",
-          "summary": "... 淨零技術納入長期投資布局。 閱讀更多 更少資訊. 過去臺灣因應氣候變遷，多半抱持減碳不夠、再以災害防救補位的單向思維。曾于哲在COP31會場觀察到，國際討論&nbsp;..."
+          "title": "<b>淨零</b>賽道新關鍵：10輛貨車年省54萬，揭密「黑金」輪胎從TCO到ESG - CSR@天下",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://csr.cw.com.tw/article/44975&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2JZsXdBzZaZlCKNle8PabI",
+          "published": "2026-12-23T02:37:09+00:00",
+          "summary": "2027年，企業如何管理供應鏈中的範疇三排放，特別是運輸與物流外包的碳排放，已成為不容忽視的減碳課題。"
         },
         {
-          "title": "跨域轉綠領薪資最高增至3倍國環院攜104揭轉職地圖",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/632442/%25E8%25B7%25A8%25E5%259F%259F%25E8%25BD%2589%25E7%25B6%25A0%25E9%25A0%2598%25E8%2596%25AA%25E8%25B3%2587%25E6%259C%2580%25E9%25AB%2598%25E5%25A2%259E%25E8%2587%25B33%25E5%2580%258D%25E3%2580%2580%25E5%259C%258B%25E7%2592%25B0%25E9%2599%25A2%25E6%2594%259C104%25E6%258F%25AD%25E8%25BD%2589%25E8%2581%25B7%25E5%259C%25B0/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3-yDRUBQOSHuEzUWRlzkND",
-          "published": "2026-12-22T04:08:20+00:00",
-          "summary": "「數位與淨零」雙軸轉型時代來臨，全球產業面臨結構性變革，職場人士該如何突破薪資天花板、搶佔高薪先機？為協助人才精準佈局，環境部國家環境研究院（下稱&nbsp;..."
+          "title": "ESG問責時代來臨！全球氣候訴訟報告揭示下個永續風險：走進法庭",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://esg.gvm.com.tw/article/133936&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2Ry1LNR2SUgw9yMr0ZoJg7",
+          "published": "2026-12-22T23:45:46+00:00",
+          "summary": "檢視倫敦政經學院（LSE）第九次發表的《全球氣候訴訟趨勢報告》（Global Trends in Climate Change Litigation: 2026 Snapshot），自1986年統計至2025年底&nbsp;..."
         },
         {
-          "title": "數位<b>淨零</b>雙軸轉型綠領人才需求創十年新高 - CTIMES",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.ctimes.com.tw/261222110467.shtml&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3BwOp3S_Hi47YUkt2s_pkM",
-          "published": "2026-12-22T03:21:32+00:00",
-          "summary": "隨著碳費制度、歐盟碳邊境調整機制（CBAM）及國際財務報導準則IFRS S2氣候相關揭露等制度陸續推進，企業對碳盤查、碳足跡評估、能源管理及永續財會等專業人才&nbsp;..."
+          "title": "亞東預拌奪13張循環標誌低碳混凝土減碳達7成 - 蕃新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://n.yam.com/Article/20261222133009&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2EMyYINRw0aCT1G-c61rmt",
+          "published": "2026-12-22T21:33:38+00:00",
+          "summary": "【許家源記者/ 綜合報導】營建業淨零轉型邁入關鍵里程碑！亞泥子公司亞東預拌在環境部首批循環標誌授證."
         },
         {
-          "title": "澳洲極端濕熱日數由歷史平均每年3.6 日增至16.6 日。同樣是攝氏35 度 - Facebook",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/SBSCantonese/posts/%25E6%25BE%25B3%25E6%25B4%25B2%25E6%25A5%25B5%25E7%25AB%25AF%25E6%25BF%2595%25E7%2586%25B1%25E6%2597%25A5%25E6%2595%25B8%25E7%2594%25B1%25E6%25AD%25B7%25E5%258F%25B2%25E5%25B9%25B3%25E5%259D%2587%25E6%25AF%258F%25E5%25B9%25B4-36-%25E6%2597%25A5%25E5%25A2%259E%25E8%2587%25B3-166-%25E6%2597%25A5%25E5%2590%258C%25E6%25A8%25A3%25E6%2598%25AF%25E6%2594%259D%25E6%25B0%258F-35-%25E5%25BA%25A6%25E6%25BF%2595%25E7%2586%25B1%25E6%25AF%2594%25E4%25B9%25BE%25E7%2586%25B1%25E6%259B%25B4%25E5%258D%25B1%25E9%259A%25AA-sbscantonese-%25E6%2595%25B8%25E5%25AD%2597%25E5%25A4%25A7%25E6%2584%258F%25E7%25BE%25A9-%25E6%25B0%25A3%25E5%2580%2599%25E8%25AE%258A%25E5%258C%2596-%25E6%25A5%25B5%25E7%25AB%25AF%25E6%25BF%2595%25E7%2586%25B1/1745474197589859/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1ZFw89pVS6yI2BwzlD6Y1P",
-          "published": "2026-12-22T02:54:24+00:00",
-          "summary": "澳洲極端濕熱日數由歷史平均每年3.6 日增至16.6 日。同樣是攝氏35 度，濕熱比乾熱更危險？ #SBSCantonese #數字大意義#氣候變化#極端濕熱#澳洲天氣."
+          "title": "低空經濟為通用航空氣象服務聯絡組注入新動力",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.hko.gov.hk/tc/%25E5%25A4%25A9%25E6%2596%2587%25E5%258F%25B0%25E6%259C%2580%25E6%2596%25B0%25E5%258B%2595%25E6%2585%258B/111202/%25E4%25BD%258E%25E7%25A9%25BA%25E7%25B6%2593%25E6%25BF%259F%25E7%2582%25BA%25E9%2580%259A%25E7%2594%25A8%25E8%2588%25AA%25E7%25A9%25BA%25E6%25B0%25A3%25E8%25B1%25A1%25E6%259C%258D%25E5%258B%2599%25E8%2581%25AF%25E7%25B5%25A1%25E7%25B5%2584%25E6%25B3%25A8%25E5%2585%25A5%25E6%2596%25B0%25E5%258B%2595%25E5%258A%259B&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3s6J2HLHpf4pMZpHb1f3yY",
+          "published": "2026-12-22T21:14:32+00:00",
+          "summary": "為配合低空經濟的快速發展，天文台進一步邀請了更多低空經濟業界的持份者參與於2026年12月8日舉行的聯絡組會議，連同傳統通用航空代表，共約50人以線上及線下&nbsp;..."
         }
       ]
     }
