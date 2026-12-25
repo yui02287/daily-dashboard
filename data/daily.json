@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T07:04:09.222954+00:00",
-    "date": "2026-12-24",
+    "generated_at": "2026-12-25T07:26:21.118248+00:00",
+    "date": "2026-12-25",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -11,6 +11,24 @@
       "feed_name": "TechOrange 科技報橘",
       "feed_url": "https://techorange.com/feed/",
       "items": [
+        {
+          "title": "完成率 98% 還不能上線？人形機器人 Atlas 速度僅車廠最低需求一半，平均每 20 分鐘仍需人員介入",
+          "link": "https://techorange.com/2026/12/25/atlas-robot-too-slow-for-car-plants/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-25T00:00:00+00:00",
+          "summary": "波士頓動力（Boston Dynamics）的人形機器人 Atlas，近期前往現代汽車集團位於美國喬治亞州的 Metaplant 廠區（HMGMA），在模擬真實工廠條件的測試環境中進行了為期一週的概念驗證。綜合《The Robot Report》報導與波士頓動力官方部落格說明，Atlas 在這場測試中負責汽車零件排序，也就是把供應商送來的零件，依組裝線上的車輛順序，重新放到排序台車上。在人員介入協"
+        },
+        {
+          "title": "OpenAI、Meta 語音 AI 模型都把複雜推理交給後端，企業導入語音代理前可以怎麼準備？Gartner 提 3 步驟",
+          "link": "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-24T09:22:29+00:00",
+          "summary": "美國時間 12/17、12/18，Meta 與 OpenAI 接連透過 API 開放新的語音模型。Meta 的 Muse Realtime Voice 與 OpenAI 的 GPT-Live-1.2，都讓語音模型負責和使用者對話，需要深入推理時再交給後端模型。《CNBC》指出，OpenAI、Anthropic 與 Meta 近幾週都推出能用說話完成任務的產品或功能，顯示各家都想在新興的語音 AI "
+        },
+        {
+          "title": "麥肯錫 token 支出增至約 6 倍，仍不設硬性上限：靠自動路由、用量儀表板控 AI 成本",
+          "link": "https://techorange.com/2026/12/24/mckinsey-ai-usage-surges-30x/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-24T09:19:34+00:00",
+          "summary": "企業持續導入 AI，帳單飆升與推動創新的兩難浮上檯面。《金融時報》（Financial Times）引述知情人士報導，頂尖顧問公司麥肯錫（McKinsey &amp; Company）今年 1 月至 9 月間，token 用量增至 30 倍、支出增至約 6 倍。本文依此推算，每 token 平均支出約降至原本的五分之一。不過，麥肯錫並未一刀切設下「硬性上限」，而是透過技術架構與行為介入控制成本。 "
+        },
         {
           "title": "Cloudflare 應變求助電話增 3,000%，攻擊者盯上測試環境：只封鎖 IP 為何不夠？",
           "link": "https://techorange.com/2026/12/24/cloudflare-ai-attack-response-surge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -28,24 +46,6 @@
           "link": "https://techorange.com/2026/12/24/2027-next-era-of-cybersecurity/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
           "published": "2026-12-24T01:38:34+00:00",
           "summary": "資安業者 Fortinet 新發布的年度威脅預測報告稱，利用 AI 代理授權權限發動的資安攻擊將在 2027 年愈演愈烈。企業過去防的多半是人類發動的資安攻擊，如今得一邊對付擁有 AI 戰力的對手，一邊看住自家會自行規劃、執行任務的 AI 代理工具。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關"
-        },
-        {
-          "title": "日本營建業人力較高峰少三成，軟銀、大和房屋教人形機器人裝地板支柱，先不進工地",
-          "link": "https://techorange.com/2026/12/24/softbank-daiwa-humanoid-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-24T00:10:00+00:00",
-          "summary": "軟銀（SoftBank Corp.）與日本住宅建商大和房屋工業（Daiwa House Industry）12/22 宣布，合作開發營建業專用的實體 AI（physical AI），也就是讓 AI 透過機器人等實體系統感知環境、做出判斷並採取行動的技術。第一步是讓日本國產人形機器人學習一道室內裝修工序：替支撐地板面板的支柱塗上接著劑並安裝。不過，這台機器人暫時不會進到工地，兩家公司要先在虛擬空間與"
-        },
-        {
-          "title": "AI 駭客攻擊激增，資安公司量能滿載：有企業早已預付費用，仍被拒於門外",
-          "link": "https://techorange.com/2026/12/24/ai-cyberattacks-overwhelm-security-firms/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-24T00:00:00+00:00",
-          "summary": "過去資安專家一再警告，人工智慧（AI）將讓駭客以前所未見的速度與規模掀起攻擊浪潮，如今這個時刻已經到來。AI 攻擊工具大幅加快入侵速度並降低犯罪門檻，全球各地（包括亞太區）的資安事件應變公司正陷入量能吃緊的局面，甚至連一些已支付高額預付費用的企業客戶，也被拒於門外。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理"
-        },
-        {
-          "title": "2027 行銷新挑戰：當 AI 開始替人類購物，品牌為何更需要「真人感」？",
-          "link": "https://techorange.com/2026/12/24/2027-digital-marketing-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-23T22:00:00+00:00",
-          "summary": "過去十多年，數位行銷高度仰賴 Cookie 追蹤、關鍵字投放與轉換數據，企業將廣告預算集中在能夠立即帶來點擊和訂單的成效行銷（Performance Marketing）。 然而，當 AI 搜尋與購物代理逐漸介入消費決策，這套以人類瀏覽行為為基礎的行銷模式正面臨轉變。根據 Google 的研究，品牌行銷與成效行銷維持相對均衡時，廣告投資報酬率最高。原因在於，成效廣告主要接觸已經準備購買的消費者，品"
         }
       ]
     },
@@ -54,40 +54,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
-          "title": "職場迷霧中，如何破解冒牌者症候群？4招助你成為「高級大人」",
-          "link": "https://www.gvm.com.tw/article/135181",
-          "published": "2026-12-23T18:47:00",
-          "summary": "編按：職場的複雜性與不確定性，讓許多初級大人在面對主管時感到恐懼，甚至退回學生狀態。這種心態的轉變，正是從依賴他人決策到獨立承擔責任的必經之路。本文提供四個實用策略，幫助你破解內耗，重塑工作意義，讓你在職場中游刃有餘，成為真正的高級大人。能處理日常大小事，並不代表能獨自承擔決策。許多「初級大人」在面對職場迷霧壓力時，瞬間退化回恐懼評分的學生狀態；這種在依賴與獨立間的落差，正是轉型為「專業工作者」的"
+          "title": "為何熟齡離婚？瑞典研究：5大情境激發他們「60歲的覺醒」",
+          "link": "https://www.gvm.com.tw/article/135603",
+          "published": "2026-12-25T07:00:00",
+          "summary": "「是退休讓我睜開了雙眼！」72歲的瑪莉（化名），在三年前69歲時決定離婚。因為她決定退休時，發現更早退休的老公，每天除了玩填字謎啥都不幹，講好的家中翻修計畫毫無進度，事事只想要她一人扛。「他曾是那個『對的人』，但是現在變成『錯的人』了。」67歲離婚的拉爾斯（化名）則坦承，準備退休前，便主動尋找更重視浪漫的伴侶，一找到就提離婚。原因是前妻長期相處太令他失望。當你到了60歲，在現代人長壽下往往能再活數"
         },
         {
-          "title": "2026 ETF風雲榜出爐！0050吸金破兆，最會漲的卻是「它」",
-          "link": "https://www.gvm.com.tw/article/135575",
-          "published": "2026-12-23T18:45:00",
-          "summary": "2026年的台股，可說是「大起大落」。從年初起一路走揚，到10月6日站上4萬9822點的歷史高點，但是，沒想到進入第4季後急轉直下，短短一個多月，11月20日就跌到近期波段低點3萬6033點，跌幅近三成。不過，市場再動盪，ETF依舊是投資人關注的焦點。這一年，資金最愛哪些ETF？誰的人氣成長最快？又是哪一檔最會漲？根據統計資料，2026年以來，台股ETF（不含槓桿型、反向型）合計淨申購約2兆288"
+          "title": "從效率到創造價值，企業如何打造 AI 時代的競爭優勢？",
+          "link": "https://www.gvm.com.tw/article/135585",
+          "published": "2026-12-25T00:00:00",
+          "summary": "如果 AI 每天為你多創造一個小時，你會用來完成更多工作，還是探索新商機？迎向 2027 年，隨著 AI 從回答問題走向執行任務，企業面對的已不只是生產力革命，更是管理與創新的新契機。台灣微軟總經理卞志祥從自身管理經驗出發，分享企業如何運用 AI 從提升生產力、探索未知，走向組織創新與價值創造。從掌握資訊到創造洞察，AI 正在改變管理者的角色「現在，我很難去想像我沒有 Copilot 的生活。」卞"
         },
         {
-          "title": "成千上萬人「被蒸餾」！他與她頭戴攝影機，訓練機器人幹活",
-          "link": "https://www.gvm.com.tw/article/135574",
-          "published": "2026-12-23T18:44:00",
-          "summary": "如果有人付錢，請你戴上攝影機照常上班，你答應嗎？湖南一名超市店員接下這份「數據採集員」的差事，若每天穩定錄3小時以上，每月可望進帳約新台幣2.7萬元。聽來划算，但機器人學走的正是你賴以維生的本事。這筆錢，你敢賺嗎？北京五道口的一棟大樓裡，張磊（化名）把攝影機戴在頭上，然後把桌上的羽毛球，一顆一顆放進球筒。他們為何要這樣做這些乍看之下、有點突兀的事？答案是，他們正在為機器人「備課」，他們當起了機器人"
+          "title": "你的AI為什麼沒有人家好用？頂尖工程師分享AI使用心法",
+          "link": "https://www.gvm.com.tw/article/135616",
+          "published": "2026-12-24T18:43:00",
+          "summary": "為什麼一樣是在用AI，有人已經靠它做出整套軟體，你卻還在跟報告鬼打牆？問題可能不在技術，而在你的使用習慣。今年Anthropic、OpenAI的工程師陸續分享AI使用心法，就算不會寫程式也能跟上。《遠見》整理5個實用技巧，照著做就能省下大半重工時間。【目錄】▌第1招｜激發創意：一次要3個版本▌第2招｜加快速度：下班前交辦，早上看結果▌第3招｜更放心：叫AI反駁自己▌第4招｜不再重複犯錯：讓它沒機會"
         },
         {
-          "title": "張麗善將任新北市副市長！本人回應：發揮專長協助推動市政、將所學回饋雲林縣",
-          "link": "https://www.gvm.com.tw/article/135475",
-          "published": "2026-12-23T16:11:00",
-          "summary": "將上任新北市長的李四川辦公室下午表示，將延攬雲林縣長張麗善出任新北副市長，並由台中市政府副秘書長林育鴻出任新北市觀旅局長。小內閣一級局處長全數到位。李四川日前發布小內閣名單，尚缺少1名副市長與觀光旅遊局長，下午，李四川辦公室發布新聞稿表示，副市長張麗善為現任雲林縣長，曾任立法委員、行政院雲嘉南區聯合服務中心執行長。依據李四川辦公室提供資料，觀光旅遊局長林育鴻為現任台中市政府副秘書長，曾任台北市政府"
+          "title": "半導體ETF今年漲逾五成，2027還能追嗎？法人點名4大AI主題接棒",
+          "link": "https://www.gvm.com.tw/article/135615",
+          "published": "2026-12-24T18:40:00",
+          "summary": "台股本週再次上演震撼教育，光22日、23日兩天就跌掉2249點，24日又大漲768點、收在3萬8040點。不過，拉長時間來看，半導體ETF今年平均漲幅逾五成，漲多之後還能追嗎？2027年，又有哪些AI主題可能接棒？台股加權指數在22日、23日連兩天重挫，合計蒸發2249點；24日買盤回籠，終場收在3萬8040點，單日漲幅2.06％。但是，今年漲幅較大的半導體股賣壓仍沉重。6檔半導體ETF，今年平均"
         },
         {
-          "title": "轉職前請AI健檢履歷有幫助？前人資自己會用的3步驟指令",
-          "link": "https://www.gvm.com.tw/article/135569",
-          "published": "2026-12-23T15:59:00",
-          "summary": "最近Threads上有個熱門的AI履歷健檢指令累積14萬次瀏覽，能幫轉職者把經歷整理得工整漂亮，尤其能跟跨領域的面試考官重新介紹自己是一個優點。但做過多年人資，我認為AI寫的履歷往往太像，可以用它快速省工，但還是會需要你親手加上亮點。年終換工作風潮又來了，我想分享自己也在用的AI履歷健檢3步驟，希望可以幫你轉職順利一點。&nbsp;最近在Threads上，有一個很夯的AI履歷健檢指令引起許多人討論"
+          "title": "AI支出將達4兆美元！2027七大趨勢一次看，晶片缺貨與電力危機成關鍵",
+          "link": "https://www.gvm.com.tw/article/135613",
+          "published": "2026-12-24T18:09:00",
+          "summary": "2027年，AI產業七大趨勢一次掌握！從AI資本支出、晶片與記憶體供應、AI代理人、小型模型，到人形機器人、AI購物與電力基礎建設，解析全球AI發展、企業獲利挑戰及下一波商機。美國國會參眾兩院近日全票通過《出口管制現代化法案》（Export Controls Modernization Act），進一步收緊對中國的先進晶片出口限制。1月3日，新國會開議後，重掌參、眾兩院的民主黨（Democrati"
         },
         {
-          "title": "2027新制懶人包》普發1萬、最低工資調漲！育兒津貼、報稅補助、放假新規一次看",
-          "link": "https://www.gvm.com.tw/article/135566",
-          "published": "2026-12-23T15:19:00",
-          "summary": "迎接2027年，不少攸關民眾荷包及生活權益的新制也將陸續上路。除了最低工資連續第11年調漲，勞保投保薪資及保費也將有所調整，育兒家庭則可望迎來產假延長、育兒留職停薪適用年齡放寬等新措施，明年5月報稅時，民眾也將適用調高後的免稅額及扣除額。明年有哪些值得留意的制度變革？《遠見》整理2027年各項民生新制，帶讀者一次掌握。【目錄】● 普發現金1萬● 最低工資調漲● 勞保勞退調整● 育兒友善職場● 免稅"
+          "title": "日本住飯店不安全！脆友遊沖繩遭潛入床尾，該如何防入侵？",
+          "link": "https://www.gvm.com.tw/article/135612",
+          "published": "2026-12-24T18:02:00",
+          "summary": "許多台灣人熱愛赴日旅遊，對當地治安高度信任，但近日一篇在Threads累積近500萬瀏覽的真實驚魂記卻敲響警鐘！一名赴日逾30次的旅客入住沖繩知名度假飯店，凌晨3點竟驚見陌生男蹲在床尾翻找財物，警方到場更發現門縫被塞衛生紙、走廊全無監視器。本文還原事件與聲明爭議，並整理空服員的保命SOP以及網友們的防盜撇步，帶你一次升級住宿防線。【目錄】 • 凌晨3點陌生男蹲床尾！沖繩飯店驚魂記• 去日本住飯店原"
         }
       ]
     },
@@ -96,40 +96,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "《櫃買市場》永智顧問、歐事佳、鼎泰豐電線電纜12月29日登創櫃板 - 永豐金證券",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sinotrade.com.tw/richclub/news/6b2cb4eafa07162da5850030&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2r9ljB52e1XO29jTKcvC6-",
-          "published": "2026-12-24T06:08:00+00:00",
-          "summary": "... 淨零目標及ESG KPI，公司以「為下一代留下永續的地球」為願景，持續結合國際氣候治理專業、碳資產管理經驗與AI數位科技，深化專業服務能量及海外市場布局&nbsp;..."
+          "title": "經濟部回應綠電跳票報導估今年直轉供逾120億度 - 報新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/639657/%25E7%25B6%2593%25E6%25BF%259F%25E9%2583%25A8%25E5%259B%259E%25E6%2587%2589%25E7%25B6%25A0%25E9%259B%25BB%25E8%25B7%25B3%25E7%25A5%25A8%25E5%25A0%25B1%25E5%25B0%258E%25E3%2580%2580%25E4%25BC%25B0%25E4%25BB%258A%25E5%25B9%25B4%25E7%259B%25B4%25E8%25BD%2589%25E4%25BE%259B%25E9%2580%25BE120%25E5%2584%2584%25E5%25BA%25A6/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1ZEJd-2DsuuTawr9O7vGMc",
+          "published": "2026-12-25T04:15:22+00:00",
+          "summary": "... 是推動能源轉型及淨零減碳的重要來源，更是臺灣產業維持國際競爭力、爭取國際訂單及持續在臺投資發展的重要基礎，另中小企業等行業也持續認購相關綠電…"
         },
         {
-          "title": "【永續新聞快訊】AI 生成影像引發真實性疑慮，Sony 與Adobe 推動數位內容驗證",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://csrone.com/news/10279&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1Pg0ohJTTLSI998hMCUpsq",
-          "published": "2026-12-24T05:48:15+00:00",
-          "summary": "碳費 CBAM ESG報告 淨零排放 TCFD 永續報告書 GRI準則 碳中和 &middot; CSRone &middot; 深度 ... 國際政策方面，G20峰會聚焦AI發展與治理，成果文件未納入氣候變遷及能源&nbsp;..."
+          "title": "暖冬、強颱風與空氣污染三重夾擊！ 氣候變化推高中風風險，穩住血壓成自保關鍵- 香港文匯報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.wenweipo.com/a/202612/25/AP6b293dade4b028ec0198f514.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw260s1AuzZ-e6TL5ocgYj3y",
+          "published": "2026-12-25T00:04:39+00:00",
+          "summary": "這個12月，我們大概正經歷著最暖的冬天。本月初日間氣溫一度逼近29°C，打破了香港12月的最高溫紀錄，衣櫃裏的大褸毫無用武之地。冬日「炎炎」不僅是全球暖化&nbsp;..."
         },
         {
-          "title": "產學合作培育人才！與北大簽署MOU 久年機構郭彥君：持續導入AI與ESG - 房產",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://fuhouse.setn.com/news/1960976&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0gImaRcGfVmq1l-yfp423O",
-          "published": "2026-12-24T05:38:46+00:00",
-          "summary": "為應對營建產業淨零轉型與ESG挑戰，久年機構與台北大學於12月22日簽署產學合作MOU，聚焦自然正向管理、循環經濟與建築碳足跡等議題，盼將學術研究導入工程&nbsp;..."
+          "title": "嘉大木構校友會館榮獲近零碳建築優選獎 - 大紀元",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.epochtimes.com/b5/26/12/24/n14913403.htm&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3na-nki8yyhaFoAD312xbQ",
+          "published": "2026-12-24T21:42:15+00:00",
+          "summary": "... ，透過木構建築技術、低碳材料應用及全生命週期設計思維，將百年農林教育底蘊轉化為永續建築的創新實踐，展現嘉大推動淨零轉型與綠色校園建設的具體成果。"
         },
         {
-          "title": "讓減碳多一份溫度！彰化<b>淨零</b>媒合首例成功正新橡膠送給聖家一份永續的聖誕禮物",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chcg.gov.tw/ch2/newsdetail.aspx%3Fbull_id%3D443665%26utm_source%3Dwebsite%26utm_medium%3Dlist%26utm_campaign%3Dnews04&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2_dRoG-wub22UqmhRUNzYm",
-          "published": "2026-12-24T05:27:26+00:00",
-          "summary": "當企業的減碳行動不只降低碳排放，更能守護氣候變遷下最需要被照顧的人，永續便有了更深一層的意義。彰化縣環保局今年創新建置「淨零資源媒合平台」，獲得正&nbsp;..."
+          "title": "中部企業歲末送暖！行動菩薩攜企業認養9所偏鄉學校 - 富比士地產王｜Taichung",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://taichung-estate.com.tw/articles/detail.php%3Fid%3D11501&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2ma6eZEyeygrptGWHWyGBY",
+          "published": "2026-12-24T18:48:27+00:00",
+          "summary": "企業投入ESG，社會責任如何落地成為課題，中部建築業者選擇從偏鄉課輔著手，社團法人台灣行動菩薩助學協會24日於磐興建設娘家館舉辦「偏鄉有愛，&nbsp;..."
         },
         {
-          "title": "亞東預拌剩餘混凝土固碳專利技術榮獲APEA 亞太地區國際創新獎 - 國泰證券",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cathaysec.com.tw/cathaysec/News/nContent.aspx%3FNewsDate%3D20261224%26CSeqNO%3DE9959824&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1pB-JrxB9nR3qJr9fHu0oI",
-          "published": "2026-12-24T04:38:26+00:00",
-          "summary": "此次獲得國際創新獎，也代表公司在混凝土資源化及碳封存技術研發上取得階段性成果。 展望國內低碳建材市場，隨政府加速推動建築部門淨零轉型，自2027年7月1日起&nbsp;..."
+          "title": "畜牧業為何加劇<b>氣候變遷</b>？ - 股市爆料同學會",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cmoney.tw/forum/readmo/0c33b0f8-b1c1-4a6a-acbe-cfb621c15005&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw11qaAWnZ3nVNptoVrafo76",
+          "published": "2026-12-24T16:33:54+00:00",
+          "summary": "最直接的因果來自甲烷排放。牛、羊等反芻動物在消化過程中會釋放甲烷，而甲烷在短期內的暖化效應遠高於二氧化碳。接著是土地使用變化：為了放牧或種植飼料，森林&nbsp;..."
         },
         {
-          "title": "市府新聞稿-蔣萬安感謝大直植福宮捐贈2輛全電動資收車提升清潔隊裝備、落實<b>淨零</b>碳排",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.gov.taipei/News_Content.aspx%3Fn%3DF0DDAF49B89E9413%26sms%3D72544237BBE4C5F6%26s%3DCCA10210AE8625CF&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0gVJCoIzmbcpIITBykpgc4",
-          "published": "2026-12-24T04:00:03+00:00",
-          "summary": "蔣萬安感謝大直植福宮捐贈2輛全電動資收車提升清潔隊裝備、落實淨零碳排. 發布機關：臺北市政府秘書處媒體事務組. 想快速了解文章資訊嗎？體驗閱讀AI生成的&nbsp;..."
+          "title": "大直植福宮捐贈2輛電動資源回收車蔣萬安感謝公私協力邁向<b>淨零</b> - 崛起新傳媒",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://rise-mediacorp.com/archives/170681&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0mHUj4FnXGAIompN_VgzHZ",
+          "published": "2026-12-24T15:48:44+00:00",
+          "summary": "蔣萬安也肯定植福宮不僅是地方重要的信仰中心，更長期秉持「取之社會、用之社會」的精神，實屬非常了不起的善心義舉。"
         }
       ]
     }
