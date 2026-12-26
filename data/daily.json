@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T07:26:21.118248+00:00",
-    "date": "2026-12-25",
+    "generated_at": "2026-12-26T06:59:25.833156+00:00",
+    "date": "2026-12-26",
     "version": "1.0"
   },
   "notion_todos": [],
@@ -12,40 +12,10 @@
       "feed_url": "https://techorange.com/feed/",
       "items": [
         {
-          "title": "完成率 98% 還不能上線？人形機器人 Atlas 速度僅車廠最低需求一半，平均每 20 分鐘仍需人員介入",
-          "link": "https://techorange.com/2026/12/25/atlas-robot-too-slow-for-car-plants/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-25T00:00:00+00:00",
-          "summary": "波士頓動力（Boston Dynamics）的人形機器人 Atlas，近期前往現代汽車集團位於美國喬治亞州的 Metaplant 廠區（HMGMA），在模擬真實工廠條件的測試環境中進行了為期一週的概念驗證。綜合《The Robot Report》報導與波士頓動力官方部落格說明，Atlas 在這場測試中負責汽車零件排序，也就是把供應商送來的零件，依組裝線上的車輛順序，重新放到排序台車上。在人員介入協"
-        },
-        {
-          "title": "OpenAI、Meta 語音 AI 模型都把複雜推理交給後端，企業導入語音代理前可以怎麼準備？Gartner 提 3 步驟",
-          "link": "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-24T09:22:29+00:00",
-          "summary": "美國時間 12/17、12/18，Meta 與 OpenAI 接連透過 API 開放新的語音模型。Meta 的 Muse Realtime Voice 與 OpenAI 的 GPT-Live-1.2，都讓語音模型負責和使用者對話，需要深入推理時再交給後端模型。《CNBC》指出，OpenAI、Anthropic 與 Meta 近幾週都推出能用說話完成任務的產品或功能，顯示各家都想在新興的語音 AI "
-        },
-        {
-          "title": "麥肯錫 token 支出增至約 6 倍，仍不設硬性上限：靠自動路由、用量儀表板控 AI 成本",
-          "link": "https://techorange.com/2026/12/24/mckinsey-ai-usage-surges-30x/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-24T09:19:34+00:00",
-          "summary": "企業持續導入 AI，帳單飆升與推動創新的兩難浮上檯面。《金融時報》（Financial Times）引述知情人士報導，頂尖顧問公司麥肯錫（McKinsey &amp; Company）今年 1 月至 9 月間，token 用量增至 30 倍、支出增至約 6 倍。本文依此推算，每 token 平均支出約降至原本的五分之一。不過，麥肯錫並未一刀切設下「硬性上限」，而是透過技術架構與行為介入控制成本。 "
-        },
-        {
-          "title": "Cloudflare 應變求助電話增 3,000%，攻擊者盯上測試環境：只封鎖 IP 為何不夠？",
-          "link": "https://techorange.com/2026/12/24/cloudflare-ai-attack-response-surge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-24T04:32:05+00:00",
-          "summary": "網路基礎設施供應商 Cloudflare 美國時間 12/22 在官方部落格表示，旗下事件應變團隊 REACT 自 12/1 以來，接到的事件應變求助電話增加 3,000%。REACT 於 2025 年 10 月成立，協助企業處理攻擊與資料外洩。3,000% 僅代表求助電話的增幅，而非攻擊次數；Cloudflare 沒有公布基數與統計截止日，《TechCrunch》詢問更詳細的數據，也未獲即時回覆"
-        },
-        {
-          "title": "AI 該有「聰明上限」？OpenAI 奧特曼籲美國設聯邦機構，最強模型須通過安全論證才能再提升",
-          "link": "https://techorange.com/2026/12/24/altman-urges-federal-ai-agency/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-24T04:17:04+00:00",
-          "summary": "根據《TechCrunch》與《SiliconANGLE》於美國時間 2026 年 12 月 23 日報導，OpenAI 共同創辦人暨執行長山姆·奧特曼（Sam Altman）於 X 平台發文，呼籲美國政府設立新的聯邦機構。他指出，AI 模型在某些重要面向上已經比人類更聰明，這種「質的轉變」需要聯邦政府關注。依他的提議，該機構應肩負雙重使命：一方面保護大眾免受 AI 可能造成的嚴重危害，另一方面確"
-        },
-        {
-          "title": "【AI 代理的權限恐成攻擊者的捷徑】企業 2027 年資安重點：盤點代理、控管權限、董事會當責",
-          "link": "https://techorange.com/2026/12/24/2027-next-era-of-cybersecurity/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-          "published": "2026-12-24T01:38:34+00:00",
-          "summary": "資安業者 Fortinet 新發布的年度威脅預測報告稱，利用 AI 代理授權權限發動的資安攻擊將在 2027 年愈演愈烈。企業過去防的多半是人類發動的資安攻擊，如今得一邊對付擁有 AI 戰力的對手，一邊看住自家會自行規劃、執行任務的 AI 代理工具。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關"
+          "title": "【2027 科技趨勢】2030 年「主權 AI」商機上看 6,000 億美元，企業需建構多模型治理防線",
+          "link": "https://techorange.com/2026/12/26/tech-trends-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "published": "2026-12-25T22:29:00+00:00",
+          "summary": "由資訊科技研究與顧問機構 Infotech 發布的《2027 年科技趨勢報告》（Tech Trends 2027），結合專家訪談、企業案例與市場資料，為企業領導者整理出 2027 年的技術演進與行動方針，協助領導人於技術變革、實體應用擴張與地緣政治動盪中，辨識具備實用價值的訊號並建立可控的治理機制。 報告指出，科技廠仍在鼓吹更大的「AI 算力（AI Horsepower）」，但基礎模型正快速商品化"
         }
       ]
     },
@@ -54,40 +24,40 @@
       "feed_url": "https://www.gvm.com.tw/rss",
       "items": [
         {
+          "title": "身上紅痣愈來愈多是肝不好？醫揭長在這部位最危險、4種異狀快就醫",
+          "link": "https://www.gvm.com.tw/article/135587",
+          "published": "2026-12-26T07:00:00",
+          "summary": "皮膚突然長出小紅痣，是單純老化，還是肝功能出問題、與腫瘤有關？皮膚科醫師趙昭明解析皮膚紅痣成因，並進一步說明櫻桃血管瘤（老年性血管瘤）、蜘蛛性血管瘤與化膿性肉芽腫的外觀差異。一次看懂紅痣好發部位、惡變警訊與就醫時機。皮膚長紅痣需要擔心嗎？醫：90％屬良性「老年性血管瘤」皮膚長紅色的痣、表面突然冒出小紅點，常讓人聯想到肝臟病變或惡性腫瘤。對此，皮膚科醫師趙昭明表示，這類生長於皮膚上表層，色澤近似櫻桃"
+        },
+        {
+          "title": "新北割頸案3年了：國中生楊承勳在校遭同學殺害，生命靜止在這日",
+          "link": "https://www.gvm.com.tw/article/135451",
+          "published": "2026-12-25T22:57:00",
+          "summary": "新北割頸案已發生3年：2023年12月25日，一個尋常上學日的校園裡，國三生楊承勳在眾目睽睽下，遭同學持刀殺害。事後，網路流傳一張他被送醫時的照片，疑似凶手的帳號竟然寫著：「最美麗的風景」，引爆社會激憤。那把刺進孩子身體的利刃，狠狠刺穿了父母的心，更戳破校園安全的假象與僵化、偽善、不公的司法制度。（本文節錄自《楊承勳》一書，作者：范立達／寶瓶文化出版。）現在回想起來，當天發生的事，有太多的如果。如"
+        },
+        {
+          "title": "烏魚和萬里蟹還吃得到嗎？冬至捕不到烏金，看全球暖化如何衝擊台灣當季海鮮",
+          "link": "https://www.gvm.com.tw/article/135582",
+          "published": "2026-12-25T16:00:00",
+          "summary": "今年冬至遇上超強聖嬰，台灣暖冬機率升高。最新調查報告指出，東北角海域近10年升溫速率達1°C，野生烏魚漁場北移，花蟹漁期可能延長、三點蟹棲地恐縮減，刺河豚增加也可能影響漁獲。全球暖化正改變台灣人「吃當季」習慣。每年冬至前後，除了吃湯圓，也是台灣沿海漁民迎接「烏金」的時節。隨著東北季風增強，野生烏魚沿著中國沿岸冷水南下，來到台灣近海產卵，進入捕撈旺季。從香煎烏魚子、烏魚米粉到麻油烏魚，都是台灣人熟悉"
+        },
+        {
+          "title": "議長選舉登場！議長、副議長哪個政黨拿下最多席？六都席次、各黨人選與當選名單（不斷更新）",
+          "link": "https://www.gvm.com.tw/article/135606",
+          "published": "2026-12-25T12:00:00",
+          "summary": "2026年九合一大選結束，地方政治版圖重新洗牌，全台22縣市議會將於12月25日舉行新任議員就職典禮，並在議員宣誓就職後，選出新一屆議長與副議長。其中，六都裡除了高雄市由民進黨取得過半席次以外，其餘五都都沒有單一政黨握有絕對優勢，因此議長寶座之爭也成為藍綠白陣營角力的焦點。《遠見》整理六都席次及正副議長名單、縣市議長選舉時間、投票規則、當選門檻，帶讀者一次掌握。六都議長選舉結果（不斷更新）2026"
+        },
+        {
+          "title": "捷運為什麼講很久都沒蓋？從規劃到通車要過7關，專家點名最大魔王是這一關",
+          "link": "https://www.gvm.com.tw/article/135583",
+          "published": "2026-12-25T11:00:00",
+          "summary": "2026九合一選舉甫落幕。在縣市長候選人拋出的政見中，「捷運」常是選戰焦點。但許多捷運喊了多年，卻遲遲沒有動工，讓民眾失去信心。究竟一條捷運從無到有要通過哪些關卡？為什麼「喊了很久都還沒蓋」？如果進度停滯，最常卡在哪些環節？遠見《城市學》請專家釋疑。台灣鐵道暨國土規劃學會秘書長黃柏森指出，按照最新規定，捷運建設從零到通車，需要經過「整體路網評估」、「可行性研究」、「綜合規劃階段」、「設計階段」、「"
+        },
+        {
           "title": "為何熟齡離婚？瑞典研究：5大情境激發他們「60歲的覺醒」",
           "link": "https://www.gvm.com.tw/article/135603",
           "published": "2026-12-25T07:00:00",
           "summary": "「是退休讓我睜開了雙眼！」72歲的瑪莉（化名），在三年前69歲時決定離婚。因為她決定退休時，發現更早退休的老公，每天除了玩填字謎啥都不幹，講好的家中翻修計畫毫無進度，事事只想要她一人扛。「他曾是那個『對的人』，但是現在變成『錯的人』了。」67歲離婚的拉爾斯（化名）則坦承，準備退休前，便主動尋找更重視浪漫的伴侶，一找到就提離婚。原因是前妻長期相處太令他失望。當你到了60歲，在現代人長壽下往往能再活數"
-        },
-        {
-          "title": "從效率到創造價值，企業如何打造 AI 時代的競爭優勢？",
-          "link": "https://www.gvm.com.tw/article/135585",
-          "published": "2026-12-25T00:00:00",
-          "summary": "如果 AI 每天為你多創造一個小時，你會用來完成更多工作，還是探索新商機？迎向 2027 年，隨著 AI 從回答問題走向執行任務，企業面對的已不只是生產力革命，更是管理與創新的新契機。台灣微軟總經理卞志祥從自身管理經驗出發，分享企業如何運用 AI 從提升生產力、探索未知，走向組織創新與價值創造。從掌握資訊到創造洞察，AI 正在改變管理者的角色「現在，我很難去想像我沒有 Copilot 的生活。」卞"
-        },
-        {
-          "title": "你的AI為什麼沒有人家好用？頂尖工程師分享AI使用心法",
-          "link": "https://www.gvm.com.tw/article/135616",
-          "published": "2026-12-24T18:43:00",
-          "summary": "為什麼一樣是在用AI，有人已經靠它做出整套軟體，你卻還在跟報告鬼打牆？問題可能不在技術，而在你的使用習慣。今年Anthropic、OpenAI的工程師陸續分享AI使用心法，就算不會寫程式也能跟上。《遠見》整理5個實用技巧，照著做就能省下大半重工時間。【目錄】▌第1招｜激發創意：一次要3個版本▌第2招｜加快速度：下班前交辦，早上看結果▌第3招｜更放心：叫AI反駁自己▌第4招｜不再重複犯錯：讓它沒機會"
-        },
-        {
-          "title": "半導體ETF今年漲逾五成，2027還能追嗎？法人點名4大AI主題接棒",
-          "link": "https://www.gvm.com.tw/article/135615",
-          "published": "2026-12-24T18:40:00",
-          "summary": "台股本週再次上演震撼教育，光22日、23日兩天就跌掉2249點，24日又大漲768點、收在3萬8040點。不過，拉長時間來看，半導體ETF今年平均漲幅逾五成，漲多之後還能追嗎？2027年，又有哪些AI主題可能接棒？台股加權指數在22日、23日連兩天重挫，合計蒸發2249點；24日買盤回籠，終場收在3萬8040點，單日漲幅2.06％。但是，今年漲幅較大的半導體股賣壓仍沉重。6檔半導體ETF，今年平均"
-        },
-        {
-          "title": "AI支出將達4兆美元！2027七大趨勢一次看，晶片缺貨與電力危機成關鍵",
-          "link": "https://www.gvm.com.tw/article/135613",
-          "published": "2026-12-24T18:09:00",
-          "summary": "2027年，AI產業七大趨勢一次掌握！從AI資本支出、晶片與記憶體供應、AI代理人、小型模型，到人形機器人、AI購物與電力基礎建設，解析全球AI發展、企業獲利挑戰及下一波商機。美國國會參眾兩院近日全票通過《出口管制現代化法案》（Export Controls Modernization Act），進一步收緊對中國的先進晶片出口限制。1月3日，新國會開議後，重掌參、眾兩院的民主黨（Democrati"
-        },
-        {
-          "title": "日本住飯店不安全！脆友遊沖繩遭潛入床尾，該如何防入侵？",
-          "link": "https://www.gvm.com.tw/article/135612",
-          "published": "2026-12-24T18:02:00",
-          "summary": "許多台灣人熱愛赴日旅遊，對當地治安高度信任，但近日一篇在Threads累積近500萬瀏覽的真實驚魂記卻敲響警鐘！一名赴日逾30次的旅客入住沖繩知名度假飯店，凌晨3點竟驚見陌生男蹲在床尾翻找財物，警方到場更發現門縫被塞衛生紙、走廊全無監視器。本文還原事件與聲明爭議，並整理空服員的保命SOP以及網友們的防盜撇步，帶你一次升級住宿防線。【目錄】 • 凌晨3點陌生男蹲床尾！沖繩飯店驚魂記• 去日本住飯店原"
         }
       ]
     },
@@ -96,40 +66,40 @@
       "feed_url": "https://www.google.com/alerts/feeds/16794236986060524975/13355507360328919855",
       "items": [
         {
-          "title": "經濟部回應綠電跳票報導估今年直轉供逾120億度 - 報新聞",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.contentplatform.info/articles/639657/%25E7%25B6%2593%25E6%25BF%259F%25E9%2583%25A8%25E5%259B%259E%25E6%2587%2589%25E7%25B6%25A0%25E9%259B%25BB%25E8%25B7%25B3%25E7%25A5%25A8%25E5%25A0%25B1%25E5%25B0%258E%25E3%2580%2580%25E4%25BC%25B0%25E4%25BB%258A%25E5%25B9%25B4%25E7%259B%25B4%25E8%25BD%2589%25E4%25BE%259B%25E9%2580%25BE120%25E5%2584%2584%25E5%25BA%25A6/&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1ZEJd-2DsuuTawr9O7vGMc",
-          "published": "2026-12-25T04:15:22+00:00",
-          "summary": "... 是推動能源轉型及淨零減碳的重要來源，更是臺灣產業維持國際競爭力、爭取國際訂單及持續在臺投資發展的重要基礎，另中小企業等行業也持續認購相關綠電…"
+          "title": "冬季30攝氏度？以色列特拉維夫冬季高溫刷新百年紀錄- 香港文匯報",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.wenweipo.com/a/202612/26/AP6b2f34c5e4b0ab208cdda794.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw02dWEqMvrHPFQta4IN6lcc",
+          "published": "2026-12-26T03:52:05+00:00",
+          "summary": "以氣象局說，以色列各地的氣溫比往年同期平均氣溫高出8至11攝氏度。 「這種罕見的冬季高溫是正在發生的氣候變化以及今年『超強厄爾尼諾』影響的又一證據。」吉瓦&nbsp;..."
         },
         {
-          "title": "暖冬、強颱風與空氣污染三重夾擊！ 氣候變化推高中風風險，穩住血壓成自保關鍵- 香港文匯報",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.wenweipo.com/a/202612/25/AP6b293dade4b028ec0198f514.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw260s1AuzZ-e6TL5ocgYj3y",
-          "published": "2026-12-25T00:04:39+00:00",
-          "summary": "這個12月，我們大概正經歷著最暖的冬天。本月初日間氣溫一度逼近29°C，打破了香港12月的最高溫紀錄，衣櫃裏的大褸毫無用武之地。冬日「炎炎」不僅是全球暖化&nbsp;..."
+          "title": "&quot;Taiwan Trailblazers&quot;: A Green Breakthrough Amidst the Climate Crisis! Exclusive Interview with M...",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D70GawR7KVHw&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0RejwdTs141rrok9aHMaVi",
+          "published": "2026-12-26T02:02:16+00:00",
+          "summary": "This content isn't available. Faced with escalating global climate change and the rise of net-zero agriculture, how can Taiwan's agriculture&nbsp;..."
         },
         {
-          "title": "嘉大木構校友會館榮獲近零碳建築優選獎 - 大紀元",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.epochtimes.com/b5/26/12/24/n14913403.htm&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw3na-nki8yyhaFoAD312xbQ",
-          "published": "2026-12-24T21:42:15+00:00",
-          "summary": "... ，透過木構建築技術、低碳材料應用及全生命週期設計思維，將百年農林教育底蘊轉化為永續建築的創新實踐，展現嘉大推動淨零轉型與綠色校園建設的具體成果。"
+          "title": "減碳不能只靠換能源：台灣2050<b>淨零</b>該檢討的是產業結構，不是加蓋電廠 - 財經新聞",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.wearn.com/c2175156.html&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2rClerTZql4Gfk5rDYOLxD",
+          "published": "2026-12-26T01:21:00+00:00",
+          "summary": "... 淨零轉型碳洩漏氣候治理. 各國淨零宣示不斷增加，大氣CO?濃度仍持續攀升。若政策只談能源供給，不處理能源需求與產業結構，淨零就可能成為迴避改革的政策語言。"
         },
         {
-          "title": "中部企業歲末送暖！行動菩薩攜企業認養9所偏鄉學校 - 富比士地產王｜Taichung",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://taichung-estate.com.tw/articles/detail.php%3Fid%3D11501&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2ma6eZEyeygrptGWHWyGBY",
-          "published": "2026-12-24T18:48:27+00:00",
-          "summary": "企業投入ESG，社會責任如何落地成為課題，中部建築業者選擇從偏鄉課輔著手，社團法人台灣行動菩薩助學協會24日於磐興建設娘家館舉辦「偏鄉有愛，&nbsp;..."
+          "title": "減碳不能只靠換能源：台灣2050<b>淨零</b>該檢討的是產業結構，不是加蓋電廠 - 關鍵評論網",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenewslens.com/article/271894&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw1QN-5pRZwB1v3OnbQPIoLW",
+          "published": "2026-12-26T00:10:01+00:00",
+          "summary": "全球氣候治理已推動數十年，從《京都議定書》到《巴黎協定》，各國陸續提出減碳承諾與2050淨零目標。然而，全球大氣中的二氧化碳濃度仍持續攀升。"
         },
         {
-          "title": "畜牧業為何加劇<b>氣候變遷</b>？ - 股市爆料同學會",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cmoney.tw/forum/readmo/0c33b0f8-b1c1-4a6a-acbe-cfb621c15005&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw11qaAWnZ3nVNptoVrafo76",
-          "published": "2026-12-24T16:33:54+00:00",
-          "summary": "最直接的因果來自甲烷排放。牛、羊等反芻動物在消化過程中會釋放甲烷，而甲烷在短期內的暖化效應遠高於二氧化碳。接著是土地使用變化：為了放牧或種植飼料，森林&nbsp;..."
+          "title": "拚石油又要綠能？奈及利亞狂砸逾千億美元衝產量卻被COP卡脖子 - CMoney投資網誌",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://cmnews.com.tw/article/cmoneyairesearcher-351abb95-00a6-11f2-ab04-654c9968f047&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0dJUtY8XmvxLtd3kX3dOHN",
+          "published": "2026-12-25T21:03:33+00:00",
+          "summary": "奈及利亞一手加碼離岸石油投資、放話2030年要把原油全留在國內煉，一手推動太陽能與分散式綠電，目標2060年淨零。但在國際氣候資金遲到、化石燃料退場共識&nbsp;..."
         },
         {
-          "title": "大直植福宮捐贈2輛電動資源回收車蔣萬安感謝公私協力邁向<b>淨零</b> - 崛起新傳媒",
-          "link": "https://www.google.com/url?rct=j&sa=t&url=https://rise-mediacorp.com/archives/170681&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw0mHUj4FnXGAIompN_VgzHZ",
-          "published": "2026-12-24T15:48:44+00:00",
-          "summary": "蔣萬安也肯定植福宮不僅是地方重要的信仰中心，更長期秉持「取之社會、用之社會」的精神，實屬非常了不起的善心義舉。"
+          "title": "內閣會議(CdM)通過配合歐盟<b>淨零</b>法規的修正法令 - 經濟部國際貿易署",
+          "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.trade.gov.tw/Pages/Detail.aspx%3Fnodeid%3D45%26pid%3D823269&ct=ga&cd=CAIyHTNhODQ3ZmY0OGJiMWY4ZTc6Y29tOnpoLVRXOlVT&usg=AOvVaw2LVOxU-3PWUmNRceA--hxy",
+          "published": "2026-12-25T20:02:21+00:00",
+          "summary": "... 淨零碳排法》(Net-Zero Industry Act)。該法旨在強化歐盟太陽能板、風力發電機及電池等淨零排放設備產能，提升歐洲工業競爭力與韌性。 Urso部長表示，明確&nbsp;..."
         }
       ]
     }
